@@ -1,0 +1,48 @@
+{
+  "slug": "compact-tiny-cabin",
+  "name": "Off-Grid Tiny House Cabin",
+  "style": "ADU / Tiny",
+  "author": "@kruschdev",
+  "license": "MIT",
+  "summary": "Ultra-efficient 385 sq ft off-grid tiny cabin with warm timber siding, 16-degree solar-ready mono-pitch metal roof, covered cedar porch, compact wet bath, and panoramic sliding entry.",
+  "areaSqFt": 385,
+  "areaSqM": 35.8,
+  "stories": 1,
+  "bedrooms": 1,
+  "bathrooms": 1,
+  "garageBays": 0,
+  "lotDimensionsM": [
+    11,
+    10
+  ],
+  "roofType": "shed",
+  "climateZones": [
+    "IECC 4C Marine",
+    "IECC 5B Cool-Dry",
+    "IECC 6B Cold-Dry"
+  ],
+  "tags": [
+    "tiny-house",
+    "off-grid",
+    "cabin",
+    "shed-roof",
+    "solar-ready",
+    "compact",
+    "cedar"
+  ],
+  "features": [
+    "385 sq ft ultra-compact off-grid cabin envelope",
+    "16-degree south-facing solar-ready standing-seam shed roof",
+    "Full-width covered cedar porch with steel posts",
+    "Efficient studio living + wet bath plumbing wall"
+  ],
+  "recommendedSkus": [
+    "AND-400-TW3050"
+  ],
+  "nodeCount": 24,
+  "wallCount": 5,
+  "roomCount": 3,
+  "scenePath": "homes/compact-tiny-cabin/scene.pascal.json",
+  "thumbnailPath": "thumbnails/compact-tiny-cabin.png",
+  "verified": true
+}

@@ -1,0 +1,49 @@
+{
+  "slug": "desert-courtyard-modern",
+  "name": "Desert Courtyard Modern",
+  "style": "Modern",
+  "author": "@kruschdev",
+  "license": "MIT",
+  "summary": "Single-story U-shaped desert modern pavilion in warm sand stucco and charcoal fascias wrapping a central travertine lap-pool courtyard with 2-car garage and guest suite.",
+  "areaSqFt": 2480,
+  "areaSqM": 230.4,
+  "stories": 1,
+  "bedrooms": 3,
+  "bathrooms": 2.5,
+  "garageBays": 2,
+  "lotDimensionsM": [
+    23,
+    22
+  ],
+  "roofType": "flat",
+  "climateZones": [
+    "IECC 2B Hot-Dry",
+    "IECC 3B Warm-Dry"
+  ],
+  "tags": [
+    "modern",
+    "courtyard",
+    "pool",
+    "flat-roof",
+    "stucco",
+    "garage",
+    "single-story"
+  ],
+  "features": [
+    "U-shaped courtyard wrapping central turquoise lap pool",
+    "14-foot multi-slide courtyard glass walls",
+    "Attached 2-car garage ready for Clopay + LiftMaster SKUs",
+    "Separate guest suite / studio wing"
+  ],
+  "recommendedSkus": [
+    "CLO-GD40-1607",
+    "TSL-WC-GEN3-48A",
+    "AND-400-TW3050"
+  ],
+  "nodeCount": 50,
+  "wallCount": 13,
+  "roomCount": 6,
+  "scenePath": "homes/desert-courtyard-modern/scene.pascal.json",
+  "thumbnailPath": "thumbnails/desert-courtyard-modern.png",
+  "verified": true
+}

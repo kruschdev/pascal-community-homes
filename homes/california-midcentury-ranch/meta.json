@@ -1,0 +1,49 @@
+{
+  "slug": "california-midcentury-ranch",
+  "name": "Mid-Century California Ranch",
+  "style": "Mid-Century Modern",
+  "author": "@kruschdev",
+  "license": "MIT",
+  "summary": "Classic 1,980 sq ft single-story L-shaped California ranch with low-slope hip roof, deep eaves, attached 2-car garage, brick fireplace chimney, and glass sliders opening to a backyard patio.",
+  "areaSqFt": 1980,
+  "areaSqM": 183.9,
+  "stories": 1,
+  "bedrooms": 3,
+  "bathrooms": 2,
+  "garageBays": 2,
+  "lotDimensionsM": [
+    22,
+    20
+  ],
+  "roofType": "hip",
+  "climateZones": [
+    "IECC 3B Warm-Dry",
+    "IECC 3C Marine"
+  ],
+  "tags": [
+    "ranch",
+    "mid-century",
+    "california",
+    "hip-roof",
+    "single-story",
+    "garage",
+    "patio"
+  ],
+  "features": [
+    "Low-slope 18-degree hip roof with deep 2-ft eaves",
+    "L-shaped indoor-outdoor patio orientation",
+    "Attached 2-car garage with direct kitchen access",
+    "Brick fireplace chimney and front picture window"
+  ],
+  "recommendedSkus": [
+    "CLO-GD40-1607",
+    "AND-400-TW3050",
+    "TSL-WC-GEN3-48A"
+  ],
+  "nodeCount": 42,
+  "wallCount": 10,
+  "roomCount": 6,
+  "scenePath": "homes/california-midcentury-ranch/scene.pascal.json",
+  "thumbnailPath": "thumbnails/california-midcentury-ranch.png",
+  "verified": true
+}

@@ -1,0 +1,1536 @@
+{
+  "rootNodeIds": [
+    "site_pacificnor0001"
+  ],
+  "nodes": {
+    "site_pacificnor0001": {
+      "object": "node",
+      "id": "site_pacificnor0001",
+      "type": "site",
+      "name": "Pacific Northwest A-Frame Cabin Site",
+      "parentId": null,
+      "visible": true,
+      "metadata": {},
+      "polygon": {
+        "type": "polygon",
+        "points": [
+          [
+            -9,
+            -9
+          ],
+          [
+            9,
+            -9
+          ],
+          [
+            9,
+            10
+          ],
+          [
+            -9,
+            10
+          ]
+        ]
+      },
+      "children": [
+        "building_pacificnor0001"
+      ],
+      "camera": {
+        "mode": "perspective",
+        "position": [
+          19.95,
+          14.82,
+          26.15
+        ],
+        "target": [
+          0,
+          1.4,
+          0.5
+        ]
+      }
+    },
+    "building_pacificnor0001": {
+      "object": "node",
+      "id": "building_pacificnor0001",
+      "type": "building",
+      "name": "Pacific Northwest A-Frame Cabin",
+      "parentId": "site_pacificnor0001",
+      "visible": true,
+      "metadata": {},
+      "children": [
+        "level_pacificnor0001",
+        "level_pacificnor0002"
+      ],
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "camera": {
+        "mode": "perspective",
+        "position": [
+          19.95,
+          14.82,
+          26.15
+        ],
+        "target": [
+          0,
+          1.4,
+          0.5
+        ]
+      }
+    },
+    "level_pacificnor0001": {
+      "object": "node",
+      "id": "level_pacificnor0001",
+      "type": "level",
+      "name": "Main floor",
+      "parentId": "building_pacificnor0001",
+      "visible": true,
+      "metadata": {},
+      "children": [
+        "slab_pacificnor0001",
+        "slab_pacificnor0002",
+        "slab_pacificnor0003",
+        "wall_pacificnor0001",
+        "wall_pacificnor0002",
+        "wall_pacificnor0003",
+        "wall_pacificnor0004",
+        "wall_pacificnor0005",
+        "wall_pacificnor0006",
+        "fence_pacificnor0001",
+        "stair_pacificnor0001",
+        "roof_pacificnor0001",
+        "zone_pacificnor0001",
+        "zone_pacificnor0002",
+        "zone_pacificnor0003"
+      ],
+      "level": 0,
+      "baseElevation": 0,
+      "height": 2.7
+    },
+    "level_pacificnor0002": {
+      "object": "node",
+      "id": "level_pacificnor0002",
+      "type": "level",
+      "name": "Sleeping Loft",
+      "parentId": "building_pacificnor0001",
+      "visible": true,
+      "metadata": {},
+      "children": [
+        "slab_pacificnor0004",
+        "fence_pacificnor0002",
+        "zone_pacificnor0004"
+      ],
+      "level": 1,
+      "baseElevation": 0,
+      "height": 2.4
+    },
+    "slab_pacificnor0001": {
+      "object": "node",
+      "id": "slab_pacificnor0001",
+      "type": "slab",
+      "name": "Forest Clearing",
+      "parentId": "level_pacificnor0001",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#4d6346",
+          "roughness": 0.8,
+          "metalness": 0.02,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "polygon": [
+        [
+          -9,
+          -9
+        ],
+        [
+          9,
+          -9
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          -9,
+          10
+        ]
+      ],
+      "holes": [],
+      "holeMetadata": [],
+      "elevation": 0,
+      "thickness": 0.04,
+      "recessed": false,
+      "autoFromWalls": false
+    },
+    "slab_pacificnor0002": {
+      "object": "node",
+      "id": "slab_pacificnor0002",
+      "type": "slab",
+      "name": "Wrap-Around Cedar Deck",
+      "parentId": "level_pacificnor0001",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#a86b3c",
+          "roughness": 0.8,
+          "metalness": 0.02,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "polygon": [
+        [
+          -5.6,
+          -5.5
+        ],
+        [
+          5.6,
+          -5.5
+        ],
+        [
+          5.6,
+          7.5
+        ],
+        [
+          -5.6,
+          7.5
+        ]
+      ],
+      "holes": [],
+      "holeMetadata": [],
+      "elevation": 0.14,
+      "thickness": 0.14,
+      "recessed": false,
+      "autoFromWalls": false
+    },
+    "slab_pacificnor0003": {
+      "object": "node",
+      "id": "slab_pacificnor0003",
+      "type": "slab",
+      "name": "Cabin Main Floor",
+      "parentId": "level_pacificnor0001",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#cfa97e",
+          "roughness": 0.8,
+          "metalness": 0.02,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "polygon": [
+        [
+          -4.2,
+          -4.8
+        ],
+        [
+          4.2,
+          -4.8
+        ],
+        [
+          4.2,
+          4.6
+        ],
+        [
+          -4.2,
+          4.6
+        ]
+      ],
+      "holes": [],
+      "holeMetadata": [],
+      "elevation": 0.16,
+      "thickness": 0.14,
+      "recessed": false,
+      "autoFromWalls": false
+    },
+    "wall_pacificnor0001": {
+      "object": "node",
+      "id": "wall_pacificnor0001",
+      "type": "wall",
+      "name": "South Wall",
+      "parentId": "level_pacificnor0001",
+      "visible": true,
+      "metadata": {},
+      "children": [
+        "door_pacificnor0001",
+        "window_pacificnor0001",
+        "window_pacificnor0002"
+      ],
+      "interiorMaterial": {
+        "properties": {
+          "color": "#e8d5b7",
+          "roughness": 0.9,
+          "metalness": 0,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "exteriorMaterial": {
+        "properties": {
+          "color": "#9d6238",
+          "roughness": 0.84,
+          "metalness": 0.03,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "thickness": 0.2,
+      "height": 2.7,
+      "start": [
+        -4.2,
+        4.6
+      ],
+      "end": [
+        4.2,
+        4.6
+      ],
+      "frontSide": "exterior",
+      "backSide": "interior"
+    },
+    "wall_pacificnor0002": {
+      "object": "node",
+      "id": "wall_pacificnor0002",
+      "type": "wall",
+      "name": "East Wall",
+      "parentId": "level_pacificnor0001",
+      "visible": true,
+      "metadata": {},
+      "children": [
+        "window_pacificnor0003"
+      ],
+      "interiorMaterial": {
+        "properties": {
+          "color": "#e8d5b7",
+          "roughness": 0.9,
+          "metalness": 0,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "exteriorMaterial": {
+        "properties": {
+          "color": "#9d6238",
+          "roughness": 0.84,
+          "metalness": 0.03,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "thickness": 0.2,
+      "height": 2.7,
+      "start": [
+        4.2,
+        4.6
+      ],
+      "end": [
+        4.2,
+        -4.8
+      ],
+      "frontSide": "exterior",
+      "backSide": "interior"
+    },
+    "wall_pacificnor0003": {
+      "object": "node",
+      "id": "wall_pacificnor0003",
+      "type": "wall",
+      "name": "North Wall",
+      "parentId": "level_pacificnor0001",
+      "visible": true,
+      "metadata": {},
+      "children": [
+        "door_pacificnor0002"
+      ],
+      "interiorMaterial": {
+        "properties": {
+          "color": "#e8d5b7",
+          "roughness": 0.9,
+          "metalness": 0,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "exteriorMaterial": {
+        "properties": {
+          "color": "#9d6238",
+          "roughness": 0.84,
+          "metalness": 0.03,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "thickness": 0.2,
+      "height": 2.7,
+      "start": [
+        4.2,
+        -4.8
+      ],
+      "end": [
+        -4.2,
+        -4.8
+      ],
+      "frontSide": "exterior",
+      "backSide": "interior"
+    },
+    "wall_pacificnor0004": {
+      "object": "node",
+      "id": "wall_pacificnor0004",
+      "type": "wall",
+      "name": "West Wall",
+      "parentId": "level_pacificnor0001",
+      "visible": true,
+      "metadata": {},
+      "children": [
+        "window_pacificnor0004"
+      ],
+      "interiorMaterial": {
+        "properties": {
+          "color": "#e8d5b7",
+          "roughness": 0.9,
+          "metalness": 0,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "exteriorMaterial": {
+        "properties": {
+          "color": "#9d6238",
+          "roughness": 0.84,
+          "metalness": 0.03,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "thickness": 0.2,
+      "height": 2.7,
+      "start": [
+        -4.2,
+        -4.8
+      ],
+      "end": [
+        -4.2,
+        4.6
+      ],
+      "frontSide": "exterior",
+      "backSide": "interior"
+    },
+    "wall_pacificnor0005": {
+      "object": "node",
+      "id": "wall_pacificnor0005",
+      "type": "wall",
+      "name": "Wall",
+      "parentId": "level_pacificnor0001",
+      "visible": true,
+      "metadata": {},
+      "children": [],
+      "interiorMaterial": {
+        "properties": {
+          "color": "#e8d5b7",
+          "roughness": 0.9,
+          "metalness": 0,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "exteriorMaterial": {
+        "properties": {
+          "color": "#e8d5b7",
+          "roughness": 0.84,
+          "metalness": 0.03,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "thickness": 0.12,
+      "height": 2.7,
+      "start": [
+        -4.2,
+        -1
+      ],
+      "end": [
+        1.2,
+        -1
+      ],
+      "frontSide": "interior",
+      "backSide": "interior"
+    },
+    "wall_pacificnor0006": {
+      "object": "node",
+      "id": "wall_pacificnor0006",
+      "type": "wall",
+      "name": "Wall",
+      "parentId": "level_pacificnor0001",
+      "visible": true,
+      "metadata": {},
+      "children": [],
+      "interiorMaterial": {
+        "properties": {
+          "color": "#e8d5b7",
+          "roughness": 0.9,
+          "metalness": 0,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "exteriorMaterial": {
+        "properties": {
+          "color": "#e8d5b7",
+          "roughness": 0.84,
+          "metalness": 0.03,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "thickness": 0.12,
+      "height": 2.7,
+      "start": [
+        1.2,
+        -4.8
+      ],
+      "end": [
+        1.2,
+        -1
+      ],
+      "frontSide": "interior",
+      "backSide": "interior"
+    },
+    "door_pacificnor0001": {
+      "object": "node",
+      "id": "door_pacificnor0001",
+      "type": "door",
+      "name": "Gable Glass Wall Slider",
+      "parentId": "wall_pacificnor0001",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#1e242b",
+          "roughness": 0.65,
+          "metalness": 0.08,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "position": [
+        4.2,
+        1.175,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "side": "front",
+      "floorThresholdVersion": 1,
+      "wallId": "wall_pacificnor0001",
+      "width": 3.4,
+      "height": 2.35,
+      "constructionType": "framed",
+      "dimensionReference": "nominal",
+      "doorCategory": "interior",
+      "doorType": "sliding",
+      "leafCount": 2,
+      "operationState": 0,
+      "slideDirection": "left",
+      "trackStyle": "none",
+      "garagePanelCount": 4,
+      "openingKind": "door",
+      "openingShape": "rectangle",
+      "openingRadiusMode": "all",
+      "openingTopRadii": [
+        0.15,
+        0.15
+      ],
+      "cornerRadius": 0.15,
+      "archHeight": 0.45,
+      "openingRevealRadius": 0.025,
+      "frameThickness": 0.05,
+      "threshold": true,
+      "thresholdHeight": 0.02,
+      "hingesSide": "left",
+      "swingDirection": "inward",
+      "swingAngle": 0,
+      "segments": [
+        {
+          "type": "glass",
+          "heightRatio": 1,
+          "columnRatios": [
+            1
+          ],
+          "dividerThickness": 0.03,
+          "panelDepth": 0.01,
+          "panelInset": 0.03
+        }
+      ],
+      "handle": true,
+      "handleHeight": 1.05,
+      "handleSide": "right",
+      "contentPadding": [
+        0.11,
+        0.11
+      ],
+      "doorCloser": false,
+      "panicBar": false,
+      "panicBarStyle": "crossbar",
+      "panicBarRods": false,
+      "panicBarHeight": 1
+    },
+    "window_pacificnor0001": {
+      "object": "node",
+      "id": "window_pacificnor0001",
+      "type": "window",
+      "name": "Window",
+      "parentId": "wall_pacificnor0001",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#1e242b",
+          "roughness": 0.5,
+          "metalness": 0.12,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "position": [
+        1.3,
+        1.35,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "floorThresholdVersion": 1,
+      "wallId": "wall_pacificnor0001",
+      "width": 1.5,
+      "height": 2,
+      "constructionType": "framed",
+      "dimensionReference": "nominal",
+      "openingKind": "window",
+      "windowType": "fixed",
+      "operationState": 0,
+      "awningDirection": "up",
+      "casementStyle": "single",
+      "hingesSide": "left",
+      "openingShape": "rectangle",
+      "openingRadiusMode": "all",
+      "openingCornerRadii": [
+        0.15,
+        0.15,
+        0.15,
+        0.15
+      ],
+      "cornerRadius": 0.15,
+      "archHeight": 0.35,
+      "openingRevealRadius": 0.025,
+      "frameThickness": 0.05,
+      "columnRatios": [
+        1
+      ],
+      "rowRatios": [
+        0.5,
+        0.5
+      ],
+      "columnDividerThickness": 0.03,
+      "rowDividerThickness": 0.03,
+      "sill": true,
+      "sillDepth": 0.08,
+      "sillThickness": 0.03,
+      "shutters": "none"
+    },
+    "window_pacificnor0002": {
+      "object": "node",
+      "id": "window_pacificnor0002",
+      "type": "window",
+      "name": "Window",
+      "parentId": "wall_pacificnor0001",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#1e242b",
+          "roughness": 0.5,
+          "metalness": 0.12,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "position": [
+        7.1,
+        1.35,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "floorThresholdVersion": 1,
+      "wallId": "wall_pacificnor0001",
+      "width": 1.5,
+      "height": 2,
+      "constructionType": "framed",
+      "dimensionReference": "nominal",
+      "openingKind": "window",
+      "windowType": "fixed",
+      "operationState": 0,
+      "awningDirection": "up",
+      "casementStyle": "single",
+      "hingesSide": "left",
+      "openingShape": "rectangle",
+      "openingRadiusMode": "all",
+      "openingCornerRadii": [
+        0.15,
+        0.15,
+        0.15,
+        0.15
+      ],
+      "cornerRadius": 0.15,
+      "archHeight": 0.35,
+      "openingRevealRadius": 0.025,
+      "frameThickness": 0.05,
+      "columnRatios": [
+        1
+      ],
+      "rowRatios": [
+        0.5,
+        0.5
+      ],
+      "columnDividerThickness": 0.03,
+      "rowDividerThickness": 0.03,
+      "sill": true,
+      "sillDepth": 0.08,
+      "sillThickness": 0.03,
+      "shutters": "none"
+    },
+    "door_pacificnor0002": {
+      "object": "node",
+      "id": "door_pacificnor0002",
+      "type": "door",
+      "name": "Rear Forest Entry",
+      "parentId": "wall_pacificnor0003",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#1e242b",
+          "roughness": 0.65,
+          "metalness": 0.08,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "position": [
+        4.2,
+        1.065,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "side": "front",
+      "floorThresholdVersion": 1,
+      "wallId": "wall_pacificnor0003",
+      "width": 1,
+      "height": 2.13,
+      "constructionType": "framed",
+      "dimensionReference": "nominal",
+      "doorCategory": "interior",
+      "doorType": "hinged",
+      "leafCount": 1,
+      "operationState": 0,
+      "slideDirection": "left",
+      "trackStyle": "none",
+      "garagePanelCount": 4,
+      "openingKind": "door",
+      "openingShape": "rectangle",
+      "openingRadiusMode": "all",
+      "openingTopRadii": [
+        0.15,
+        0.15
+      ],
+      "cornerRadius": 0.15,
+      "archHeight": 0.45,
+      "openingRevealRadius": 0.025,
+      "frameThickness": 0.05,
+      "threshold": true,
+      "thresholdHeight": 0.02,
+      "hingesSide": "left",
+      "swingDirection": "inward",
+      "swingAngle": 0,
+      "segments": [
+        {
+          "type": "panel",
+          "heightRatio": 0.5,
+          "columnRatios": [
+            1
+          ],
+          "dividerThickness": 0.02,
+          "panelDepth": 0.01,
+          "panelInset": 0.03
+        },
+        {
+          "type": "glass",
+          "heightRatio": 0.5,
+          "columnRatios": [
+            1
+          ],
+          "dividerThickness": 0.02,
+          "panelDepth": 0.01,
+          "panelInset": 0.03
+        }
+      ],
+      "handle": true,
+      "handleHeight": 1.05,
+      "handleSide": "right",
+      "contentPadding": [
+        0.11,
+        0.11
+      ],
+      "doorCloser": false,
+      "panicBar": false,
+      "panicBarStyle": "crossbar",
+      "panicBarRods": false,
+      "panicBarHeight": 1
+    },
+    "window_pacificnor0003": {
+      "object": "node",
+      "id": "window_pacificnor0003",
+      "type": "window",
+      "name": "Window",
+      "parentId": "wall_pacificnor0002",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#1e242b",
+          "roughness": 0.5,
+          "metalness": 0.12,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "position": [
+        4.5,
+        1.5,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "floorThresholdVersion": 1,
+      "wallId": "wall_pacificnor0002",
+      "width": 1.8,
+      "height": 1.4,
+      "constructionType": "framed",
+      "dimensionReference": "nominal",
+      "openingKind": "window",
+      "windowType": "fixed",
+      "operationState": 0,
+      "awningDirection": "up",
+      "casementStyle": "single",
+      "hingesSide": "left",
+      "openingShape": "rectangle",
+      "openingRadiusMode": "all",
+      "openingCornerRadii": [
+        0.15,
+        0.15,
+        0.15,
+        0.15
+      ],
+      "cornerRadius": 0.15,
+      "archHeight": 0.35,
+      "openingRevealRadius": 0.025,
+      "frameThickness": 0.05,
+      "columnRatios": [
+        1
+      ],
+      "rowRatios": [
+        0.5,
+        0.5
+      ],
+      "columnDividerThickness": 0.03,
+      "rowDividerThickness": 0.03,
+      "sill": true,
+      "sillDepth": 0.08,
+      "sillThickness": 0.03,
+      "shutters": "none"
+    },
+    "window_pacificnor0004": {
+      "object": "node",
+      "id": "window_pacificnor0004",
+      "type": "window",
+      "name": "Window",
+      "parentId": "wall_pacificnor0004",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#1e242b",
+          "roughness": 0.5,
+          "metalness": 0.12,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "position": [
+        4.5,
+        1.5,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "floorThresholdVersion": 1,
+      "wallId": "wall_pacificnor0004",
+      "width": 1.8,
+      "height": 1.4,
+      "constructionType": "framed",
+      "dimensionReference": "nominal",
+      "openingKind": "window",
+      "windowType": "fixed",
+      "operationState": 0,
+      "awningDirection": "up",
+      "casementStyle": "single",
+      "hingesSide": "left",
+      "openingShape": "rectangle",
+      "openingRadiusMode": "all",
+      "openingCornerRadii": [
+        0.15,
+        0.15,
+        0.15,
+        0.15
+      ],
+      "cornerRadius": 0.15,
+      "archHeight": 0.35,
+      "openingRevealRadius": 0.025,
+      "frameThickness": 0.05,
+      "columnRatios": [
+        1
+      ],
+      "rowRatios": [
+        0.5,
+        0.5
+      ],
+      "columnDividerThickness": 0.03,
+      "rowDividerThickness": 0.03,
+      "sill": true,
+      "sillDepth": 0.08,
+      "sillThickness": 0.03,
+      "shutters": "none"
+    },
+    "fence_pacificnor0001": {
+      "object": "node",
+      "id": "fence_pacificnor0001",
+      "type": "fence",
+      "name": "Front Deck Guardrail",
+      "parentId": "level_pacificnor0001",
+      "visible": true,
+      "metadata": {},
+      "children": [],
+      "material": {
+        "properties": {
+          "color": "#2b3038",
+          "roughness": 0.85,
+          "metalness": 0.02,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "start": [
+        -5.5,
+        7.4
+      ],
+      "end": [
+        5.5,
+        7.4
+      ],
+      "height": 1.05,
+      "thickness": 0.08,
+      "surfaceMode": "auto",
+      "transitionMode": "slope",
+      "transitionWidth": 0.8,
+      "baseHeight": 0.22,
+      "postSpacing": 2,
+      "picketSpacing": 0.27,
+      "patternDistribution": "automatic",
+      "patternAlignment": "center",
+      "patternCount": 4,
+      "patternRemainder": "leave",
+      "picketWidth": 0.07,
+      "picketTop": "flat",
+      "picketProfile": "level",
+      "picketTopClearance": 0.2,
+      "picketVariation": 0.23,
+      "picketRailProjection": 0.001,
+      "picketRailCount": 2,
+      "postSize": 0.1,
+      "topRailHeight": 0.04,
+      "groundClearance": 0,
+      "edgeInset": 0.015,
+      "slatGap": 0.01,
+      "postCap": "pyramid",
+      "baseStyle": "grounded",
+      "showInfill": true,
+      "infillPlacement": "center",
+      "color": "#2b3038",
+      "style": "slat"
+    },
+    "stair_pacificnor0001": {
+      "object": "node",
+      "id": "stair_pacificnor0001",
+      "type": "stair",
+      "name": "Loft Stair",
+      "parentId": "level_pacificnor0001",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#9d6238",
+          "roughness": 0.72,
+          "metalness": 0.05,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "position": [
+        2.8,
+        0,
+        -0.8
+      ],
+      "rotation": 0,
+      "stairType": "straight",
+      "fromLevelId": null,
+      "toLevelId": null,
+      "slabOpeningMode": "none",
+      "openingOffset": 0,
+      "width": 0.95,
+      "totalRise": 2.7,
+      "stepCount": 13,
+      "thickness": 0.25,
+      "fillToFloor": true,
+      "innerRadius": 0.9,
+      "sweepAngle": 1.5707963267948966,
+      "topLandingMode": "none",
+      "topLandingDepth": 0.9,
+      "showCenterColumn": true,
+      "showStepSupports": true,
+      "railingMode": "both",
+      "railingHeight": 0.92,
+      "children": [
+        "sseg_pacificnor0001"
+      ]
+    },
+    "sseg_pacificnor0001": {
+      "object": "node",
+      "id": "sseg_pacificnor0001",
+      "type": "stair-segment",
+      "name": "Flight 1",
+      "parentId": "stair_pacificnor0001",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#9d6238",
+          "roughness": 0.72,
+          "metalness": 0.05,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": 0,
+      "segmentType": "stair",
+      "width": 0.95,
+      "length": 3.2,
+      "height": 2.7,
+      "stepCount": 13,
+      "attachmentSide": "front",
+      "fillToFloor": true,
+      "thickness": 0.25
+    },
+    "slab_pacificnor0004": {
+      "object": "node",
+      "id": "slab_pacificnor0004",
+      "type": "slab",
+      "name": "Sleeping Loft Floor",
+      "parentId": "level_pacificnor0002",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#cfa97e",
+          "roughness": 0.8,
+          "metalness": 0.02,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "polygon": [
+        [
+          -3.2,
+          -4.8
+        ],
+        [
+          3.2,
+          -4.8
+        ],
+        [
+          3.2,
+          0.2
+        ],
+        [
+          -3.2,
+          0.2
+        ]
+      ],
+      "holes": [],
+      "holeMetadata": [],
+      "elevation": 0.04,
+      "thickness": 0.14,
+      "recessed": false,
+      "autoFromWalls": false
+    },
+    "fence_pacificnor0002": {
+      "object": "node",
+      "id": "fence_pacificnor0002",
+      "type": "fence",
+      "name": "Loft Overlook Railing",
+      "parentId": "level_pacificnor0002",
+      "visible": true,
+      "metadata": {},
+      "children": [],
+      "material": {
+        "properties": {
+          "color": "#1e242b",
+          "roughness": 0.85,
+          "metalness": 0.02,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "start": [
+        -3.1,
+        0.15
+      ],
+      "end": [
+        3.1,
+        0.15
+      ],
+      "height": 1,
+      "thickness": 0.08,
+      "surfaceMode": "auto",
+      "transitionMode": "slope",
+      "transitionWidth": 0.8,
+      "baseHeight": 0.22,
+      "postSpacing": 2,
+      "picketSpacing": 0.27,
+      "patternDistribution": "automatic",
+      "patternAlignment": "center",
+      "patternCount": 4,
+      "patternRemainder": "leave",
+      "picketWidth": 0.07,
+      "picketTop": "flat",
+      "picketProfile": "level",
+      "picketTopClearance": 0.2,
+      "picketVariation": 0.23,
+      "picketRailProjection": 0.001,
+      "picketRailCount": 2,
+      "postSize": 0.1,
+      "topRailHeight": 0.04,
+      "groundClearance": 0,
+      "edgeInset": 0.015,
+      "slatGap": 0.01,
+      "postCap": "pyramid",
+      "baseStyle": "grounded",
+      "showInfill": true,
+      "infillPlacement": "center",
+      "color": "#1e242b",
+      "style": "slat"
+    },
+    "roof_pacificnor0001": {
+      "object": "node",
+      "id": "roof_pacificnor0001",
+      "type": "roof",
+      "name": "Roof Assembly",
+      "parentId": "level_pacificnor0001",
+      "visible": true,
+      "metadata": {},
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": 0,
+      "support": {
+        "kind": "level"
+      },
+      "children": [
+        "rseg_pacificnor0001"
+      ]
+    },
+    "rseg_pacificnor0001": {
+      "object": "node",
+      "id": "rseg_pacificnor0001",
+      "type": "roof-segment",
+      "name": "Steep A-Frame Metal Roof",
+      "parentId": "roof_pacificnor0001",
+      "visible": true,
+      "metadata": {},
+      "topMaterial": {
+        "properties": {
+          "color": "#1e242b",
+          "roughness": 0.72,
+          "metalness": 0.38,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "edgeMaterial": {
+        "properties": {
+          "color": "#0f172a",
+          "roughness": 0.65,
+          "metalness": 0.15,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "wallMaterial": {
+        "properties": {
+          "color": "#9d6238",
+          "roughness": 0.85,
+          "metalness": 0.02,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "position": [
+        0,
+        0,
+        -0.1
+      ],
+      "rotation": 0,
+      "roofType": "gable",
+      "width": 9.2,
+      "depth": 10.6,
+      "trim": {
+        "left": 0,
+        "right": 0,
+        "front": 0,
+        "back": 0,
+        "frontLeft": 0,
+        "frontRight": 0,
+        "backLeft": 0,
+        "backRight": 0,
+        "frontLeftX": 0,
+        "frontLeftZ": 0,
+        "frontRightX": 0,
+        "frontRightZ": 0,
+        "backLeftX": 0,
+        "backLeftZ": 0,
+        "backRightX": 0,
+        "backRightZ": 0
+      },
+      "wallHeight": 0.2,
+      "pitch": 56,
+      "wallThickness": 0.1,
+      "deckThickness": 0.12,
+      "overhang": 0.65,
+      "shingleThickness": 0.06,
+      "managedByParent": false,
+      "wallShell": "auto",
+      "shedInsetEndPanels": false,
+      "gambrelLowerWidthRatio": 0.5,
+      "gambrelLowerHeightRatio": 0.6,
+      "mansardSteepWidthRatio": 0.15,
+      "mansardSteepHeightRatio": 0.7,
+      "dutchHipWidthRatio": 0.25,
+      "dutchHipHeightRatio": 0.5,
+      "dutchWaistLengthRatio": 0.98,
+      "dutchGabletRake": 0.48,
+      "dutchTopRakeThickness": 0.21,
+      "children": [
+        "chimney_pacificnor0001"
+      ]
+    },
+    "chimney_pacificnor0001": {
+      "object": "node",
+      "id": "chimney_pacificnor0001",
+      "type": "chimney",
+      "name": "Chimney",
+      "parentId": "rseg_pacificnor0001",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#57534e",
+          "roughness": 0.9,
+          "metalness": 0.02,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "roofSegmentId": "rseg_pacificnor0001",
+      "position": [
+        -2.2,
+        0,
+        1.5
+      ],
+      "rotation": 0,
+      "bodyShape": "square",
+      "bodyHollowDepth": 0.6,
+      "bodyHollowMargin": 0.08,
+      "width": 0.85,
+      "depth": 0.7,
+      "heightAboveRidge": 0.95,
+      "cutoutOffset": 0,
+      "cornerBevel": 0,
+      "cap": true,
+      "capShape": "sloped",
+      "capOverhang": 0.04,
+      "capThickness": 0.08,
+      "flueCount": 1,
+      "flueShape": "round",
+      "flueHeight": 0.3,
+      "flueDiameter": 0.22,
+      "flueSpacing": 1,
+      "flueWallThickness": 0.02,
+      "shoulderStyle": "none",
+      "shoulderHeight": 0.5,
+      "shoulderExtent": 0.1,
+      "bandStyle": "none",
+      "bandHeight": 0.1,
+      "bandExtent": 0.04,
+      "bandOffset": 0.4,
+      "cricketStyle": "none",
+      "cricketLength": 0.6,
+      "cricketHeight": 0.4,
+      "cricketSide": "front",
+      "panelStyle": "none",
+      "panelDepth": 0.03,
+      "panelHeight": 0.8,
+      "panelOffsetTop": 0.15,
+      "panelMargin": 0.1
+    },
+    "zone_pacificnor0001": {
+      "object": "node",
+      "id": "zone_pacificnor0001",
+      "type": "zone",
+      "name": "Great Room & Kitchen",
+      "parentId": "level_pacificnor0001",
+      "visible": true,
+      "metadata": {},
+      "polygon": [
+        [
+          -4.2,
+          -1
+        ],
+        [
+          4.2,
+          -1
+        ],
+        [
+          4.2,
+          4.6
+        ],
+        [
+          -4.2,
+          4.6
+        ]
+      ],
+      "holes": [],
+      "autoFromWalls": false,
+      "boundaryWallIds": [],
+      "boundarySeparatorIds": [],
+      "spaceRole": "generic",
+      "roomNumber": "",
+      "enclosureStatus": "auto",
+      "floorFinish": "",
+      "wallFinish": "",
+      "ceilingFinish": "",
+      "ceilingHeight": 2.7,
+      "occupancy": "",
+      "clearDimensionPolicy": "none",
+      "color": "#38bdf8"
+    },
+    "zone_pacificnor0002": {
+      "object": "node",
+      "id": "zone_pacificnor0002",
+      "type": "zone",
+      "name": "Downstairs Bedroom",
+      "parentId": "level_pacificnor0001",
+      "visible": true,
+      "metadata": {},
+      "polygon": [
+        [
+          -4.2,
+          -4.8
+        ],
+        [
+          1.2,
+          -4.8
+        ],
+        [
+          1.2,
+          -1
+        ],
+        [
+          -4.2,
+          -1
+        ]
+      ],
+      "holes": [],
+      "autoFromWalls": false,
+      "boundaryWallIds": [],
+      "boundarySeparatorIds": [],
+      "spaceRole": "generic",
+      "roomNumber": "",
+      "enclosureStatus": "auto",
+      "floorFinish": "",
+      "wallFinish": "",
+      "ceilingFinish": "",
+      "ceilingHeight": 2.7,
+      "occupancy": "",
+      "clearDimensionPolicy": "none",
+      "color": "#818cf8"
+    },
+    "zone_pacificnor0003": {
+      "object": "node",
+      "id": "zone_pacificnor0003",
+      "type": "zone",
+      "name": "Full Bath",
+      "parentId": "level_pacificnor0001",
+      "visible": true,
+      "metadata": {},
+      "polygon": [
+        [
+          1.2,
+          -4.8
+        ],
+        [
+          4.2,
+          -4.8
+        ],
+        [
+          4.2,
+          -1
+        ],
+        [
+          1.2,
+          -1
+        ]
+      ],
+      "holes": [],
+      "autoFromWalls": false,
+      "boundaryWallIds": [],
+      "boundarySeparatorIds": [],
+      "spaceRole": "generic",
+      "roomNumber": "",
+      "enclosureStatus": "auto",
+      "floorFinish": "",
+      "wallFinish": "",
+      "ceilingFinish": "",
+      "ceilingHeight": 2.7,
+      "occupancy": "",
+      "clearDimensionPolicy": "none",
+      "color": "#2dd4bf"
+    },
+    "zone_pacificnor0004": {
+      "object": "node",
+      "id": "zone_pacificnor0004",
+      "type": "zone",
+      "name": "Primary Sleeping Loft",
+      "parentId": "level_pacificnor0002",
+      "visible": true,
+      "metadata": {},
+      "polygon": [
+        [
+          -3.2,
+          -4.8
+        ],
+        [
+          3.2,
+          -4.8
+        ],
+        [
+          3.2,
+          0.2
+        ],
+        [
+          -3.2,
+          0.2
+        ]
+      ],
+      "holes": [],
+      "autoFromWalls": false,
+      "boundaryWallIds": [],
+      "boundarySeparatorIds": [],
+      "spaceRole": "generic",
+      "roomNumber": "",
+      "enclosureStatus": "auto",
+      "floorFinish": "",
+      "wallFinish": "",
+      "ceilingFinish": "",
+      "ceilingHeight": 2.4,
+      "occupancy": "",
+      "clearDimensionPolicy": "none",
+      "color": "#a78bfa"
+    }
+  }
+}

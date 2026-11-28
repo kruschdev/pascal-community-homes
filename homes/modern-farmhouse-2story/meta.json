@@ -1,0 +1,50 @@
+{
+  "slug": "modern-farmhouse-2story",
+  "name": "Two-Story Modern Farmhouse",
+  "style": "Modern Farmhouse",
+  "author": "@kruschdev",
+  "license": "MIT",
+  "summary": "Spacious 2,890 sq ft two-story modern farmhouse with white vertical board-and-batten siding, black standing-seam metal gables, cedar-column front porch, 4 bedrooms, and 2-car garage.",
+  "areaSqFt": 2890,
+  "areaSqM": 268.5,
+  "stories": 2,
+  "bedrooms": 4,
+  "bathrooms": 3,
+  "garageBays": 2,
+  "lotDimensionsM": [
+    24,
+    22
+  ],
+  "roofType": "gable",
+  "climateZones": [
+    "IECC 4A Mixed-Humid",
+    "IECC 5A Cool-Humid",
+    "IECC 6A Cold-Humid"
+  ],
+  "tags": [
+    "farmhouse",
+    "2-story",
+    "standing-seam",
+    "board-and-batten",
+    "porch",
+    "garage",
+    "family"
+  ],
+  "features": [
+    "Crisp white board-and-batten with black standing-seam metal roof",
+    "Timber-column front porch under metal shed awning",
+    "Full 2-car carriage garage + mudroom entry",
+    "Upstairs primary suite, 3 guest bedrooms, and open staircase"
+  ],
+  "recommendedSkus": [
+    "CLO-GD40-1607",
+    "AND-400-TW3050",
+    "TSL-WC-GEN3-48A"
+  ],
+  "nodeCount": 52,
+  "wallCount": 12,
+  "roomCount": 5,
+  "scenePath": "homes/modern-farmhouse-2story/scene.pascal.json",
+  "thumbnailPath": "thumbnails/modern-farmhouse-2story.png",
+  "verified": true
+}

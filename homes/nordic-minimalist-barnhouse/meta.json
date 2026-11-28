@@ -1,0 +1,48 @@
+{
+  "slug": "nordic-minimalist-barnhouse",
+  "name": "Nordic Timber Barnhouse",
+  "style": "Nordic Minimalist",
+  "author": "@kruschdev",
+  "license": "MIT",
+  "summary": "Minimalist 2,150 sq ft two-story Nordic barnhouse in Shou Sugi Ban dark timber and standing-seam zinc with flush eaves, double-height birch living atrium, sauna wing, and cold-plunge deck.",
+  "areaSqFt": 2150,
+  "areaSqM": 199.7,
+  "stories": 2,
+  "bedrooms": 3,
+  "bathrooms": 2.5,
+  "garageBays": 0,
+  "lotDimensionsM": [
+    22,
+    19
+  ],
+  "roofType": "gable",
+  "climateZones": [
+    "IECC 6A Cold-Humid",
+    "IECC 7 Very-Cold"
+  ],
+  "tags": [
+    "nordic",
+    "barnhouse",
+    "minimalist",
+    "sauna",
+    "shou-sugi-ban",
+    "2-story",
+    "gable"
+  ],
+  "features": [
+    "Flush-eave 40-degree Nordic gable roof in zinc metal",
+    "Double-height great room atrium with birch interiors",
+    "Dedicated spa/sauna wing opening to cold-plunge deck",
+    "Three bedrooms with open second-floor gallery"
+  ],
+  "recommendedSkus": [
+    "AND-400-TW3050",
+    "TSL-WC-GEN3-48A"
+  ],
+  "nodeCount": 41,
+  "wallCount": 11,
+  "roomCount": 5,
+  "scenePath": "homes/nordic-minimalist-barnhouse/scene.pascal.json",
+  "thumbnailPath": "thumbnails/nordic-minimalist-barnhouse.png",
+  "verified": true
+}

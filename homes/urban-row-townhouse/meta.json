@@ -1,0 +1,49 @@
+{
+  "slug": "urban-row-townhouse",
+  "name": "Narrow-Lot Urban Row Townhouse",
+  "style": "Urban Townhouse",
+  "author": "@kruschdev",
+  "license": "MIT",
+  "summary": "Three-story narrow infill urban townhouse (20-ft width) combining brick ground level and charcoal upper cladding, tuck-under 1-car garage, 2nd-floor open living balcony, and rooftop terrace.",
+  "areaSqFt": 2060,
+  "areaSqM": 191.4,
+  "stories": 3,
+  "bedrooms": 3,
+  "bathrooms": 2.5,
+  "garageBays": 1,
+  "lotDimensionsM": [
+    9,
+    17
+  ],
+  "roofType": "flat",
+  "climateZones": [
+    "IECC 4A Mixed-Humid",
+    "IECC 5A Cool-Humid"
+  ],
+  "tags": [
+    "townhouse",
+    "urban",
+    "3-story",
+    "brick",
+    "narrow-lot",
+    "roof-deck",
+    "garage"
+  ],
+  "features": [
+    "20-ft narrow infill footprint across 3 full stories",
+    "Ground-floor tuck-under 1-car garage + flex office",
+    "Full 2nd-floor great room with front balcony French doors",
+    "Stacked interior staircases and rooftop deck parapet"
+  ],
+  "recommendedSkus": [
+    "CLO-GD40-0907",
+    "TSL-WC-GEN3-48A",
+    "AND-400-TW3050"
+  ],
+  "nodeCount": 48,
+  "wallCount": 14,
+  "roomCount": 5,
+  "scenePath": "homes/urban-row-townhouse/scene.pascal.json",
+  "thumbnailPath": "thumbnails/urban-row-townhouse.png",
+  "verified": true
+}

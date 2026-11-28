@@ -1,0 +1,48 @@
+{
+  "slug": "pacific-northwest-aframe",
+  "name": "Pacific Northwest A-Frame Cabin",
+  "style": "A-Frame / Cabin",
+  "author": "@kruschdev",
+  "license": "MIT",
+  "summary": "Iconic 1,420 sq ft mountain A-frame cabin with a dramatic 56-degree dark standing-seam metal roof, full-height cedar gable glazing, sleeping loft overlook, stone chimney, and wrap-around cedar deck.",
+  "areaSqFt": 1420,
+  "areaSqM": 131.9,
+  "stories": 2,
+  "bedrooms": 2,
+  "bathrooms": 2,
+  "garageBays": 0,
+  "lotDimensionsM": [
+    18,
+    19
+  ],
+  "roofType": "gable",
+  "climateZones": [
+    "IECC 5C Cool-Marine",
+    "IECC 6B Cold-Dry",
+    "IECC 7 Very-Cold"
+  ],
+  "tags": [
+    "a-frame",
+    "cabin",
+    "mountain",
+    "loft",
+    "cedar-deck",
+    "standing-seam",
+    "chimney"
+  ],
+  "features": [
+    "Dramatic 56-degree snow-shedding standing-seam roof",
+    "Full-width gable glass wall opening to wrap-around cedar deck",
+    "Open upstairs sleeping loft with overlook railing",
+    "Masonry wood-stove fireplace chimney"
+  ],
+  "recommendedSkus": [
+    "AND-400-TW3050"
+  ],
+  "nodeCount": 31,
+  "wallCount": 6,
+  "roomCount": 4,
+  "scenePath": "homes/pacific-northwest-aframe/scene.pascal.json",
+  "thumbnailPath": "thumbnails/pacific-northwest-aframe.png",
+  "verified": true
+}

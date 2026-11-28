@@ -1,0 +1,2307 @@
+{
+  "rootNodeIds": [
+    "site_urbanrowto0001"
+  ],
+  "nodes": {
+    "site_urbanrowto0001": {
+      "object": "node",
+      "id": "site_urbanrowto0001",
+      "type": "site",
+      "name": "Narrow-Lot Urban Row Townhouse Site",
+      "parentId": null,
+      "visible": true,
+      "metadata": {},
+      "polygon": {
+        "type": "polygon",
+        "points": [
+          [
+            -4.5,
+            -8.5
+          ],
+          [
+            4.5,
+            -8.5
+          ],
+          [
+            4.5,
+            8.5
+          ],
+          [
+            -4.5,
+            8.5
+          ]
+        ]
+      },
+      "children": [
+        "building_urbanrowto0001"
+      ],
+      "camera": {
+        "mode": "perspective",
+        "position": [
+          17.85,
+          13.94,
+          22.95
+        ],
+        "target": [
+          0,
+          1.4,
+          0
+        ]
+      }
+    },
+    "building_urbanrowto0001": {
+      "object": "node",
+      "id": "building_urbanrowto0001",
+      "type": "building",
+      "name": "Narrow-Lot Urban Row Townhouse",
+      "parentId": "site_urbanrowto0001",
+      "visible": true,
+      "metadata": {},
+      "children": [
+        "level_urbanrowto0001",
+        "level_urbanrowto0002",
+        "level_urbanrowto0003",
+        "level_urbanrowto0004"
+      ],
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "camera": {
+        "mode": "perspective",
+        "position": [
+          17.85,
+          13.94,
+          22.95
+        ],
+        "target": [
+          0,
+          1.4,
+          0
+        ]
+      }
+    },
+    "level_urbanrowto0001": {
+      "object": "node",
+      "id": "level_urbanrowto0001",
+      "type": "level",
+      "name": "Ground Floor",
+      "parentId": "building_urbanrowto0001",
+      "visible": true,
+      "metadata": {},
+      "children": [
+        "slab_urbanrowto0001",
+        "slab_urbanrowto0002",
+        "wall_urbanrowto0001",
+        "wall_urbanrowto0002",
+        "wall_urbanrowto0003",
+        "wall_urbanrowto0004",
+        "wall_urbanrowto0005",
+        "stair_urbanrowto0001",
+        "zone_urbanrowto0001",
+        "zone_urbanrowto0002"
+      ],
+      "level": 0,
+      "baseElevation": 0,
+      "height": 2.8
+    },
+    "level_urbanrowto0002": {
+      "object": "node",
+      "id": "level_urbanrowto0002",
+      "type": "level",
+      "name": "Main Living (2F)",
+      "parentId": "building_urbanrowto0001",
+      "visible": true,
+      "metadata": {},
+      "children": [
+        "slab_urbanrowto0003",
+        "slab_urbanrowto0004",
+        "wall_urbanrowto0006",
+        "wall_urbanrowto0007",
+        "wall_urbanrowto0008",
+        "wall_urbanrowto0009",
+        "stair_urbanrowto0002",
+        "zone_urbanrowto0003"
+      ],
+      "level": 1,
+      "baseElevation": 0,
+      "height": 2.9
+    },
+    "level_urbanrowto0003": {
+      "object": "node",
+      "id": "level_urbanrowto0003",
+      "type": "level",
+      "name": "Bedrooms (3F)",
+      "parentId": "building_urbanrowto0001",
+      "visible": true,
+      "metadata": {},
+      "children": [
+        "slab_urbanrowto0005",
+        "wall_urbanrowto0010",
+        "wall_urbanrowto0011",
+        "wall_urbanrowto0012",
+        "wall_urbanrowto0013",
+        "wall_urbanrowto0014",
+        "zone_urbanrowto0004",
+        "zone_urbanrowto0005"
+      ],
+      "level": 2,
+      "baseElevation": 0,
+      "height": 2.8
+    },
+    "level_urbanrowto0004": {
+      "object": "node",
+      "id": "level_urbanrowto0004",
+      "type": "level",
+      "name": "Roof Terrace",
+      "parentId": "building_urbanrowto0001",
+      "visible": true,
+      "metadata": {},
+      "children": [
+        "slab_urbanrowto0006",
+        "fence_urbanrowto0001",
+        "fence_urbanrowto0002",
+        "roof_urbanrowto0001"
+      ],
+      "level": 3,
+      "baseElevation": 0,
+      "height": 1.1
+    },
+    "slab_urbanrowto0001": {
+      "object": "node",
+      "id": "slab_urbanrowto0001",
+      "type": "slab",
+      "name": "Urban Lot",
+      "parentId": "level_urbanrowto0001",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#64748b",
+          "roughness": 0.8,
+          "metalness": 0.02,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "polygon": [
+        [
+          -4.5,
+          -8.5
+        ],
+        [
+          4.5,
+          -8.5
+        ],
+        [
+          4.5,
+          8.5
+        ],
+        [
+          -4.5,
+          8.5
+        ]
+      ],
+      "holes": [],
+      "holeMetadata": [],
+      "elevation": 0,
+      "thickness": 0.04,
+      "recessed": false,
+      "autoFromWalls": false
+    },
+    "slab_urbanrowto0002": {
+      "object": "node",
+      "id": "slab_urbanrowto0002",
+      "type": "slab",
+      "name": "Ground Slab",
+      "parentId": "level_urbanrowto0001",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#cbd5e1",
+          "roughness": 0.8,
+          "metalness": 0.02,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "polygon": [
+        [
+          -3.1,
+          -6.5
+        ],
+        [
+          3.1,
+          -6.5
+        ],
+        [
+          3.1,
+          5.5
+        ],
+        [
+          -3.1,
+          5.5
+        ]
+      ],
+      "holes": [],
+      "holeMetadata": [],
+      "elevation": 0.06,
+      "thickness": 0.14,
+      "recessed": false,
+      "autoFromWalls": false
+    },
+    "wall_urbanrowto0001": {
+      "object": "node",
+      "id": "wall_urbanrowto0001",
+      "type": "wall",
+      "name": "South Wall",
+      "parentId": "level_urbanrowto0001",
+      "visible": true,
+      "metadata": {},
+      "children": [
+        "door_urbanrowto0003"
+      ],
+      "interiorMaterial": {
+        "properties": {
+          "color": "#f8fafc",
+          "roughness": 0.9,
+          "metalness": 0,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "exteriorMaterial": {
+        "properties": {
+          "color": "#8b4337",
+          "roughness": 0.84,
+          "metalness": 0.03,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "thickness": 0.2,
+      "height": 2.8,
+      "start": [
+        -3.1,
+        5.5
+      ],
+      "end": [
+        3.1,
+        5.5
+      ],
+      "frontSide": "exterior",
+      "backSide": "interior"
+    },
+    "wall_urbanrowto0002": {
+      "object": "node",
+      "id": "wall_urbanrowto0002",
+      "type": "wall",
+      "name": "East Wall",
+      "parentId": "level_urbanrowto0001",
+      "visible": true,
+      "metadata": {},
+      "children": [],
+      "interiorMaterial": {
+        "properties": {
+          "color": "#f8fafc",
+          "roughness": 0.9,
+          "metalness": 0,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "exteriorMaterial": {
+        "properties": {
+          "color": "#8b4337",
+          "roughness": 0.84,
+          "metalness": 0.03,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "thickness": 0.2,
+      "height": 2.8,
+      "start": [
+        3.1,
+        5.5
+      ],
+      "end": [
+        3.1,
+        -6.5
+      ],
+      "frontSide": "exterior",
+      "backSide": "interior"
+    },
+    "wall_urbanrowto0003": {
+      "object": "node",
+      "id": "wall_urbanrowto0003",
+      "type": "wall",
+      "name": "North Wall",
+      "parentId": "level_urbanrowto0001",
+      "visible": true,
+      "metadata": {},
+      "children": [
+        "door_urbanrowto0001",
+        "door_urbanrowto0002"
+      ],
+      "interiorMaterial": {
+        "properties": {
+          "color": "#f8fafc",
+          "roughness": 0.9,
+          "metalness": 0,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "exteriorMaterial": {
+        "properties": {
+          "color": "#8b4337",
+          "roughness": 0.84,
+          "metalness": 0.03,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "thickness": 0.2,
+      "height": 2.8,
+      "start": [
+        3.1,
+        -6.5
+      ],
+      "end": [
+        -3.1,
+        -6.5
+      ],
+      "frontSide": "exterior",
+      "backSide": "interior"
+    },
+    "wall_urbanrowto0004": {
+      "object": "node",
+      "id": "wall_urbanrowto0004",
+      "type": "wall",
+      "name": "West Wall",
+      "parentId": "level_urbanrowto0001",
+      "visible": true,
+      "metadata": {},
+      "children": [],
+      "interiorMaterial": {
+        "properties": {
+          "color": "#f8fafc",
+          "roughness": 0.9,
+          "metalness": 0,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "exteriorMaterial": {
+        "properties": {
+          "color": "#8b4337",
+          "roughness": 0.84,
+          "metalness": 0.03,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "thickness": 0.2,
+      "height": 2.8,
+      "start": [
+        -3.1,
+        -6.5
+      ],
+      "end": [
+        -3.1,
+        5.5
+      ],
+      "frontSide": "exterior",
+      "backSide": "interior"
+    },
+    "wall_urbanrowto0005": {
+      "object": "node",
+      "id": "wall_urbanrowto0005",
+      "type": "wall",
+      "name": "Garage Back Wall",
+      "parentId": "level_urbanrowto0001",
+      "visible": true,
+      "metadata": {},
+      "children": [
+        "door_urbanrowto0004"
+      ],
+      "interiorMaterial": {
+        "properties": {
+          "color": "#f8fafc",
+          "roughness": 0.9,
+          "metalness": 0,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "exteriorMaterial": {
+        "properties": {
+          "color": "#f8fafc",
+          "roughness": 0.84,
+          "metalness": 0.03,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "thickness": 0.14,
+      "height": 2.8,
+      "start": [
+        -3.1,
+        0.2
+      ],
+      "end": [
+        3.1,
+        0.2
+      ],
+      "frontSide": "interior",
+      "backSide": "interior"
+    },
+    "door_urbanrowto0001": {
+      "object": "node",
+      "id": "door_urbanrowto0001",
+      "type": "door",
+      "name": "1-Car Tuck-Under Garage Door",
+      "parentId": "wall_urbanrowto0003",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#1e293b",
+          "roughness": 0.65,
+          "metalness": 0.08,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "position": [
+        1.9,
+        1.125,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "side": "front",
+      "floorThresholdVersion": 1,
+      "wallId": "wall_urbanrowto0003",
+      "width": 2.74,
+      "height": 2.25,
+      "constructionType": "framed",
+      "dimensionReference": "nominal",
+      "doorCategory": "garage",
+      "doorType": "garage-sectional",
+      "leafCount": 1,
+      "operationState": 0,
+      "slideDirection": "left",
+      "trackStyle": "none",
+      "garagePanelCount": 4,
+      "openingKind": "door",
+      "openingShape": "rectangle",
+      "openingRadiusMode": "all",
+      "openingTopRadii": [
+        0.15,
+        0.15
+      ],
+      "cornerRadius": 0.15,
+      "archHeight": 0.45,
+      "openingRevealRadius": 0.025,
+      "frameThickness": 0.05,
+      "threshold": true,
+      "thresholdHeight": 0.02,
+      "hingesSide": "left",
+      "swingDirection": "inward",
+      "swingAngle": 0,
+      "segments": [
+        {
+          "type": "panel",
+          "heightRatio": 1,
+          "columnRatios": [
+            1
+          ],
+          "dividerThickness": 0.02,
+          "panelDepth": 0.01,
+          "panelInset": 0.03
+        }
+      ],
+      "handle": false,
+      "handleHeight": 1.05,
+      "handleSide": "right",
+      "contentPadding": [
+        0.11,
+        0.11
+      ],
+      "doorCloser": false,
+      "panicBar": false,
+      "panicBarStyle": "crossbar",
+      "panicBarRods": false,
+      "panicBarHeight": 1
+    },
+    "door_urbanrowto0002": {
+      "object": "node",
+      "id": "door_urbanrowto0002",
+      "type": "door",
+      "name": "Townhouse Entry Door",
+      "parentId": "wall_urbanrowto0003",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#0f172a",
+          "roughness": 0.65,
+          "metalness": 0.08,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "position": [
+        4.8,
+        1.1,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "side": "front",
+      "floorThresholdVersion": 1,
+      "wallId": "wall_urbanrowto0003",
+      "width": 1,
+      "height": 2.2,
+      "constructionType": "framed",
+      "dimensionReference": "nominal",
+      "doorCategory": "interior",
+      "doorType": "hinged",
+      "leafCount": 1,
+      "operationState": 0,
+      "slideDirection": "left",
+      "trackStyle": "none",
+      "garagePanelCount": 4,
+      "openingKind": "door",
+      "openingShape": "rectangle",
+      "openingRadiusMode": "all",
+      "openingTopRadii": [
+        0.15,
+        0.15
+      ],
+      "cornerRadius": 0.15,
+      "archHeight": 0.45,
+      "openingRevealRadius": 0.025,
+      "frameThickness": 0.05,
+      "threshold": true,
+      "thresholdHeight": 0.02,
+      "hingesSide": "left",
+      "swingDirection": "inward",
+      "swingAngle": 0,
+      "segments": [
+        {
+          "type": "panel",
+          "heightRatio": 0.6,
+          "columnRatios": [
+            1
+          ],
+          "dividerThickness": 0.02,
+          "panelDepth": 0.01,
+          "panelInset": 0.03
+        },
+        {
+          "type": "glass",
+          "heightRatio": 0.4,
+          "columnRatios": [
+            1
+          ],
+          "dividerThickness": 0.02,
+          "panelDepth": 0.01,
+          "panelInset": 0.03
+        }
+      ],
+      "handle": true,
+      "handleHeight": 1.05,
+      "handleSide": "right",
+      "contentPadding": [
+        0.11,
+        0.11
+      ],
+      "doorCloser": false,
+      "panicBar": false,
+      "panicBarStyle": "crossbar",
+      "panicBarRods": false,
+      "panicBarHeight": 1
+    },
+    "door_urbanrowto0003": {
+      "object": "node",
+      "id": "door_urbanrowto0003",
+      "type": "door",
+      "name": "Rear Garden Slider",
+      "parentId": "wall_urbanrowto0001",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#1e293b",
+          "roughness": 0.65,
+          "metalness": 0.08,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "position": [
+        3.1,
+        1.1,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "side": "front",
+      "floorThresholdVersion": 1,
+      "wallId": "wall_urbanrowto0001",
+      "width": 2.4,
+      "height": 2.2,
+      "constructionType": "framed",
+      "dimensionReference": "nominal",
+      "doorCategory": "interior",
+      "doorType": "sliding",
+      "leafCount": 2,
+      "operationState": 0,
+      "slideDirection": "left",
+      "trackStyle": "none",
+      "garagePanelCount": 4,
+      "openingKind": "door",
+      "openingShape": "rectangle",
+      "openingRadiusMode": "all",
+      "openingTopRadii": [
+        0.15,
+        0.15
+      ],
+      "cornerRadius": 0.15,
+      "archHeight": 0.45,
+      "openingRevealRadius": 0.025,
+      "frameThickness": 0.05,
+      "threshold": true,
+      "thresholdHeight": 0.02,
+      "hingesSide": "left",
+      "swingDirection": "inward",
+      "swingAngle": 0,
+      "segments": [
+        {
+          "type": "glass",
+          "heightRatio": 1,
+          "columnRatios": [
+            1
+          ],
+          "dividerThickness": 0.03,
+          "panelDepth": 0.01,
+          "panelInset": 0.03
+        }
+      ],
+      "handle": true,
+      "handleHeight": 1.05,
+      "handleSide": "right",
+      "contentPadding": [
+        0.11,
+        0.11
+      ],
+      "doorCloser": false,
+      "panicBar": false,
+      "panicBarStyle": "crossbar",
+      "panicBarRods": false,
+      "panicBarHeight": 1
+    },
+    "door_urbanrowto0004": {
+      "object": "node",
+      "id": "door_urbanrowto0004",
+      "type": "door",
+      "name": "Door",
+      "parentId": "wall_urbanrowto0005",
+      "visible": true,
+      "metadata": {},
+      "position": [
+        4.8,
+        1.05,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "side": "front",
+      "floorThresholdVersion": 1,
+      "wallId": "wall_urbanrowto0005",
+      "width": 0.9,
+      "height": 2.1,
+      "constructionType": "framed",
+      "dimensionReference": "nominal",
+      "doorCategory": "interior",
+      "doorType": "hinged",
+      "leafCount": 1,
+      "operationState": 0,
+      "slideDirection": "left",
+      "trackStyle": "none",
+      "garagePanelCount": 4,
+      "openingKind": "door",
+      "openingShape": "rectangle",
+      "openingRadiusMode": "all",
+      "openingTopRadii": [
+        0.15,
+        0.15
+      ],
+      "cornerRadius": 0.15,
+      "archHeight": 0.45,
+      "openingRevealRadius": 0.025,
+      "frameThickness": 0.05,
+      "threshold": true,
+      "thresholdHeight": 0.02,
+      "hingesSide": "left",
+      "swingDirection": "inward",
+      "swingAngle": 0,
+      "segments": [
+        {
+          "type": "panel",
+          "heightRatio": 1,
+          "columnRatios": [
+            1
+          ],
+          "dividerThickness": 0.02,
+          "panelDepth": 0.01,
+          "panelInset": 0.03
+        }
+      ],
+      "handle": true,
+      "handleHeight": 1.05,
+      "handleSide": "right",
+      "contentPadding": [
+        0.11,
+        0.11
+      ],
+      "doorCloser": false,
+      "panicBar": false,
+      "panicBarStyle": "crossbar",
+      "panicBarRods": false,
+      "panicBarHeight": 1
+    },
+    "stair_urbanrowto0001": {
+      "object": "node",
+      "id": "stair_urbanrowto0001",
+      "type": "stair",
+      "name": "Ground to 2F Stair",
+      "parentId": "level_urbanrowto0001",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#b47644",
+          "roughness": 0.72,
+          "metalness": 0.05,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "position": [
+        2.1,
+        0,
+        -1.8
+      ],
+      "rotation": 0,
+      "stairType": "straight",
+      "fromLevelId": null,
+      "toLevelId": null,
+      "slabOpeningMode": "none",
+      "openingOffset": 0,
+      "width": 1,
+      "totalRise": 2.8,
+      "stepCount": 14,
+      "thickness": 0.25,
+      "fillToFloor": true,
+      "innerRadius": 0.9,
+      "sweepAngle": 1.5707963267948966,
+      "topLandingMode": "none",
+      "topLandingDepth": 0.9,
+      "showCenterColumn": true,
+      "showStepSupports": true,
+      "railingMode": "both",
+      "railingHeight": 0.92,
+      "children": [
+        "sseg_urbanrowto0001"
+      ]
+    },
+    "sseg_urbanrowto0001": {
+      "object": "node",
+      "id": "sseg_urbanrowto0001",
+      "type": "stair-segment",
+      "name": "Flight 1",
+      "parentId": "stair_urbanrowto0001",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#b47644",
+          "roughness": 0.72,
+          "metalness": 0.05,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": 0,
+      "segmentType": "stair",
+      "width": 1,
+      "length": 3.4,
+      "height": 2.8,
+      "stepCount": 14,
+      "attachmentSide": "front",
+      "fillToFloor": true,
+      "thickness": 0.25
+    },
+    "zone_urbanrowto0001": {
+      "object": "node",
+      "id": "zone_urbanrowto0001",
+      "type": "zone",
+      "name": "1-Car Garage & Foyer",
+      "parentId": "level_urbanrowto0001",
+      "visible": true,
+      "metadata": {},
+      "polygon": [
+        [
+          -3.1,
+          -6.5
+        ],
+        [
+          3.1,
+          -6.5
+        ],
+        [
+          3.1,
+          0.2
+        ],
+        [
+          -3.1,
+          0.2
+        ]
+      ],
+      "holes": [],
+      "autoFromWalls": false,
+      "boundaryWallIds": [],
+      "boundarySeparatorIds": [],
+      "spaceRole": "generic",
+      "roomNumber": "",
+      "enclosureStatus": "auto",
+      "floorFinish": "",
+      "wallFinish": "",
+      "ceilingFinish": "",
+      "ceilingHeight": 2.8,
+      "occupancy": "",
+      "clearDimensionPolicy": "none",
+      "color": "#64748b"
+    },
+    "zone_urbanrowto0002": {
+      "object": "node",
+      "id": "zone_urbanrowto0002",
+      "type": "zone",
+      "name": "Ground Flex Office",
+      "parentId": "level_urbanrowto0001",
+      "visible": true,
+      "metadata": {},
+      "polygon": [
+        [
+          -3.1,
+          0.2
+        ],
+        [
+          3.1,
+          0.2
+        ],
+        [
+          3.1,
+          5.5
+        ],
+        [
+          -3.1,
+          5.5
+        ]
+      ],
+      "holes": [],
+      "autoFromWalls": false,
+      "boundaryWallIds": [],
+      "boundarySeparatorIds": [],
+      "spaceRole": "generic",
+      "roomNumber": "",
+      "enclosureStatus": "auto",
+      "floorFinish": "",
+      "wallFinish": "",
+      "ceilingFinish": "",
+      "ceilingHeight": 2.8,
+      "occupancy": "",
+      "clearDimensionPolicy": "none",
+      "color": "#34d399"
+    },
+    "slab_urbanrowto0003": {
+      "object": "node",
+      "id": "slab_urbanrowto0003",
+      "type": "slab",
+      "name": "2F Floorplate",
+      "parentId": "level_urbanrowto0002",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#d4a373",
+          "roughness": 0.8,
+          "metalness": 0.02,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "polygon": [
+        [
+          -3.1,
+          -6.5
+        ],
+        [
+          3.1,
+          -6.5
+        ],
+        [
+          3.1,
+          5.5
+        ],
+        [
+          -3.1,
+          5.5
+        ]
+      ],
+      "holes": [],
+      "holeMetadata": [],
+      "elevation": 0.05,
+      "thickness": 0.16,
+      "recessed": false,
+      "autoFromWalls": false
+    },
+    "slab_urbanrowto0004": {
+      "object": "node",
+      "id": "slab_urbanrowto0004",
+      "type": "slab",
+      "name": "Front Balcony",
+      "parentId": "level_urbanrowto0002",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#475569",
+          "roughness": 0.8,
+          "metalness": 0.02,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "polygon": [
+        [
+          -3.1,
+          -7.8
+        ],
+        [
+          3.1,
+          -7.8
+        ],
+        [
+          3.1,
+          -6.5
+        ],
+        [
+          -3.1,
+          -6.5
+        ]
+      ],
+      "holes": [],
+      "holeMetadata": [],
+      "elevation": 0.05,
+      "thickness": 0.14,
+      "recessed": false,
+      "autoFromWalls": false
+    },
+    "wall_urbanrowto0006": {
+      "object": "node",
+      "id": "wall_urbanrowto0006",
+      "type": "wall",
+      "name": "South Wall",
+      "parentId": "level_urbanrowto0002",
+      "visible": true,
+      "metadata": {},
+      "children": [
+        "window_urbanrowto0001",
+        "window_urbanrowto0002"
+      ],
+      "interiorMaterial": {
+        "properties": {
+          "color": "#f8fafc",
+          "roughness": 0.9,
+          "metalness": 0,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "exteriorMaterial": {
+        "properties": {
+          "color": "#272c35",
+          "roughness": 0.84,
+          "metalness": 0.03,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "thickness": 0.2,
+      "height": 2.9,
+      "start": [
+        -3.1,
+        5.5
+      ],
+      "end": [
+        3.1,
+        5.5
+      ],
+      "frontSide": "exterior",
+      "backSide": "interior"
+    },
+    "wall_urbanrowto0007": {
+      "object": "node",
+      "id": "wall_urbanrowto0007",
+      "type": "wall",
+      "name": "East Wall",
+      "parentId": "level_urbanrowto0002",
+      "visible": true,
+      "metadata": {},
+      "children": [],
+      "interiorMaterial": {
+        "properties": {
+          "color": "#f8fafc",
+          "roughness": 0.9,
+          "metalness": 0,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "exteriorMaterial": {
+        "properties": {
+          "color": "#272c35",
+          "roughness": 0.84,
+          "metalness": 0.03,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "thickness": 0.2,
+      "height": 2.9,
+      "start": [
+        3.1,
+        5.5
+      ],
+      "end": [
+        3.1,
+        -6.5
+      ],
+      "frontSide": "exterior",
+      "backSide": "interior"
+    },
+    "wall_urbanrowto0008": {
+      "object": "node",
+      "id": "wall_urbanrowto0008",
+      "type": "wall",
+      "name": "North Wall",
+      "parentId": "level_urbanrowto0002",
+      "visible": true,
+      "metadata": {},
+      "children": [
+        "door_urbanrowto0005"
+      ],
+      "interiorMaterial": {
+        "properties": {
+          "color": "#f8fafc",
+          "roughness": 0.9,
+          "metalness": 0,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "exteriorMaterial": {
+        "properties": {
+          "color": "#272c35",
+          "roughness": 0.84,
+          "metalness": 0.03,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "thickness": 0.2,
+      "height": 2.9,
+      "start": [
+        3.1,
+        -6.5
+      ],
+      "end": [
+        -3.1,
+        -6.5
+      ],
+      "frontSide": "exterior",
+      "backSide": "interior"
+    },
+    "wall_urbanrowto0009": {
+      "object": "node",
+      "id": "wall_urbanrowto0009",
+      "type": "wall",
+      "name": "West Wall",
+      "parentId": "level_urbanrowto0002",
+      "visible": true,
+      "metadata": {},
+      "children": [],
+      "interiorMaterial": {
+        "properties": {
+          "color": "#f8fafc",
+          "roughness": 0.9,
+          "metalness": 0,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "exteriorMaterial": {
+        "properties": {
+          "color": "#272c35",
+          "roughness": 0.84,
+          "metalness": 0.03,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "thickness": 0.2,
+      "height": 2.9,
+      "start": [
+        -3.1,
+        -6.5
+      ],
+      "end": [
+        -3.1,
+        5.5
+      ],
+      "frontSide": "exterior",
+      "backSide": "interior"
+    },
+    "door_urbanrowto0005": {
+      "object": "node",
+      "id": "door_urbanrowto0005",
+      "type": "door",
+      "name": "Front Balcony French Doors",
+      "parentId": "wall_urbanrowto0008",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#0f172a",
+          "roughness": 0.65,
+          "metalness": 0.08,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "position": [
+        2.8,
+        1.175,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "side": "front",
+      "floorThresholdVersion": 1,
+      "wallId": "wall_urbanrowto0008",
+      "width": 3,
+      "height": 2.35,
+      "constructionType": "framed",
+      "dimensionReference": "nominal",
+      "doorCategory": "interior",
+      "doorType": "french",
+      "leafCount": 2,
+      "operationState": 0,
+      "slideDirection": "left",
+      "trackStyle": "none",
+      "garagePanelCount": 4,
+      "openingKind": "door",
+      "openingShape": "rectangle",
+      "openingRadiusMode": "all",
+      "openingTopRadii": [
+        0.15,
+        0.15
+      ],
+      "cornerRadius": 0.15,
+      "archHeight": 0.45,
+      "openingRevealRadius": 0.025,
+      "frameThickness": 0.05,
+      "threshold": true,
+      "thresholdHeight": 0.02,
+      "hingesSide": "left",
+      "swingDirection": "inward",
+      "swingAngle": 0,
+      "segments": [
+        {
+          "type": "glass",
+          "heightRatio": 1,
+          "columnRatios": [
+            1
+          ],
+          "dividerThickness": 0.03,
+          "panelDepth": 0.01,
+          "panelInset": 0.03
+        }
+      ],
+      "handle": true,
+      "handleHeight": 1.05,
+      "handleSide": "right",
+      "contentPadding": [
+        0.11,
+        0.11
+      ],
+      "doorCloser": false,
+      "panicBar": false,
+      "panicBarStyle": "crossbar",
+      "panicBarRods": false,
+      "panicBarHeight": 1
+    },
+    "window_urbanrowto0001": {
+      "object": "node",
+      "id": "window_urbanrowto0001",
+      "type": "window",
+      "name": "Window",
+      "parentId": "wall_urbanrowto0006",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#0f172a",
+          "roughness": 0.5,
+          "metalness": 0.12,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "position": [
+        2,
+        1.5,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "floorThresholdVersion": 1,
+      "wallId": "wall_urbanrowto0006",
+      "width": 2.2,
+      "height": 1.6,
+      "constructionType": "framed",
+      "dimensionReference": "nominal",
+      "openingKind": "window",
+      "windowType": "fixed",
+      "operationState": 0,
+      "awningDirection": "up",
+      "casementStyle": "single",
+      "hingesSide": "left",
+      "openingShape": "rectangle",
+      "openingRadiusMode": "all",
+      "openingCornerRadii": [
+        0.15,
+        0.15,
+        0.15,
+        0.15
+      ],
+      "cornerRadius": 0.15,
+      "archHeight": 0.35,
+      "openingRevealRadius": 0.025,
+      "frameThickness": 0.05,
+      "columnRatios": [
+        0.5,
+        0.5
+      ],
+      "rowRatios": [
+        0.5,
+        0.5
+      ],
+      "columnDividerThickness": 0.03,
+      "rowDividerThickness": 0.03,
+      "sill": true,
+      "sillDepth": 0.08,
+      "sillThickness": 0.03,
+      "shutters": "none"
+    },
+    "window_urbanrowto0002": {
+      "object": "node",
+      "id": "window_urbanrowto0002",
+      "type": "window",
+      "name": "Window",
+      "parentId": "wall_urbanrowto0006",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#0f172a",
+          "roughness": 0.5,
+          "metalness": 0.12,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "position": [
+        4.6,
+        1.5,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "floorThresholdVersion": 1,
+      "wallId": "wall_urbanrowto0006",
+      "width": 1.6,
+      "height": 1.6,
+      "constructionType": "framed",
+      "dimensionReference": "nominal",
+      "openingKind": "window",
+      "windowType": "fixed",
+      "operationState": 0,
+      "awningDirection": "up",
+      "casementStyle": "single",
+      "hingesSide": "left",
+      "openingShape": "rectangle",
+      "openingRadiusMode": "all",
+      "openingCornerRadii": [
+        0.15,
+        0.15,
+        0.15,
+        0.15
+      ],
+      "cornerRadius": 0.15,
+      "archHeight": 0.35,
+      "openingRevealRadius": 0.025,
+      "frameThickness": 0.05,
+      "columnRatios": [
+        1
+      ],
+      "rowRatios": [
+        0.5,
+        0.5
+      ],
+      "columnDividerThickness": 0.03,
+      "rowDividerThickness": 0.03,
+      "sill": true,
+      "sillDepth": 0.08,
+      "sillThickness": 0.03,
+      "shutters": "none"
+    },
+    "stair_urbanrowto0002": {
+      "object": "node",
+      "id": "stair_urbanrowto0002",
+      "type": "stair",
+      "name": "2F to 3F Stair",
+      "parentId": "level_urbanrowto0002",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#b47644",
+          "roughness": 0.72,
+          "metalness": 0.05,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "position": [
+        2.1,
+        0,
+        -1.8
+      ],
+      "rotation": 0,
+      "stairType": "straight",
+      "fromLevelId": null,
+      "toLevelId": null,
+      "slabOpeningMode": "none",
+      "openingOffset": 0,
+      "width": 1,
+      "totalRise": 2.9,
+      "stepCount": 14,
+      "thickness": 0.25,
+      "fillToFloor": true,
+      "innerRadius": 0.9,
+      "sweepAngle": 1.5707963267948966,
+      "topLandingMode": "none",
+      "topLandingDepth": 0.9,
+      "showCenterColumn": true,
+      "showStepSupports": true,
+      "railingMode": "both",
+      "railingHeight": 0.92,
+      "children": [
+        "sseg_urbanrowto0002"
+      ]
+    },
+    "sseg_urbanrowto0002": {
+      "object": "node",
+      "id": "sseg_urbanrowto0002",
+      "type": "stair-segment",
+      "name": "Flight 1",
+      "parentId": "stair_urbanrowto0002",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#b47644",
+          "roughness": 0.72,
+          "metalness": 0.05,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": 0,
+      "segmentType": "stair",
+      "width": 1,
+      "length": 3.4,
+      "height": 2.9,
+      "stepCount": 14,
+      "attachmentSide": "front",
+      "fillToFloor": true,
+      "thickness": 0.25
+    },
+    "zone_urbanrowto0003": {
+      "object": "node",
+      "id": "zone_urbanrowto0003",
+      "type": "zone",
+      "name": "Open Living, Dining & Kitchen",
+      "parentId": "level_urbanrowto0002",
+      "visible": true,
+      "metadata": {},
+      "polygon": [
+        [
+          -3.1,
+          -6.5
+        ],
+        [
+          3.1,
+          -6.5
+        ],
+        [
+          3.1,
+          5.5
+        ],
+        [
+          -3.1,
+          5.5
+        ]
+      ],
+      "holes": [],
+      "autoFromWalls": false,
+      "boundaryWallIds": [],
+      "boundarySeparatorIds": [],
+      "spaceRole": "generic",
+      "roomNumber": "",
+      "enclosureStatus": "auto",
+      "floorFinish": "",
+      "wallFinish": "",
+      "ceilingFinish": "",
+      "ceilingHeight": 2.9,
+      "occupancy": "",
+      "clearDimensionPolicy": "none",
+      "color": "#38bdf8"
+    },
+    "slab_urbanrowto0005": {
+      "object": "node",
+      "id": "slab_urbanrowto0005",
+      "type": "slab",
+      "name": "3F Floorplate",
+      "parentId": "level_urbanrowto0003",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#d4a373",
+          "roughness": 0.8,
+          "metalness": 0.02,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "polygon": [
+        [
+          -3.1,
+          -6.5
+        ],
+        [
+          3.1,
+          -6.5
+        ],
+        [
+          3.1,
+          5.5
+        ],
+        [
+          -3.1,
+          5.5
+        ]
+      ],
+      "holes": [],
+      "holeMetadata": [],
+      "elevation": 0.05,
+      "thickness": 0.16,
+      "recessed": false,
+      "autoFromWalls": false
+    },
+    "wall_urbanrowto0010": {
+      "object": "node",
+      "id": "wall_urbanrowto0010",
+      "type": "wall",
+      "name": "South Wall",
+      "parentId": "level_urbanrowto0003",
+      "visible": true,
+      "metadata": {},
+      "children": [
+        "window_urbanrowto0004"
+      ],
+      "interiorMaterial": {
+        "properties": {
+          "color": "#f8fafc",
+          "roughness": 0.9,
+          "metalness": 0,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "exteriorMaterial": {
+        "properties": {
+          "color": "#272c35",
+          "roughness": 0.84,
+          "metalness": 0.03,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "thickness": 0.2,
+      "height": 2.8,
+      "start": [
+        -3.1,
+        5.5
+      ],
+      "end": [
+        3.1,
+        5.5
+      ],
+      "frontSide": "exterior",
+      "backSide": "interior"
+    },
+    "wall_urbanrowto0011": {
+      "object": "node",
+      "id": "wall_urbanrowto0011",
+      "type": "wall",
+      "name": "East Wall",
+      "parentId": "level_urbanrowto0003",
+      "visible": true,
+      "metadata": {},
+      "children": [],
+      "interiorMaterial": {
+        "properties": {
+          "color": "#f8fafc",
+          "roughness": 0.9,
+          "metalness": 0,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "exteriorMaterial": {
+        "properties": {
+          "color": "#272c35",
+          "roughness": 0.84,
+          "metalness": 0.03,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "thickness": 0.2,
+      "height": 2.8,
+      "start": [
+        3.1,
+        5.5
+      ],
+      "end": [
+        3.1,
+        -6.5
+      ],
+      "frontSide": "exterior",
+      "backSide": "interior"
+    },
+    "wall_urbanrowto0012": {
+      "object": "node",
+      "id": "wall_urbanrowto0012",
+      "type": "wall",
+      "name": "North Wall",
+      "parentId": "level_urbanrowto0003",
+      "visible": true,
+      "metadata": {},
+      "children": [
+        "window_urbanrowto0003"
+      ],
+      "interiorMaterial": {
+        "properties": {
+          "color": "#f8fafc",
+          "roughness": 0.9,
+          "metalness": 0,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "exteriorMaterial": {
+        "properties": {
+          "color": "#272c35",
+          "roughness": 0.84,
+          "metalness": 0.03,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "thickness": 0.2,
+      "height": 2.8,
+      "start": [
+        3.1,
+        -6.5
+      ],
+      "end": [
+        -3.1,
+        -6.5
+      ],
+      "frontSide": "exterior",
+      "backSide": "interior"
+    },
+    "wall_urbanrowto0013": {
+      "object": "node",
+      "id": "wall_urbanrowto0013",
+      "type": "wall",
+      "name": "West Wall",
+      "parentId": "level_urbanrowto0003",
+      "visible": true,
+      "metadata": {},
+      "children": [],
+      "interiorMaterial": {
+        "properties": {
+          "color": "#f8fafc",
+          "roughness": 0.9,
+          "metalness": 0,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "exteriorMaterial": {
+        "properties": {
+          "color": "#272c35",
+          "roughness": 0.84,
+          "metalness": 0.03,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "thickness": 0.2,
+      "height": 2.8,
+      "start": [
+        -3.1,
+        -6.5
+      ],
+      "end": [
+        -3.1,
+        5.5
+      ],
+      "frontSide": "exterior",
+      "backSide": "interior"
+    },
+    "wall_urbanrowto0014": {
+      "object": "node",
+      "id": "wall_urbanrowto0014",
+      "type": "wall",
+      "name": "3F Suite Divider",
+      "parentId": "level_urbanrowto0003",
+      "visible": true,
+      "metadata": {},
+      "children": [],
+      "interiorMaterial": {
+        "properties": {
+          "color": "#f8fafc",
+          "roughness": 0.9,
+          "metalness": 0,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "exteriorMaterial": {
+        "properties": {
+          "color": "#f8fafc",
+          "roughness": 0.84,
+          "metalness": 0.03,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "thickness": 0.12,
+      "height": 2.8,
+      "start": [
+        -3.1,
+        -0.5
+      ],
+      "end": [
+        3.1,
+        -0.5
+      ],
+      "frontSide": "interior",
+      "backSide": "interior"
+    },
+    "window_urbanrowto0003": {
+      "object": "node",
+      "id": "window_urbanrowto0003",
+      "type": "window",
+      "name": "Primary Front Window",
+      "parentId": "wall_urbanrowto0012",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#0f172a",
+          "roughness": 0.5,
+          "metalness": 0.12,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "position": [
+        3.1,
+        1.6,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "floorThresholdVersion": 1,
+      "wallId": "wall_urbanrowto0012",
+      "width": 3.4,
+      "height": 1.6,
+      "constructionType": "framed",
+      "dimensionReference": "nominal",
+      "openingKind": "window",
+      "windowType": "fixed",
+      "operationState": 0,
+      "awningDirection": "up",
+      "casementStyle": "single",
+      "hingesSide": "left",
+      "openingShape": "rectangle",
+      "openingRadiusMode": "all",
+      "openingCornerRadii": [
+        0.15,
+        0.15,
+        0.15,
+        0.15
+      ],
+      "cornerRadius": 0.15,
+      "archHeight": 0.35,
+      "openingRevealRadius": 0.025,
+      "frameThickness": 0.05,
+      "columnRatios": [
+        0.33,
+        0.34,
+        0.33
+      ],
+      "rowRatios": [
+        0.5,
+        0.5
+      ],
+      "columnDividerThickness": 0.03,
+      "rowDividerThickness": 0.03,
+      "sill": true,
+      "sillDepth": 0.08,
+      "sillThickness": 0.03,
+      "shutters": "none"
+    },
+    "window_urbanrowto0004": {
+      "object": "node",
+      "id": "window_urbanrowto0004",
+      "type": "window",
+      "name": "Rear Bedroom Window",
+      "parentId": "wall_urbanrowto0010",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#0f172a",
+          "roughness": 0.5,
+          "metalness": 0.12,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "position": [
+        3.1,
+        1.6,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "floorThresholdVersion": 1,
+      "wallId": "wall_urbanrowto0010",
+      "width": 2.6,
+      "height": 1.5,
+      "constructionType": "framed",
+      "dimensionReference": "nominal",
+      "openingKind": "window",
+      "windowType": "fixed",
+      "operationState": 0,
+      "awningDirection": "up",
+      "casementStyle": "single",
+      "hingesSide": "left",
+      "openingShape": "rectangle",
+      "openingRadiusMode": "all",
+      "openingCornerRadii": [
+        0.15,
+        0.15,
+        0.15,
+        0.15
+      ],
+      "cornerRadius": 0.15,
+      "archHeight": 0.35,
+      "openingRevealRadius": 0.025,
+      "frameThickness": 0.05,
+      "columnRatios": [
+        0.5,
+        0.5
+      ],
+      "rowRatios": [
+        0.5,
+        0.5
+      ],
+      "columnDividerThickness": 0.03,
+      "rowDividerThickness": 0.03,
+      "sill": true,
+      "sillDepth": 0.08,
+      "sillThickness": 0.03,
+      "shutters": "none"
+    },
+    "zone_urbanrowto0004": {
+      "object": "node",
+      "id": "zone_urbanrowto0004",
+      "type": "zone",
+      "name": "Primary Bedroom",
+      "parentId": "level_urbanrowto0003",
+      "visible": true,
+      "metadata": {},
+      "polygon": [
+        [
+          -3.1,
+          -6.5
+        ],
+        [
+          3.1,
+          -6.5
+        ],
+        [
+          3.1,
+          -0.5
+        ],
+        [
+          -3.1,
+          -0.5
+        ]
+      ],
+      "holes": [],
+      "autoFromWalls": false,
+      "boundaryWallIds": [],
+      "boundarySeparatorIds": [],
+      "spaceRole": "generic",
+      "roomNumber": "",
+      "enclosureStatus": "auto",
+      "floorFinish": "",
+      "wallFinish": "",
+      "ceilingFinish": "",
+      "ceilingHeight": 2.8,
+      "occupancy": "",
+      "clearDimensionPolicy": "none",
+      "color": "#818cf8"
+    },
+    "zone_urbanrowto0005": {
+      "object": "node",
+      "id": "zone_urbanrowto0005",
+      "type": "zone",
+      "name": "Bedroom 2 & Bath",
+      "parentId": "level_urbanrowto0003",
+      "visible": true,
+      "metadata": {},
+      "polygon": [
+        [
+          -3.1,
+          -0.5
+        ],
+        [
+          3.1,
+          -0.5
+        ],
+        [
+          3.1,
+          5.5
+        ],
+        [
+          -3.1,
+          5.5
+        ]
+      ],
+      "holes": [],
+      "autoFromWalls": false,
+      "boundaryWallIds": [],
+      "boundarySeparatorIds": [],
+      "spaceRole": "generic",
+      "roomNumber": "",
+      "enclosureStatus": "auto",
+      "floorFinish": "",
+      "wallFinish": "",
+      "ceilingFinish": "",
+      "ceilingHeight": 2.8,
+      "occupancy": "",
+      "clearDimensionPolicy": "none",
+      "color": "#a78bfa"
+    },
+    "slab_urbanrowto0006": {
+      "object": "node",
+      "id": "slab_urbanrowto0006",
+      "type": "slab",
+      "name": "Roof Terrace Deck",
+      "parentId": "level_urbanrowto0004",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#a16236",
+          "roughness": 0.8,
+          "metalness": 0.02,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "polygon": [
+        [
+          -3.1,
+          -6.5
+        ],
+        [
+          3.1,
+          -6.5
+        ],
+        [
+          3.1,
+          5.5
+        ],
+        [
+          -3.1,
+          5.5
+        ]
+      ],
+      "holes": [],
+      "holeMetadata": [],
+      "elevation": 0.05,
+      "thickness": 0.14,
+      "recessed": false,
+      "autoFromWalls": false
+    },
+    "fence_urbanrowto0001": {
+      "object": "node",
+      "id": "fence_urbanrowto0001",
+      "type": "fence",
+      "name": "Roof Guardrail Front",
+      "parentId": "level_urbanrowto0004",
+      "visible": true,
+      "metadata": {},
+      "children": [],
+      "material": {
+        "properties": {
+          "color": "#1e293b",
+          "roughness": 0.85,
+          "metalness": 0.02,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "start": [
+        -3,
+        -6.4
+      ],
+      "end": [
+        3,
+        -6.4
+      ],
+      "height": 1.1,
+      "thickness": 0.08,
+      "surfaceMode": "auto",
+      "transitionMode": "slope",
+      "transitionWidth": 0.8,
+      "baseHeight": 0.22,
+      "postSpacing": 2,
+      "picketSpacing": 0.27,
+      "patternDistribution": "automatic",
+      "patternAlignment": "center",
+      "patternCount": 4,
+      "patternRemainder": "leave",
+      "picketWidth": 0.07,
+      "picketTop": "flat",
+      "picketProfile": "level",
+      "picketTopClearance": 0.2,
+      "picketVariation": 0.23,
+      "picketRailProjection": 0.001,
+      "picketRailCount": 2,
+      "postSize": 0.1,
+      "topRailHeight": 0.04,
+      "groundClearance": 0,
+      "edgeInset": 0.015,
+      "slatGap": 0.01,
+      "postCap": "pyramid",
+      "baseStyle": "grounded",
+      "showInfill": true,
+      "infillPlacement": "center",
+      "color": "#1e293b",
+      "style": "slat"
+    },
+    "fence_urbanrowto0002": {
+      "object": "node",
+      "id": "fence_urbanrowto0002",
+      "type": "fence",
+      "name": "Roof Guardrail Rear",
+      "parentId": "level_urbanrowto0004",
+      "visible": true,
+      "metadata": {},
+      "children": [],
+      "material": {
+        "properties": {
+          "color": "#1e293b",
+          "roughness": 0.85,
+          "metalness": 0.02,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "start": [
+        -3,
+        5.4
+      ],
+      "end": [
+        3,
+        5.4
+      ],
+      "height": 1.1,
+      "thickness": 0.08,
+      "surfaceMode": "auto",
+      "transitionMode": "slope",
+      "transitionWidth": 0.8,
+      "baseHeight": 0.22,
+      "postSpacing": 2,
+      "picketSpacing": 0.27,
+      "patternDistribution": "automatic",
+      "patternAlignment": "center",
+      "patternCount": 4,
+      "patternRemainder": "leave",
+      "picketWidth": 0.07,
+      "picketTop": "flat",
+      "picketProfile": "level",
+      "picketTopClearance": 0.2,
+      "picketVariation": 0.23,
+      "picketRailProjection": 0.001,
+      "picketRailCount": 2,
+      "postSize": 0.1,
+      "topRailHeight": 0.04,
+      "groundClearance": 0,
+      "edgeInset": 0.015,
+      "slatGap": 0.01,
+      "postCap": "pyramid",
+      "baseStyle": "grounded",
+      "showInfill": true,
+      "infillPlacement": "center",
+      "color": "#1e293b",
+      "style": "slat"
+    },
+    "roof_urbanrowto0001": {
+      "object": "node",
+      "id": "roof_urbanrowto0001",
+      "type": "roof",
+      "name": "Roof Assembly",
+      "parentId": "level_urbanrowto0004",
+      "visible": true,
+      "metadata": {},
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": 0,
+      "support": {
+        "kind": "level"
+      },
+      "children": [
+        "rseg_urbanrowto0001"
+      ]
+    },
+    "rseg_urbanrowto0001": {
+      "object": "node",
+      "id": "rseg_urbanrowto0001",
+      "type": "roof-segment",
+      "name": "Townhouse Roof Cap",
+      "parentId": "roof_urbanrowto0001",
+      "visible": true,
+      "metadata": {},
+      "topMaterial": {
+        "properties": {
+          "color": "#334155",
+          "roughness": 0.72,
+          "metalness": 0.12,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "edgeMaterial": {
+        "properties": {
+          "color": "#0f172a",
+          "roughness": 0.65,
+          "metalness": 0.15,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "wallMaterial": {
+        "properties": {
+          "color": "#272c35",
+          "roughness": 0.85,
+          "metalness": 0.02,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "position": [
+        0,
+        0,
+        -0.5
+      ],
+      "rotation": 0,
+      "roofType": "flat",
+      "width": 6.5,
+      "depth": 12.3,
+      "trim": {
+        "left": 0,
+        "right": 0,
+        "front": 0,
+        "back": 0,
+        "frontLeft": 0,
+        "frontRight": 0,
+        "backLeft": 0,
+        "backRight": 0,
+        "frontLeftX": 0,
+        "frontLeftZ": 0,
+        "frontRightX": 0,
+        "frontRightZ": 0,
+        "backLeftX": 0,
+        "backLeftZ": 0,
+        "backRightX": 0,
+        "backRightZ": 0
+      },
+      "wallHeight": 0.35,
+      "pitch": 2,
+      "wallThickness": 0.1,
+      "deckThickness": 0.12,
+      "overhang": 0.2,
+      "shingleThickness": 0.06,
+      "managedByParent": false,
+      "wallShell": "auto",
+      "shedInsetEndPanels": false,
+      "gambrelLowerWidthRatio": 0.5,
+      "gambrelLowerHeightRatio": 0.6,
+      "mansardSteepWidthRatio": 0.15,
+      "mansardSteepHeightRatio": 0.7,
+      "dutchHipWidthRatio": 0.25,
+      "dutchHipHeightRatio": 0.5,
+      "dutchWaistLengthRatio": 0.98,
+      "dutchGabletRake": 0.48,
+      "dutchTopRakeThickness": 0.21,
+      "children": []
+    }
+  }
+}

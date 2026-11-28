@@ -1,0 +1,49 @@
+{
+  "slug": "backyard-studio-adu",
+  "name": "Modern Backyard Studio ADU",
+  "style": "ADU / Tiny",
+  "author": "@kruschdev",
+  "license": "MIT",
+  "summary": "Compact 640 sq ft detached backyard ADU with mono-pitch standing-seam roof, Western Red Cedar front accent cladding, private deck, full galley kitchen, and 1-bedroom suite.",
+  "areaSqFt": 640,
+  "areaSqM": 59.5,
+  "stories": 1,
+  "bedrooms": 1,
+  "bathrooms": 1,
+  "garageBays": 0,
+  "lotDimensionsM": [
+    12,
+    11
+  ],
+  "roofType": "shed",
+  "climateZones": [
+    "IECC 3C Marine",
+    "IECC 4C Marine",
+    "IECC 3B Warm-Dry"
+  ],
+  "tags": [
+    "adu",
+    "backyard",
+    "studio",
+    "shed-roof",
+    "cedar",
+    "modern",
+    "compact"
+  ],
+  "features": [
+    "640 sq ft California/Oregon ADU footprint",
+    "Mono-pitch metal roof with deep front deck overhang",
+    "Full 1-bed / 1-bath layout with pocket door bath",
+    "Cedar accent facade and kitchen clerestory window"
+  ],
+  "recommendedSkus": [
+    "AND-400-TW3050",
+    "TSL-WC-GEN3-48A"
+  ],
+  "nodeCount": 29,
+  "wallCount": 7,
+  "roomCount": 4,
+  "scenePath": "homes/backyard-studio-adu/scene.pascal.json",
+  "thumbnailPath": "thumbnails/backyard-studio-adu.png",
+  "verified": true
+}

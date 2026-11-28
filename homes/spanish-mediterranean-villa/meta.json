@@ -1,0 +1,48 @@
+{
+  "slug": "spanish-mediterranean-villa",
+  "name": "Mediterranean Courtyard Villa",
+  "style": "Mediterranean",
+  "author": "@kruschdev",
+  "license": "MIT",
+  "summary": "Warm 2,720 sq ft Spanish Mediterranean courtyard villa with cream stucco walls, terracotta hipped tile roofs, arched double entry and French doors, colonnaded loggia, fountain courtyard, and guest casita.",
+  "areaSqFt": 2720,
+  "areaSqM": 252.7,
+  "stories": 1,
+  "bedrooms": 3,
+  "bathrooms": 3,
+  "garageBays": 0,
+  "lotDimensionsM": [
+    23,
+    22
+  ],
+  "roofType": "hip",
+  "climateZones": [
+    "IECC 2B Hot-Dry",
+    "IECC 3B Warm-Dry",
+    "IECC 3C Marine"
+  ],
+  "tags": [
+    "mediterranean",
+    "spanish",
+    "villa",
+    "courtyard",
+    "terracotta",
+    "arches",
+    "casita"
+  ],
+  "features": [
+    "Terracotta hipped roof pavilions wrapping a tiled fountain courtyard",
+    "Arched double entry doors, arched French doors, and arched windows",
+    "Round stucco columns forming a shaded courtyard loggia",
+    "Private detached-feel East Guest Casita wing"
+  ],
+  "recommendedSkus": [
+    "AND-400-TW3050"
+  ],
+  "nodeCount": 43,
+  "wallCount": 11,
+  "roomCount": 6,
+  "scenePath": "homes/spanish-mediterranean-villa/scene.pascal.json",
+  "thumbnailPath": "thumbnails/spanish-mediterranean-villa.png",
+  "verified": true
+}

@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.demo-scratch/
+*.log
+*.tgz
+.DS_Store
+.agent/
+.env
+.env.local

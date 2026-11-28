@@ -1,0 +1,47 @@
+{
+  "slug": "craftsman-bungalow",
+  "name": "American Craftsman Bungalow",
+  "style": "Craftsman",
+  "author": "@kruschdev",
+  "license": "MIT",
+  "summary": "Classic 1,780 sq ft Craftsman bungalow featuring sage horizontal clapboard, crisp white trim, four stone-pier front porch columns under a nested gable roof, and a stone chimney.",
+  "areaSqFt": 1780,
+  "areaSqM": 165.4,
+  "stories": 1,
+  "bedrooms": 3,
+  "bathrooms": 2,
+  "garageBays": 0,
+  "lotDimensionsM": [
+    18,
+    20
+  ],
+  "roofType": "gable",
+  "climateZones": [
+    "IECC 4C Marine",
+    "IECC 5A Cool-Humid",
+    "IECC 4A Mixed-Humid"
+  ],
+  "tags": [
+    "craftsman",
+    "bungalow",
+    "front-porch",
+    "gable",
+    "classic",
+    "single-story"
+  ],
+  "features": [
+    "Full-width covered Craftsman front porch with stone piers",
+    "Nested front-gable roof with 2-foot overhanging eaves",
+    "Divided-lite triple parlor windows and French rear doors",
+    "Exterior stone fireplace chimney"
+  ],
+  "recommendedSkus": [
+    "AND-400-TW3050"
+  ],
+  "nodeCount": 43,
+  "wallCount": 8,
+  "roomCount": 6,
+  "scenePath": "homes/craftsman-bungalow/scene.pascal.json",
+  "thumbnailPath": "thumbnails/craftsman-bungalow.png",
+  "verified": true
+}

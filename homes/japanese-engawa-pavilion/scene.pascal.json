@@ -1,0 +1,2151 @@
+{
+  "rootNodeIds": [
+    "site_japaneseen0001"
+  ],
+  "nodes": {
+    "site_japaneseen0001": {
+      "object": "node",
+      "id": "site_japaneseen0001",
+      "type": "site",
+      "name": "Japanese Engawa Timber Pavilion Site",
+      "parentId": null,
+      "visible": true,
+      "metadata": {},
+      "polygon": {
+        "type": "polygon",
+        "points": [
+          [
+            -10,
+            -9
+          ],
+          [
+            10,
+            -9
+          ],
+          [
+            10,
+            9
+          ],
+          [
+            -10,
+            9
+          ]
+        ]
+      },
+      "children": [
+        "building_japaneseen0001"
+      ],
+      "camera": {
+        "mode": "perspective",
+        "position": [
+          21,
+          15.6,
+          26.4
+        ],
+        "target": [
+          0,
+          1.4,
+          0
+        ]
+      }
+    },
+    "building_japaneseen0001": {
+      "object": "node",
+      "id": "building_japaneseen0001",
+      "type": "building",
+      "name": "Japanese Engawa Timber Pavilion",
+      "parentId": "site_japaneseen0001",
+      "visible": true,
+      "metadata": {},
+      "children": [
+        "level_japaneseen0001",
+        "level_japaneseen0002"
+      ],
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "camera": {
+        "mode": "perspective",
+        "position": [
+          21,
+          15.6,
+          26.4
+        ],
+        "target": [
+          0,
+          1.4,
+          0
+        ]
+      }
+    },
+    "level_japaneseen0001": {
+      "object": "node",
+      "id": "level_japaneseen0001",
+      "type": "level",
+      "name": "Main floor",
+      "parentId": "building_japaneseen0001",
+      "visible": true,
+      "metadata": {},
+      "children": [
+        "slab_japaneseen0001",
+        "slab_japaneseen0002",
+        "slab_japaneseen0003",
+        "wall_japaneseen0001",
+        "wall_japaneseen0002",
+        "wall_japaneseen0003",
+        "wall_japaneseen0004",
+        "wall_japaneseen0005",
+        "wall_japaneseen0006",
+        "column_japaneseen0001",
+        "column_japaneseen0002",
+        "column_japaneseen0003",
+        "column_japaneseen0004",
+        "column_japaneseen0005",
+        "column_japaneseen0006",
+        "column_japaneseen0007",
+        "column_japaneseen0008",
+        "fence_japaneseen0001",
+        "zone_japaneseen0001",
+        "zone_japaneseen0002",
+        "zone_japaneseen0003",
+        "zone_japaneseen0004"
+      ],
+      "level": 0,
+      "baseElevation": 0,
+      "height": 2.7
+    },
+    "level_japaneseen0002": {
+      "object": "node",
+      "id": "level_japaneseen0002",
+      "type": "level",
+      "name": "Roof",
+      "parentId": "building_japaneseen0001",
+      "visible": true,
+      "metadata": {},
+      "children": [
+        "roof_japaneseen0001"
+      ],
+      "level": 1,
+      "baseElevation": 0,
+      "height": 2.1
+    },
+    "slab_japaneseen0001": {
+      "object": "node",
+      "id": "slab_japaneseen0001",
+      "type": "slab",
+      "name": "Raked Zen Gravel Garden",
+      "parentId": "level_japaneseen0001",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#c4bfb4",
+          "roughness": 0.8,
+          "metalness": 0.02,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "polygon": [
+        [
+          -10,
+          -9
+        ],
+        [
+          10,
+          -9
+        ],
+        [
+          10,
+          9
+        ],
+        [
+          -10,
+          9
+        ]
+      ],
+      "holes": [],
+      "holeMetadata": [],
+      "elevation": 0,
+      "thickness": 0.04,
+      "recessed": false,
+      "autoFromWalls": false
+    },
+    "slab_japaneseen0002": {
+      "object": "node",
+      "id": "slab_japaneseen0002",
+      "type": "slab",
+      "name": "Hinoki Engawa Veranda",
+      "parentId": "level_japaneseen0001",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#c29764",
+          "roughness": 0.8,
+          "metalness": 0.02,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "polygon": [
+        [
+          -7.8,
+          -5.2
+        ],
+        [
+          7.8,
+          -5.2
+        ],
+        [
+          7.8,
+          5.2
+        ],
+        [
+          -7.8,
+          5.2
+        ]
+      ],
+      "holes": [],
+      "holeMetadata": [],
+      "elevation": 0.28,
+      "thickness": 0.14,
+      "recessed": false,
+      "autoFromWalls": false
+    },
+    "slab_japaneseen0003": {
+      "object": "node",
+      "id": "slab_japaneseen0003",
+      "type": "slab",
+      "name": "Interior Timber Floor",
+      "parentId": "level_japaneseen0001",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#d8be98",
+          "roughness": 0.8,
+          "metalness": 0.02,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "polygon": [
+        [
+          -6.2,
+          -3.8
+        ],
+        [
+          6.2,
+          -3.8
+        ],
+        [
+          6.2,
+          3.8
+        ],
+        [
+          -6.2,
+          3.8
+        ]
+      ],
+      "holes": [],
+      "holeMetadata": [],
+      "elevation": 0.34,
+      "thickness": 0.1,
+      "recessed": false,
+      "autoFromWalls": false
+    },
+    "wall_japaneseen0001": {
+      "object": "node",
+      "id": "wall_japaneseen0001",
+      "type": "wall",
+      "name": "South Wall",
+      "parentId": "level_japaneseen0001",
+      "visible": true,
+      "metadata": {},
+      "children": [
+        "door_japaneseen0001",
+        "door_japaneseen0002"
+      ],
+      "interiorMaterial": {
+        "properties": {
+          "color": "#f7f4ec",
+          "roughness": 0.9,
+          "metalness": 0,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "exteriorMaterial": {
+        "properties": {
+          "color": "#f0ece3",
+          "roughness": 0.84,
+          "metalness": 0.03,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "thickness": 0.2,
+      "height": 2.7,
+      "start": [
+        -6.2,
+        3.8
+      ],
+      "end": [
+        6.2,
+        3.8
+      ],
+      "frontSide": "exterior",
+      "backSide": "interior"
+    },
+    "wall_japaneseen0002": {
+      "object": "node",
+      "id": "wall_japaneseen0002",
+      "type": "wall",
+      "name": "East Wall",
+      "parentId": "level_japaneseen0001",
+      "visible": true,
+      "metadata": {},
+      "children": [
+        "window_japaneseen0003"
+      ],
+      "interiorMaterial": {
+        "properties": {
+          "color": "#f7f4ec",
+          "roughness": 0.9,
+          "metalness": 0,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "exteriorMaterial": {
+        "properties": {
+          "color": "#f0ece3",
+          "roughness": 0.84,
+          "metalness": 0.03,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "thickness": 0.2,
+      "height": 2.7,
+      "start": [
+        6.2,
+        3.8
+      ],
+      "end": [
+        6.2,
+        -3.8
+      ],
+      "frontSide": "exterior",
+      "backSide": "interior"
+    },
+    "wall_japaneseen0003": {
+      "object": "node",
+      "id": "wall_japaneseen0003",
+      "type": "wall",
+      "name": "North Wall",
+      "parentId": "level_japaneseen0001",
+      "visible": true,
+      "metadata": {},
+      "children": [
+        "door_japaneseen0003",
+        "window_japaneseen0001",
+        "window_japaneseen0002"
+      ],
+      "interiorMaterial": {
+        "properties": {
+          "color": "#f7f4ec",
+          "roughness": 0.9,
+          "metalness": 0,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "exteriorMaterial": {
+        "properties": {
+          "color": "#f0ece3",
+          "roughness": 0.84,
+          "metalness": 0.03,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "thickness": 0.2,
+      "height": 2.7,
+      "start": [
+        6.2,
+        -3.8
+      ],
+      "end": [
+        -6.2,
+        -3.8
+      ],
+      "frontSide": "exterior",
+      "backSide": "interior"
+    },
+    "wall_japaneseen0004": {
+      "object": "node",
+      "id": "wall_japaneseen0004",
+      "type": "wall",
+      "name": "West Wall",
+      "parentId": "level_japaneseen0001",
+      "visible": true,
+      "metadata": {},
+      "children": [
+        "window_japaneseen0004"
+      ],
+      "interiorMaterial": {
+        "properties": {
+          "color": "#f7f4ec",
+          "roughness": 0.9,
+          "metalness": 0,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "exteriorMaterial": {
+        "properties": {
+          "color": "#f0ece3",
+          "roughness": 0.84,
+          "metalness": 0.03,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "thickness": 0.2,
+      "height": 2.7,
+      "start": [
+        -6.2,
+        -3.8
+      ],
+      "end": [
+        -6.2,
+        3.8
+      ],
+      "frontSide": "exterior",
+      "backSide": "interior"
+    },
+    "wall_japaneseen0005": {
+      "object": "node",
+      "id": "wall_japaneseen0005",
+      "type": "wall",
+      "name": "Wall",
+      "parentId": "level_japaneseen0001",
+      "visible": true,
+      "metadata": {},
+      "children": [],
+      "interiorMaterial": {
+        "properties": {
+          "color": "#f7f4ec",
+          "roughness": 0.9,
+          "metalness": 0,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "exteriorMaterial": {
+        "properties": {
+          "color": "#f7f4ec",
+          "roughness": 0.84,
+          "metalness": 0.03,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "thickness": 0.12,
+      "height": 2.7,
+      "start": [
+        -1.5,
+        -3.8
+      ],
+      "end": [
+        -1.5,
+        3.8
+      ],
+      "frontSide": "interior",
+      "backSide": "interior"
+    },
+    "wall_japaneseen0006": {
+      "object": "node",
+      "id": "wall_japaneseen0006",
+      "type": "wall",
+      "name": "Wall",
+      "parentId": "level_japaneseen0001",
+      "visible": true,
+      "metadata": {},
+      "children": [],
+      "interiorMaterial": {
+        "properties": {
+          "color": "#f7f4ec",
+          "roughness": 0.9,
+          "metalness": 0,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "exteriorMaterial": {
+        "properties": {
+          "color": "#f7f4ec",
+          "roughness": 0.84,
+          "metalness": 0.03,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "thickness": 0.12,
+      "height": 2.7,
+      "start": [
+        2.6,
+        -3.8
+      ],
+      "end": [
+        2.6,
+        3.8
+      ],
+      "frontSide": "interior",
+      "backSide": "interior"
+    },
+    "door_japaneseen0001": {
+      "object": "node",
+      "id": "door_japaneseen0001",
+      "type": "door",
+      "name": "Garden Shoji Slider West",
+      "parentId": "wall_japaneseen0001",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#4a3525",
+          "roughness": 0.65,
+          "metalness": 0.08,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "position": [
+        3.4,
+        1.1,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "side": "front",
+      "floorThresholdVersion": 1,
+      "wallId": "wall_japaneseen0001",
+      "width": 3.4,
+      "height": 2.2,
+      "constructionType": "framed",
+      "dimensionReference": "nominal",
+      "doorCategory": "interior",
+      "doorType": "sliding",
+      "leafCount": 2,
+      "operationState": 0,
+      "slideDirection": "left",
+      "trackStyle": "none",
+      "garagePanelCount": 4,
+      "openingKind": "door",
+      "openingShape": "rectangle",
+      "openingRadiusMode": "all",
+      "openingTopRadii": [
+        0.15,
+        0.15
+      ],
+      "cornerRadius": 0.15,
+      "archHeight": 0.45,
+      "openingRevealRadius": 0.025,
+      "frameThickness": 0.05,
+      "threshold": true,
+      "thresholdHeight": 0.02,
+      "hingesSide": "left",
+      "swingDirection": "inward",
+      "swingAngle": 0,
+      "segments": [
+        {
+          "type": "glass",
+          "heightRatio": 1,
+          "columnRatios": [
+            1
+          ],
+          "dividerThickness": 0.03,
+          "panelDepth": 0.01,
+          "panelInset": 0.03
+        }
+      ],
+      "handle": true,
+      "handleHeight": 1.05,
+      "handleSide": "right",
+      "contentPadding": [
+        0.11,
+        0.11
+      ],
+      "doorCloser": false,
+      "panicBar": false,
+      "panicBarStyle": "crossbar",
+      "panicBarRods": false,
+      "panicBarHeight": 1
+    },
+    "door_japaneseen0002": {
+      "object": "node",
+      "id": "door_japaneseen0002",
+      "type": "door",
+      "name": "Garden Shoji Slider East",
+      "parentId": "wall_japaneseen0001",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#4a3525",
+          "roughness": 0.65,
+          "metalness": 0.08,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "position": [
+        8.8,
+        1.1,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "side": "front",
+      "floorThresholdVersion": 1,
+      "wallId": "wall_japaneseen0001",
+      "width": 3.4,
+      "height": 2.2,
+      "constructionType": "framed",
+      "dimensionReference": "nominal",
+      "doorCategory": "interior",
+      "doorType": "sliding",
+      "leafCount": 2,
+      "operationState": 0,
+      "slideDirection": "left",
+      "trackStyle": "none",
+      "garagePanelCount": 4,
+      "openingKind": "door",
+      "openingShape": "rectangle",
+      "openingRadiusMode": "all",
+      "openingTopRadii": [
+        0.15,
+        0.15
+      ],
+      "cornerRadius": 0.15,
+      "archHeight": 0.45,
+      "openingRevealRadius": 0.025,
+      "frameThickness": 0.05,
+      "threshold": true,
+      "thresholdHeight": 0.02,
+      "hingesSide": "left",
+      "swingDirection": "inward",
+      "swingAngle": 0,
+      "segments": [
+        {
+          "type": "glass",
+          "heightRatio": 1,
+          "columnRatios": [
+            1
+          ],
+          "dividerThickness": 0.03,
+          "panelDepth": 0.01,
+          "panelInset": 0.03
+        }
+      ],
+      "handle": true,
+      "handleHeight": 1.05,
+      "handleSide": "right",
+      "contentPadding": [
+        0.11,
+        0.11
+      ],
+      "doorCloser": false,
+      "panicBar": false,
+      "panicBarStyle": "crossbar",
+      "panicBarRods": false,
+      "panicBarHeight": 1
+    },
+    "door_japaneseen0003": {
+      "object": "node",
+      "id": "door_japaneseen0003",
+      "type": "door",
+      "name": "Genkan Sliding Entry",
+      "parentId": "wall_japaneseen0003",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#4a3525",
+          "roughness": 0.65,
+          "metalness": 0.08,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "position": [
+        6.2,
+        1.1,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "side": "front",
+      "floorThresholdVersion": 1,
+      "wallId": "wall_japaneseen0003",
+      "width": 1.4,
+      "height": 2.2,
+      "constructionType": "framed",
+      "dimensionReference": "nominal",
+      "doorCategory": "interior",
+      "doorType": "sliding",
+      "leafCount": 2,
+      "operationState": 0,
+      "slideDirection": "left",
+      "trackStyle": "none",
+      "garagePanelCount": 4,
+      "openingKind": "door",
+      "openingShape": "rectangle",
+      "openingRadiusMode": "all",
+      "openingTopRadii": [
+        0.15,
+        0.15
+      ],
+      "cornerRadius": 0.15,
+      "archHeight": 0.45,
+      "openingRevealRadius": 0.025,
+      "frameThickness": 0.05,
+      "threshold": true,
+      "thresholdHeight": 0.02,
+      "hingesSide": "left",
+      "swingDirection": "inward",
+      "swingAngle": 0,
+      "segments": [
+        {
+          "type": "glass",
+          "heightRatio": 1,
+          "columnRatios": [
+            1
+          ],
+          "dividerThickness": 0.03,
+          "panelDepth": 0.01,
+          "panelInset": 0.03
+        }
+      ],
+      "handle": true,
+      "handleHeight": 1.05,
+      "handleSide": "right",
+      "contentPadding": [
+        0.11,
+        0.11
+      ],
+      "doorCloser": false,
+      "panicBar": false,
+      "panicBarStyle": "crossbar",
+      "panicBarRods": false,
+      "panicBarHeight": 1
+    },
+    "window_japaneseen0001": {
+      "object": "node",
+      "id": "window_japaneseen0001",
+      "type": "window",
+      "name": "Window",
+      "parentId": "wall_japaneseen0003",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#4a3525",
+          "roughness": 0.5,
+          "metalness": 0.12,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "position": [
+        2.2,
+        1.6,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "floorThresholdVersion": 1,
+      "wallId": "wall_japaneseen0003",
+      "width": 2.2,
+      "height": 1.2,
+      "constructionType": "framed",
+      "dimensionReference": "nominal",
+      "openingKind": "window",
+      "windowType": "fixed",
+      "operationState": 0,
+      "awningDirection": "up",
+      "casementStyle": "single",
+      "hingesSide": "left",
+      "openingShape": "rectangle",
+      "openingRadiusMode": "all",
+      "openingCornerRadii": [
+        0.15,
+        0.15,
+        0.15,
+        0.15
+      ],
+      "cornerRadius": 0.15,
+      "archHeight": 0.35,
+      "openingRevealRadius": 0.025,
+      "frameThickness": 0.05,
+      "columnRatios": [
+        0.5,
+        0.5
+      ],
+      "rowRatios": [
+        1
+      ],
+      "columnDividerThickness": 0.03,
+      "rowDividerThickness": 0.03,
+      "sill": true,
+      "sillDepth": 0.08,
+      "sillThickness": 0.03,
+      "shutters": "none"
+    },
+    "window_japaneseen0002": {
+      "object": "node",
+      "id": "window_japaneseen0002",
+      "type": "window",
+      "name": "Window",
+      "parentId": "wall_japaneseen0003",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#4a3525",
+          "roughness": 0.5,
+          "metalness": 0.12,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "position": [
+        10.2,
+        1.6,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "floorThresholdVersion": 1,
+      "wallId": "wall_japaneseen0003",
+      "width": 2.2,
+      "height": 1.2,
+      "constructionType": "framed",
+      "dimensionReference": "nominal",
+      "openingKind": "window",
+      "windowType": "fixed",
+      "operationState": 0,
+      "awningDirection": "up",
+      "casementStyle": "single",
+      "hingesSide": "left",
+      "openingShape": "rectangle",
+      "openingRadiusMode": "all",
+      "openingCornerRadii": [
+        0.15,
+        0.15,
+        0.15,
+        0.15
+      ],
+      "cornerRadius": 0.15,
+      "archHeight": 0.35,
+      "openingRevealRadius": 0.025,
+      "frameThickness": 0.05,
+      "columnRatios": [
+        0.5,
+        0.5
+      ],
+      "rowRatios": [
+        1
+      ],
+      "columnDividerThickness": 0.03,
+      "rowDividerThickness": 0.03,
+      "sill": true,
+      "sillDepth": 0.08,
+      "sillThickness": 0.03,
+      "shutters": "none"
+    },
+    "window_japaneseen0003": {
+      "object": "node",
+      "id": "window_japaneseen0003",
+      "type": "window",
+      "name": "Window",
+      "parentId": "wall_japaneseen0002",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#4a3525",
+          "roughness": 0.5,
+          "metalness": 0.12,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "position": [
+        3.8,
+        1.4,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "floorThresholdVersion": 1,
+      "wallId": "wall_japaneseen0002",
+      "width": 2.8,
+      "height": 1.8,
+      "constructionType": "framed",
+      "dimensionReference": "nominal",
+      "openingKind": "window",
+      "windowType": "fixed",
+      "operationState": 0,
+      "awningDirection": "up",
+      "casementStyle": "single",
+      "hingesSide": "left",
+      "openingShape": "rectangle",
+      "openingRadiusMode": "all",
+      "openingCornerRadii": [
+        0.15,
+        0.15,
+        0.15,
+        0.15
+      ],
+      "cornerRadius": 0.15,
+      "archHeight": 0.35,
+      "openingRevealRadius": 0.025,
+      "frameThickness": 0.05,
+      "columnRatios": [
+        0.5,
+        0.5
+      ],
+      "rowRatios": [
+        0.5,
+        0.5
+      ],
+      "columnDividerThickness": 0.03,
+      "rowDividerThickness": 0.03,
+      "sill": true,
+      "sillDepth": 0.08,
+      "sillThickness": 0.03,
+      "shutters": "none"
+    },
+    "window_japaneseen0004": {
+      "object": "node",
+      "id": "window_japaneseen0004",
+      "type": "window",
+      "name": "Window",
+      "parentId": "wall_japaneseen0004",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#4a3525",
+          "roughness": 0.5,
+          "metalness": 0.12,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "position": [
+        3.8,
+        1.4,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "floorThresholdVersion": 1,
+      "wallId": "wall_japaneseen0004",
+      "width": 2.8,
+      "height": 1.8,
+      "constructionType": "framed",
+      "dimensionReference": "nominal",
+      "openingKind": "window",
+      "windowType": "fixed",
+      "operationState": 0,
+      "awningDirection": "up",
+      "casementStyle": "single",
+      "hingesSide": "left",
+      "openingShape": "rectangle",
+      "openingRadiusMode": "all",
+      "openingCornerRadii": [
+        0.15,
+        0.15,
+        0.15,
+        0.15
+      ],
+      "cornerRadius": 0.15,
+      "archHeight": 0.35,
+      "openingRevealRadius": 0.025,
+      "frameThickness": 0.05,
+      "columnRatios": [
+        0.5,
+        0.5
+      ],
+      "rowRatios": [
+        0.5,
+        0.5
+      ],
+      "columnDividerThickness": 0.03,
+      "rowDividerThickness": 0.03,
+      "sill": true,
+      "sillDepth": 0.08,
+      "sillThickness": 0.03,
+      "shutters": "none"
+    },
+    "column_japaneseen0001": {
+      "object": "node",
+      "id": "column_japaneseen0001",
+      "type": "column",
+      "name": "Engawa Hinoki Post",
+      "parentId": "level_japaneseen0001",
+      "visible": true,
+      "metadata": {},
+      "children": [],
+      "position": [
+        -7.5,
+        0.28,
+        4.95
+      ],
+      "rotation": 0,
+      "style": "plain",
+      "crossSection": "square",
+      "height": 2.42,
+      "radius": 0.12,
+      "width": 0.16,
+      "depth": 0.16,
+      "edgeSoftness": 0.025,
+      "baseHeight": 0.18,
+      "capitalHeight": 0.18,
+      "shaftProfile": "straight",
+      "shaftTaper": 0,
+      "shaftBulge": 0,
+      "shaftStartScale": 0.72,
+      "shaftEndScale": 0.72,
+      "shaftSegmentCount": 24,
+      "shaftTwistStep": 0,
+      "shaftCornerRadius": 0.035,
+      "shaftDetail": "none",
+      "baseStyle": "round-rings",
+      "baseWidthScale": 1.24,
+      "baseDepthScale": 1.24,
+      "baseTierCount": 3,
+      "baseStepSpread": 0.42,
+      "basePlinthHeightRatio": 0.44,
+      "baseRoundBandScale": 0.92,
+      "baseNeckScale": 0.72,
+      "baseRoundBandCount": 3,
+      "baseRibCount": 0,
+      "baseCarvingLevel": 0,
+      "basePanelInset": 0.02,
+      "capitalStyle": "simple",
+      "capitalWidthScale": 1.46,
+      "capitalDepthScale": 1.46,
+      "capitalTierCount": 3,
+      "capitalStepSpread": 0.42,
+      "capitalBandCount": 2,
+      "voluteSize": 0.08,
+      "voluteCount": 4,
+      "leafCount": 18,
+      "leafRows": 2,
+      "bracketDepth": 0.35,
+      "bracketTierCount": 3,
+      "pendantCount": 0,
+      "capitalCarvingLevel": 0,
+      "ringCount": 0,
+      "ringPlacement": "ends",
+      "ringThickness": 0.055,
+      "ringSpread": 0.16,
+      "fluteCount": 0,
+      "fluteDepth": 0.02,
+      "fluteWidth": 0.02,
+      "spiralTwist": 0,
+      "spiralRibCount": 0,
+      "panelCount": 0,
+      "panelInsetDepth": 0.02,
+      "panelShape": "rectangle",
+      "latheRingCount": 0,
+      "latheRingSpacing": "ends",
+      "carvingLevel": 0,
+      "carvingPlacement": "capital",
+      "lowerBandEnabled": false,
+      "lowerBandHeight": 0.24,
+      "lowerBandCarvingLevel": 0,
+      "dentilCount": 0,
+      "beadCount": 0,
+      "supportStyle": "vertical",
+      "braceWidth": 0.16,
+      "braceDepth": 0.16,
+      "braceBottomSpread": 1.2,
+      "braceTopSpread": 0.12,
+      "bracePlateEnabled": true,
+      "material": {
+        "properties": {
+          "color": "#5c4028",
+          "roughness": 0.78,
+          "metalness": 0.04,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      }
+    },
+    "column_japaneseen0002": {
+      "object": "node",
+      "id": "column_japaneseen0002",
+      "type": "column",
+      "name": "Engawa Hinoki Post",
+      "parentId": "level_japaneseen0001",
+      "visible": true,
+      "metadata": {},
+      "children": [],
+      "position": [
+        -7.5,
+        0.28,
+        -4.95
+      ],
+      "rotation": 0,
+      "style": "plain",
+      "crossSection": "square",
+      "height": 2.42,
+      "radius": 0.12,
+      "width": 0.16,
+      "depth": 0.16,
+      "edgeSoftness": 0.025,
+      "baseHeight": 0.18,
+      "capitalHeight": 0.18,
+      "shaftProfile": "straight",
+      "shaftTaper": 0,
+      "shaftBulge": 0,
+      "shaftStartScale": 0.72,
+      "shaftEndScale": 0.72,
+      "shaftSegmentCount": 24,
+      "shaftTwistStep": 0,
+      "shaftCornerRadius": 0.035,
+      "shaftDetail": "none",
+      "baseStyle": "round-rings",
+      "baseWidthScale": 1.24,
+      "baseDepthScale": 1.24,
+      "baseTierCount": 3,
+      "baseStepSpread": 0.42,
+      "basePlinthHeightRatio": 0.44,
+      "baseRoundBandScale": 0.92,
+      "baseNeckScale": 0.72,
+      "baseRoundBandCount": 3,
+      "baseRibCount": 0,
+      "baseCarvingLevel": 0,
+      "basePanelInset": 0.02,
+      "capitalStyle": "simple",
+      "capitalWidthScale": 1.46,
+      "capitalDepthScale": 1.46,
+      "capitalTierCount": 3,
+      "capitalStepSpread": 0.42,
+      "capitalBandCount": 2,
+      "voluteSize": 0.08,
+      "voluteCount": 4,
+      "leafCount": 18,
+      "leafRows": 2,
+      "bracketDepth": 0.35,
+      "bracketTierCount": 3,
+      "pendantCount": 0,
+      "capitalCarvingLevel": 0,
+      "ringCount": 0,
+      "ringPlacement": "ends",
+      "ringThickness": 0.055,
+      "ringSpread": 0.16,
+      "fluteCount": 0,
+      "fluteDepth": 0.02,
+      "fluteWidth": 0.02,
+      "spiralTwist": 0,
+      "spiralRibCount": 0,
+      "panelCount": 0,
+      "panelInsetDepth": 0.02,
+      "panelShape": "rectangle",
+      "latheRingCount": 0,
+      "latheRingSpacing": "ends",
+      "carvingLevel": 0,
+      "carvingPlacement": "capital",
+      "lowerBandEnabled": false,
+      "lowerBandHeight": 0.24,
+      "lowerBandCarvingLevel": 0,
+      "dentilCount": 0,
+      "beadCount": 0,
+      "supportStyle": "vertical",
+      "braceWidth": 0.16,
+      "braceDepth": 0.16,
+      "braceBottomSpread": 1.2,
+      "braceTopSpread": 0.12,
+      "bracePlateEnabled": true,
+      "material": {
+        "properties": {
+          "color": "#5c4028",
+          "roughness": 0.78,
+          "metalness": 0.04,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      }
+    },
+    "column_japaneseen0003": {
+      "object": "node",
+      "id": "column_japaneseen0003",
+      "type": "column",
+      "name": "Engawa Hinoki Post",
+      "parentId": "level_japaneseen0001",
+      "visible": true,
+      "metadata": {},
+      "children": [],
+      "position": [
+        -2.5,
+        0.28,
+        4.95
+      ],
+      "rotation": 0,
+      "style": "plain",
+      "crossSection": "square",
+      "height": 2.42,
+      "radius": 0.12,
+      "width": 0.16,
+      "depth": 0.16,
+      "edgeSoftness": 0.025,
+      "baseHeight": 0.18,
+      "capitalHeight": 0.18,
+      "shaftProfile": "straight",
+      "shaftTaper": 0,
+      "shaftBulge": 0,
+      "shaftStartScale": 0.72,
+      "shaftEndScale": 0.72,
+      "shaftSegmentCount": 24,
+      "shaftTwistStep": 0,
+      "shaftCornerRadius": 0.035,
+      "shaftDetail": "none",
+      "baseStyle": "round-rings",
+      "baseWidthScale": 1.24,
+      "baseDepthScale": 1.24,
+      "baseTierCount": 3,
+      "baseStepSpread": 0.42,
+      "basePlinthHeightRatio": 0.44,
+      "baseRoundBandScale": 0.92,
+      "baseNeckScale": 0.72,
+      "baseRoundBandCount": 3,
+      "baseRibCount": 0,
+      "baseCarvingLevel": 0,
+      "basePanelInset": 0.02,
+      "capitalStyle": "simple",
+      "capitalWidthScale": 1.46,
+      "capitalDepthScale": 1.46,
+      "capitalTierCount": 3,
+      "capitalStepSpread": 0.42,
+      "capitalBandCount": 2,
+      "voluteSize": 0.08,
+      "voluteCount": 4,
+      "leafCount": 18,
+      "leafRows": 2,
+      "bracketDepth": 0.35,
+      "bracketTierCount": 3,
+      "pendantCount": 0,
+      "capitalCarvingLevel": 0,
+      "ringCount": 0,
+      "ringPlacement": "ends",
+      "ringThickness": 0.055,
+      "ringSpread": 0.16,
+      "fluteCount": 0,
+      "fluteDepth": 0.02,
+      "fluteWidth": 0.02,
+      "spiralTwist": 0,
+      "spiralRibCount": 0,
+      "panelCount": 0,
+      "panelInsetDepth": 0.02,
+      "panelShape": "rectangle",
+      "latheRingCount": 0,
+      "latheRingSpacing": "ends",
+      "carvingLevel": 0,
+      "carvingPlacement": "capital",
+      "lowerBandEnabled": false,
+      "lowerBandHeight": 0.24,
+      "lowerBandCarvingLevel": 0,
+      "dentilCount": 0,
+      "beadCount": 0,
+      "supportStyle": "vertical",
+      "braceWidth": 0.16,
+      "braceDepth": 0.16,
+      "braceBottomSpread": 1.2,
+      "braceTopSpread": 0.12,
+      "bracePlateEnabled": true,
+      "material": {
+        "properties": {
+          "color": "#5c4028",
+          "roughness": 0.78,
+          "metalness": 0.04,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      }
+    },
+    "column_japaneseen0004": {
+      "object": "node",
+      "id": "column_japaneseen0004",
+      "type": "column",
+      "name": "Engawa Hinoki Post",
+      "parentId": "level_japaneseen0001",
+      "visible": true,
+      "metadata": {},
+      "children": [],
+      "position": [
+        -2.5,
+        0.28,
+        -4.95
+      ],
+      "rotation": 0,
+      "style": "plain",
+      "crossSection": "square",
+      "height": 2.42,
+      "radius": 0.12,
+      "width": 0.16,
+      "depth": 0.16,
+      "edgeSoftness": 0.025,
+      "baseHeight": 0.18,
+      "capitalHeight": 0.18,
+      "shaftProfile": "straight",
+      "shaftTaper": 0,
+      "shaftBulge": 0,
+      "shaftStartScale": 0.72,
+      "shaftEndScale": 0.72,
+      "shaftSegmentCount": 24,
+      "shaftTwistStep": 0,
+      "shaftCornerRadius": 0.035,
+      "shaftDetail": "none",
+      "baseStyle": "round-rings",
+      "baseWidthScale": 1.24,
+      "baseDepthScale": 1.24,
+      "baseTierCount": 3,
+      "baseStepSpread": 0.42,
+      "basePlinthHeightRatio": 0.44,
+      "baseRoundBandScale": 0.92,
+      "baseNeckScale": 0.72,
+      "baseRoundBandCount": 3,
+      "baseRibCount": 0,
+      "baseCarvingLevel": 0,
+      "basePanelInset": 0.02,
+      "capitalStyle": "simple",
+      "capitalWidthScale": 1.46,
+      "capitalDepthScale": 1.46,
+      "capitalTierCount": 3,
+      "capitalStepSpread": 0.42,
+      "capitalBandCount": 2,
+      "voluteSize": 0.08,
+      "voluteCount": 4,
+      "leafCount": 18,
+      "leafRows": 2,
+      "bracketDepth": 0.35,
+      "bracketTierCount": 3,
+      "pendantCount": 0,
+      "capitalCarvingLevel": 0,
+      "ringCount": 0,
+      "ringPlacement": "ends",
+      "ringThickness": 0.055,
+      "ringSpread": 0.16,
+      "fluteCount": 0,
+      "fluteDepth": 0.02,
+      "fluteWidth": 0.02,
+      "spiralTwist": 0,
+      "spiralRibCount": 0,
+      "panelCount": 0,
+      "panelInsetDepth": 0.02,
+      "panelShape": "rectangle",
+      "latheRingCount": 0,
+      "latheRingSpacing": "ends",
+      "carvingLevel": 0,
+      "carvingPlacement": "capital",
+      "lowerBandEnabled": false,
+      "lowerBandHeight": 0.24,
+      "lowerBandCarvingLevel": 0,
+      "dentilCount": 0,
+      "beadCount": 0,
+      "supportStyle": "vertical",
+      "braceWidth": 0.16,
+      "braceDepth": 0.16,
+      "braceBottomSpread": 1.2,
+      "braceTopSpread": 0.12,
+      "bracePlateEnabled": true,
+      "material": {
+        "properties": {
+          "color": "#5c4028",
+          "roughness": 0.78,
+          "metalness": 0.04,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      }
+    },
+    "column_japaneseen0005": {
+      "object": "node",
+      "id": "column_japaneseen0005",
+      "type": "column",
+      "name": "Engawa Hinoki Post",
+      "parentId": "level_japaneseen0001",
+      "visible": true,
+      "metadata": {},
+      "children": [],
+      "position": [
+        2.5,
+        0.28,
+        4.95
+      ],
+      "rotation": 0,
+      "style": "plain",
+      "crossSection": "square",
+      "height": 2.42,
+      "radius": 0.12,
+      "width": 0.16,
+      "depth": 0.16,
+      "edgeSoftness": 0.025,
+      "baseHeight": 0.18,
+      "capitalHeight": 0.18,
+      "shaftProfile": "straight",
+      "shaftTaper": 0,
+      "shaftBulge": 0,
+      "shaftStartScale": 0.72,
+      "shaftEndScale": 0.72,
+      "shaftSegmentCount": 24,
+      "shaftTwistStep": 0,
+      "shaftCornerRadius": 0.035,
+      "shaftDetail": "none",
+      "baseStyle": "round-rings",
+      "baseWidthScale": 1.24,
+      "baseDepthScale": 1.24,
+      "baseTierCount": 3,
+      "baseStepSpread": 0.42,
+      "basePlinthHeightRatio": 0.44,
+      "baseRoundBandScale": 0.92,
+      "baseNeckScale": 0.72,
+      "baseRoundBandCount": 3,
+      "baseRibCount": 0,
+      "baseCarvingLevel": 0,
+      "basePanelInset": 0.02,
+      "capitalStyle": "simple",
+      "capitalWidthScale": 1.46,
+      "capitalDepthScale": 1.46,
+      "capitalTierCount": 3,
+      "capitalStepSpread": 0.42,
+      "capitalBandCount": 2,
+      "voluteSize": 0.08,
+      "voluteCount": 4,
+      "leafCount": 18,
+      "leafRows": 2,
+      "bracketDepth": 0.35,
+      "bracketTierCount": 3,
+      "pendantCount": 0,
+      "capitalCarvingLevel": 0,
+      "ringCount": 0,
+      "ringPlacement": "ends",
+      "ringThickness": 0.055,
+      "ringSpread": 0.16,
+      "fluteCount": 0,
+      "fluteDepth": 0.02,
+      "fluteWidth": 0.02,
+      "spiralTwist": 0,
+      "spiralRibCount": 0,
+      "panelCount": 0,
+      "panelInsetDepth": 0.02,
+      "panelShape": "rectangle",
+      "latheRingCount": 0,
+      "latheRingSpacing": "ends",
+      "carvingLevel": 0,
+      "carvingPlacement": "capital",
+      "lowerBandEnabled": false,
+      "lowerBandHeight": 0.24,
+      "lowerBandCarvingLevel": 0,
+      "dentilCount": 0,
+      "beadCount": 0,
+      "supportStyle": "vertical",
+      "braceWidth": 0.16,
+      "braceDepth": 0.16,
+      "braceBottomSpread": 1.2,
+      "braceTopSpread": 0.12,
+      "bracePlateEnabled": true,
+      "material": {
+        "properties": {
+          "color": "#5c4028",
+          "roughness": 0.78,
+          "metalness": 0.04,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      }
+    },
+    "column_japaneseen0006": {
+      "object": "node",
+      "id": "column_japaneseen0006",
+      "type": "column",
+      "name": "Engawa Hinoki Post",
+      "parentId": "level_japaneseen0001",
+      "visible": true,
+      "metadata": {},
+      "children": [],
+      "position": [
+        2.5,
+        0.28,
+        -4.95
+      ],
+      "rotation": 0,
+      "style": "plain",
+      "crossSection": "square",
+      "height": 2.42,
+      "radius": 0.12,
+      "width": 0.16,
+      "depth": 0.16,
+      "edgeSoftness": 0.025,
+      "baseHeight": 0.18,
+      "capitalHeight": 0.18,
+      "shaftProfile": "straight",
+      "shaftTaper": 0,
+      "shaftBulge": 0,
+      "shaftStartScale": 0.72,
+      "shaftEndScale": 0.72,
+      "shaftSegmentCount": 24,
+      "shaftTwistStep": 0,
+      "shaftCornerRadius": 0.035,
+      "shaftDetail": "none",
+      "baseStyle": "round-rings",
+      "baseWidthScale": 1.24,
+      "baseDepthScale": 1.24,
+      "baseTierCount": 3,
+      "baseStepSpread": 0.42,
+      "basePlinthHeightRatio": 0.44,
+      "baseRoundBandScale": 0.92,
+      "baseNeckScale": 0.72,
+      "baseRoundBandCount": 3,
+      "baseRibCount": 0,
+      "baseCarvingLevel": 0,
+      "basePanelInset": 0.02,
+      "capitalStyle": "simple",
+      "capitalWidthScale": 1.46,
+      "capitalDepthScale": 1.46,
+      "capitalTierCount": 3,
+      "capitalStepSpread": 0.42,
+      "capitalBandCount": 2,
+      "voluteSize": 0.08,
+      "voluteCount": 4,
+      "leafCount": 18,
+      "leafRows": 2,
+      "bracketDepth": 0.35,
+      "bracketTierCount": 3,
+      "pendantCount": 0,
+      "capitalCarvingLevel": 0,
+      "ringCount": 0,
+      "ringPlacement": "ends",
+      "ringThickness": 0.055,
+      "ringSpread": 0.16,
+      "fluteCount": 0,
+      "fluteDepth": 0.02,
+      "fluteWidth": 0.02,
+      "spiralTwist": 0,
+      "spiralRibCount": 0,
+      "panelCount": 0,
+      "panelInsetDepth": 0.02,
+      "panelShape": "rectangle",
+      "latheRingCount": 0,
+      "latheRingSpacing": "ends",
+      "carvingLevel": 0,
+      "carvingPlacement": "capital",
+      "lowerBandEnabled": false,
+      "lowerBandHeight": 0.24,
+      "lowerBandCarvingLevel": 0,
+      "dentilCount": 0,
+      "beadCount": 0,
+      "supportStyle": "vertical",
+      "braceWidth": 0.16,
+      "braceDepth": 0.16,
+      "braceBottomSpread": 1.2,
+      "braceTopSpread": 0.12,
+      "bracePlateEnabled": true,
+      "material": {
+        "properties": {
+          "color": "#5c4028",
+          "roughness": 0.78,
+          "metalness": 0.04,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      }
+    },
+    "column_japaneseen0007": {
+      "object": "node",
+      "id": "column_japaneseen0007",
+      "type": "column",
+      "name": "Engawa Hinoki Post",
+      "parentId": "level_japaneseen0001",
+      "visible": true,
+      "metadata": {},
+      "children": [],
+      "position": [
+        7.5,
+        0.28,
+        4.95
+      ],
+      "rotation": 0,
+      "style": "plain",
+      "crossSection": "square",
+      "height": 2.42,
+      "radius": 0.12,
+      "width": 0.16,
+      "depth": 0.16,
+      "edgeSoftness": 0.025,
+      "baseHeight": 0.18,
+      "capitalHeight": 0.18,
+      "shaftProfile": "straight",
+      "shaftTaper": 0,
+      "shaftBulge": 0,
+      "shaftStartScale": 0.72,
+      "shaftEndScale": 0.72,
+      "shaftSegmentCount": 24,
+      "shaftTwistStep": 0,
+      "shaftCornerRadius": 0.035,
+      "shaftDetail": "none",
+      "baseStyle": "round-rings",
+      "baseWidthScale": 1.24,
+      "baseDepthScale": 1.24,
+      "baseTierCount": 3,
+      "baseStepSpread": 0.42,
+      "basePlinthHeightRatio": 0.44,
+      "baseRoundBandScale": 0.92,
+      "baseNeckScale": 0.72,
+      "baseRoundBandCount": 3,
+      "baseRibCount": 0,
+      "baseCarvingLevel": 0,
+      "basePanelInset": 0.02,
+      "capitalStyle": "simple",
+      "capitalWidthScale": 1.46,
+      "capitalDepthScale": 1.46,
+      "capitalTierCount": 3,
+      "capitalStepSpread": 0.42,
+      "capitalBandCount": 2,
+      "voluteSize": 0.08,
+      "voluteCount": 4,
+      "leafCount": 18,
+      "leafRows": 2,
+      "bracketDepth": 0.35,
+      "bracketTierCount": 3,
+      "pendantCount": 0,
+      "capitalCarvingLevel": 0,
+      "ringCount": 0,
+      "ringPlacement": "ends",
+      "ringThickness": 0.055,
+      "ringSpread": 0.16,
+      "fluteCount": 0,
+      "fluteDepth": 0.02,
+      "fluteWidth": 0.02,
+      "spiralTwist": 0,
+      "spiralRibCount": 0,
+      "panelCount": 0,
+      "panelInsetDepth": 0.02,
+      "panelShape": "rectangle",
+      "latheRingCount": 0,
+      "latheRingSpacing": "ends",
+      "carvingLevel": 0,
+      "carvingPlacement": "capital",
+      "lowerBandEnabled": false,
+      "lowerBandHeight": 0.24,
+      "lowerBandCarvingLevel": 0,
+      "dentilCount": 0,
+      "beadCount": 0,
+      "supportStyle": "vertical",
+      "braceWidth": 0.16,
+      "braceDepth": 0.16,
+      "braceBottomSpread": 1.2,
+      "braceTopSpread": 0.12,
+      "bracePlateEnabled": true,
+      "material": {
+        "properties": {
+          "color": "#5c4028",
+          "roughness": 0.78,
+          "metalness": 0.04,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      }
+    },
+    "column_japaneseen0008": {
+      "object": "node",
+      "id": "column_japaneseen0008",
+      "type": "column",
+      "name": "Engawa Hinoki Post",
+      "parentId": "level_japaneseen0001",
+      "visible": true,
+      "metadata": {},
+      "children": [],
+      "position": [
+        7.5,
+        0.28,
+        -4.95
+      ],
+      "rotation": 0,
+      "style": "plain",
+      "crossSection": "square",
+      "height": 2.42,
+      "radius": 0.12,
+      "width": 0.16,
+      "depth": 0.16,
+      "edgeSoftness": 0.025,
+      "baseHeight": 0.18,
+      "capitalHeight": 0.18,
+      "shaftProfile": "straight",
+      "shaftTaper": 0,
+      "shaftBulge": 0,
+      "shaftStartScale": 0.72,
+      "shaftEndScale": 0.72,
+      "shaftSegmentCount": 24,
+      "shaftTwistStep": 0,
+      "shaftCornerRadius": 0.035,
+      "shaftDetail": "none",
+      "baseStyle": "round-rings",
+      "baseWidthScale": 1.24,
+      "baseDepthScale": 1.24,
+      "baseTierCount": 3,
+      "baseStepSpread": 0.42,
+      "basePlinthHeightRatio": 0.44,
+      "baseRoundBandScale": 0.92,
+      "baseNeckScale": 0.72,
+      "baseRoundBandCount": 3,
+      "baseRibCount": 0,
+      "baseCarvingLevel": 0,
+      "basePanelInset": 0.02,
+      "capitalStyle": "simple",
+      "capitalWidthScale": 1.46,
+      "capitalDepthScale": 1.46,
+      "capitalTierCount": 3,
+      "capitalStepSpread": 0.42,
+      "capitalBandCount": 2,
+      "voluteSize": 0.08,
+      "voluteCount": 4,
+      "leafCount": 18,
+      "leafRows": 2,
+      "bracketDepth": 0.35,
+      "bracketTierCount": 3,
+      "pendantCount": 0,
+      "capitalCarvingLevel": 0,
+      "ringCount": 0,
+      "ringPlacement": "ends",
+      "ringThickness": 0.055,
+      "ringSpread": 0.16,
+      "fluteCount": 0,
+      "fluteDepth": 0.02,
+      "fluteWidth": 0.02,
+      "spiralTwist": 0,
+      "spiralRibCount": 0,
+      "panelCount": 0,
+      "panelInsetDepth": 0.02,
+      "panelShape": "rectangle",
+      "latheRingCount": 0,
+      "latheRingSpacing": "ends",
+      "carvingLevel": 0,
+      "carvingPlacement": "capital",
+      "lowerBandEnabled": false,
+      "lowerBandHeight": 0.24,
+      "lowerBandCarvingLevel": 0,
+      "dentilCount": 0,
+      "beadCount": 0,
+      "supportStyle": "vertical",
+      "braceWidth": 0.16,
+      "braceDepth": 0.16,
+      "braceBottomSpread": 1.2,
+      "braceTopSpread": 0.12,
+      "bracePlateEnabled": true,
+      "material": {
+        "properties": {
+          "color": "#5c4028",
+          "roughness": 0.78,
+          "metalness": 0.04,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      }
+    },
+    "fence_japaneseen0001": {
+      "object": "node",
+      "id": "fence_japaneseen0001",
+      "type": "fence",
+      "name": "Cedar Garden Wall",
+      "parentId": "level_japaneseen0001",
+      "visible": true,
+      "metadata": {},
+      "children": [],
+      "material": {
+        "properties": {
+          "color": "#5c4832",
+          "roughness": 0.85,
+          "metalness": 0.02,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "start": [
+        -9.6,
+        8.5
+      ],
+      "end": [
+        9.6,
+        8.5
+      ],
+      "height": 1.75,
+      "thickness": 0.08,
+      "surfaceMode": "auto",
+      "transitionMode": "slope",
+      "transitionWidth": 0.8,
+      "baseHeight": 0.22,
+      "postSpacing": 2,
+      "picketSpacing": 0.27,
+      "patternDistribution": "automatic",
+      "patternAlignment": "center",
+      "patternCount": 4,
+      "patternRemainder": "leave",
+      "picketWidth": 0.07,
+      "picketTop": "flat",
+      "picketProfile": "level",
+      "picketTopClearance": 0.2,
+      "picketVariation": 0.23,
+      "picketRailProjection": 0.001,
+      "picketRailCount": 2,
+      "postSize": 0.1,
+      "topRailHeight": 0.04,
+      "groundClearance": 0,
+      "edgeInset": 0.015,
+      "slatGap": 0.01,
+      "postCap": "pyramid",
+      "baseStyle": "grounded",
+      "showInfill": true,
+      "infillPlacement": "center",
+      "color": "#5c4832",
+      "style": "slat"
+    },
+    "roof_japaneseen0001": {
+      "object": "node",
+      "id": "roof_japaneseen0001",
+      "type": "roof",
+      "name": "Roof Assembly",
+      "parentId": "level_japaneseen0002",
+      "visible": true,
+      "metadata": {},
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": 0,
+      "support": {
+        "kind": "level"
+      },
+      "children": [
+        "rseg_japaneseen0001"
+      ]
+    },
+    "rseg_japaneseen0001": {
+      "object": "node",
+      "id": "rseg_japaneseen0001",
+      "type": "roof-segment",
+      "name": "Deep Overhanging Pavilion Roof",
+      "parentId": "roof_japaneseen0001",
+      "visible": true,
+      "metadata": {},
+      "topMaterial": {
+        "properties": {
+          "color": "#242930",
+          "roughness": 0.78,
+          "metalness": 0.12,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "edgeMaterial": {
+        "properties": {
+          "color": "#3f2e1e",
+          "roughness": 0.65,
+          "metalness": 0.15,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "wallMaterial": {
+        "properties": {
+          "color": "#f0ece3",
+          "roughness": 0.85,
+          "metalness": 0.02,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": 0,
+      "roofType": "gable",
+      "width": 16.4,
+      "depth": 11.2,
+      "trim": {
+        "left": 0,
+        "right": 0,
+        "front": 0,
+        "back": 0,
+        "frontLeft": 0,
+        "frontRight": 0,
+        "backLeft": 0,
+        "backRight": 0,
+        "frontLeftX": 0,
+        "frontLeftZ": 0,
+        "frontRightX": 0,
+        "frontRightZ": 0,
+        "backLeftX": 0,
+        "backLeftZ": 0,
+        "backRightX": 0,
+        "backRightZ": 0
+      },
+      "wallHeight": 0.2,
+      "pitch": 22,
+      "wallThickness": 0.1,
+      "deckThickness": 0.12,
+      "overhang": 1.05,
+      "shingleThickness": 0.06,
+      "managedByParent": false,
+      "wallShell": "auto",
+      "shedInsetEndPanels": false,
+      "gambrelLowerWidthRatio": 0.5,
+      "gambrelLowerHeightRatio": 0.6,
+      "mansardSteepWidthRatio": 0.15,
+      "mansardSteepHeightRatio": 0.7,
+      "dutchHipWidthRatio": 0.25,
+      "dutchHipHeightRatio": 0.5,
+      "dutchWaistLengthRatio": 0.98,
+      "dutchGabletRake": 0.48,
+      "dutchTopRakeThickness": 0.21,
+      "children": []
+    },
+    "zone_japaneseen0001": {
+      "object": "node",
+      "id": "zone_japaneseen0001",
+      "type": "zone",
+      "name": "Living & Dining Pavilion",
+      "parentId": "level_japaneseen0001",
+      "visible": true,
+      "metadata": {},
+      "polygon": [
+        [
+          -1.5,
+          -3.8
+        ],
+        [
+          2.6,
+          -3.8
+        ],
+        [
+          2.6,
+          3.8
+        ],
+        [
+          -1.5,
+          3.8
+        ]
+      ],
+      "holes": [],
+      "autoFromWalls": false,
+      "boundaryWallIds": [],
+      "boundarySeparatorIds": [],
+      "spaceRole": "generic",
+      "roomNumber": "",
+      "enclosureStatus": "auto",
+      "floorFinish": "",
+      "wallFinish": "",
+      "ceilingFinish": "",
+      "ceilingHeight": 2.7,
+      "occupancy": "",
+      "clearDimensionPolicy": "none",
+      "color": "#38bdf8"
+    },
+    "zone_japaneseen0002": {
+      "object": "node",
+      "id": "zone_japaneseen0002",
+      "type": "zone",
+      "name": "Tatami Study & Tea Room",
+      "parentId": "level_japaneseen0001",
+      "visible": true,
+      "metadata": {},
+      "polygon": [
+        [
+          -6.2,
+          -3.8
+        ],
+        [
+          -1.5,
+          -3.8
+        ],
+        [
+          -1.5,
+          3.8
+        ],
+        [
+          -6.2,
+          3.8
+        ]
+      ],
+      "holes": [],
+      "autoFromWalls": false,
+      "boundaryWallIds": [],
+      "boundarySeparatorIds": [],
+      "spaceRole": "generic",
+      "roomNumber": "",
+      "enclosureStatus": "auto",
+      "floorFinish": "",
+      "wallFinish": "",
+      "ceilingFinish": "",
+      "ceilingHeight": 2.7,
+      "occupancy": "",
+      "clearDimensionPolicy": "none",
+      "color": "#34d399"
+    },
+    "zone_japaneseen0003": {
+      "object": "node",
+      "id": "zone_japaneseen0003",
+      "type": "zone",
+      "name": "Primary Suite & Ofuro Bath",
+      "parentId": "level_japaneseen0001",
+      "visible": true,
+      "metadata": {},
+      "polygon": [
+        [
+          2.6,
+          -3.8
+        ],
+        [
+          6.2,
+          -3.8
+        ],
+        [
+          6.2,
+          3.8
+        ],
+        [
+          2.6,
+          3.8
+        ]
+      ],
+      "holes": [],
+      "autoFromWalls": false,
+      "boundaryWallIds": [],
+      "boundarySeparatorIds": [],
+      "spaceRole": "generic",
+      "roomNumber": "",
+      "enclosureStatus": "auto",
+      "floorFinish": "",
+      "wallFinish": "",
+      "ceilingFinish": "",
+      "ceilingHeight": 2.7,
+      "occupancy": "",
+      "clearDimensionPolicy": "none",
+      "color": "#818cf8"
+    },
+    "zone_japaneseen0004": {
+      "object": "node",
+      "id": "zone_japaneseen0004",
+      "type": "zone",
+      "name": "Engawa Perimeter Veranda",
+      "parentId": "level_japaneseen0001",
+      "visible": true,
+      "metadata": {},
+      "polygon": [
+        [
+          -7.8,
+          3.8
+        ],
+        [
+          7.8,
+          3.8
+        ],
+        [
+          7.8,
+          5.2
+        ],
+        [
+          -7.8,
+          5.2
+        ]
+      ],
+      "holes": [],
+      "autoFromWalls": false,
+      "boundaryWallIds": [],
+      "boundarySeparatorIds": [],
+      "spaceRole": "generic",
+      "roomNumber": "",
+      "enclosureStatus": "auto",
+      "floorFinish": "",
+      "wallFinish": "",
+      "ceilingFinish": "",
+      "ceilingHeight": 2.7,
+      "occupancy": "",
+      "clearDimensionPolicy": "none",
+      "color": "#f59e0b"
+    }
+  }
+}

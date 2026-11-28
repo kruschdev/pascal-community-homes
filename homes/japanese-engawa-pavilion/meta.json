@@ -1,0 +1,48 @@
+{
+  "slug": "japanese-engawa-pavilion",
+  "name": "Japanese Engawa Timber Pavilion",
+  "style": "Japanese Pavilion",
+  "author": "@kruschdev",
+  "license": "MIT",
+  "summary": "Serene 1,580 sq ft Japanese timber pavilion featuring deep overhanging dark slate gabled eaves, raised hinoki engawa perimeter veranda, shoji-proportioned garden sliders, tatami study, and raked Zen gravel court.",
+  "areaSqFt": 1580,
+  "areaSqM": 146.8,
+  "stories": 1,
+  "bedrooms": 2,
+  "bathrooms": 2,
+  "garageBays": 0,
+  "lotDimensionsM": [
+    20,
+    18
+  ],
+  "roofType": "gable",
+  "climateZones": [
+    "IECC 3C Marine",
+    "IECC 4C Marine",
+    "IECC 4A Mixed-Humid"
+  ],
+  "tags": [
+    "japanese",
+    "engawa",
+    "pavilion",
+    "timber",
+    "zen-garden",
+    "tatami",
+    "single-story"
+  ],
+  "features": [
+    "Raised perimeter hinoki engawa veranda shaded by 3.5-ft eaves",
+    "Dual wide sliding garden doors connecting indoors to Zen courtyard",
+    "Dedicated tatami tea/study room and genkan sliding entry",
+    "Low-pitch 22-degree charcoal gabled pavilion roof"
+  ],
+  "recommendedSkus": [
+    "AND-400-TW3050"
+  ],
+  "nodeCount": 35,
+  "wallCount": 6,
+  "roomCount": 4,
+  "scenePath": "homes/japanese-engawa-pavilion/scene.pascal.json",
+  "thumbnailPath": "thumbnails/japanese-engawa-pavilion.png",
+  "verified": true
+}

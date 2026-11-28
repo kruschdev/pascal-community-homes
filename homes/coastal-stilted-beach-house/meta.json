@@ -1,0 +1,49 @@
+{
+  "slug": "coastal-stilted-beach-house",
+  "name": "Coastal Elevated Beach House",
+  "style": "Coastal",
+  "author": "@kruschdev",
+  "license": "MIT",
+  "summary": "Flood-zone ready 2,120 sq ft coastal beach house elevated on structural timber pilings with ground-level carport, seafoam siding, covered ocean-facing wrap deck, and hurricane-rated hipped metal roof.",
+  "areaSqFt": 2120,
+  "areaSqM": 197,
+  "stories": 2,
+  "bedrooms": 3,
+  "bathrooms": 2.5,
+  "garageBays": 2,
+  "lotDimensionsM": [
+    20,
+    19
+  ],
+  "roofType": "hip",
+  "climateZones": [
+    "IECC 1A Very-Hot-Humid",
+    "IECC 2A Hot-Humid",
+    "IECC 3A Warm-Humid"
+  ],
+  "tags": [
+    "coastal",
+    "beach-house",
+    "pilings",
+    "hip-roof",
+    "metal-roof",
+    "ocean-deck",
+    "elevated"
+  ],
+  "features": [
+    "Elevated on 10x10 structural coastal timber pilings",
+    "Shaded ground-level 2-car carport + beach gear storage core",
+    "Covered 10-foot deep ocean-view deck with triple patio openings",
+    "Wind-resistant 24-degree hipped standing-seam metal roof"
+  ],
+  "recommendedSkus": [
+    "AND-400-TW3050",
+    "TSL-WC-GEN3-48A"
+  ],
+  "nodeCount": 59,
+  "wallCount": 11,
+  "roomCount": 5,
+  "scenePath": "homes/coastal-stilted-beach-house/scene.pascal.json",
+  "thumbnailPath": "thumbnails/coastal-stilted-beach-house.png",
+  "verified": true
+}

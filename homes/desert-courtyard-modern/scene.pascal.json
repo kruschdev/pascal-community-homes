@@ -1,0 +1,2770 @@
+{
+  "rootNodeIds": [
+    "site_desertcour0001"
+  ],
+  "nodes": {
+    "site_desertcour0001": {
+      "object": "node",
+      "id": "site_desertcour0001",
+      "type": "site",
+      "name": "Desert Courtyard Modern Site",
+      "parentId": null,
+      "visible": true,
+      "metadata": {},
+      "polygon": {
+        "type": "polygon",
+        "points": [
+          [
+            -11,
+            -11
+          ],
+          [
+            12,
+            -11
+          ],
+          [
+            12,
+            11
+          ],
+          [
+            -11,
+            11
+          ]
+        ]
+      },
+      "children": [
+        "building_desertcour0001"
+      ],
+      "camera": {
+        "mode": "perspective",
+        "position": [
+          24.65,
+          17.94,
+          28.75
+        ],
+        "target": [
+          0.5,
+          1.4,
+          0
+        ]
+      }
+    },
+    "building_desertcour0001": {
+      "object": "node",
+      "id": "building_desertcour0001",
+      "type": "building",
+      "name": "Desert Courtyard Modern",
+      "parentId": "site_desertcour0001",
+      "visible": true,
+      "metadata": {},
+      "children": [
+        "level_desertcour0001",
+        "level_desertcour0002"
+      ],
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "camera": {
+        "mode": "perspective",
+        "position": [
+          24.65,
+          17.94,
+          28.75
+        ],
+        "target": [
+          0.5,
+          1.4,
+          0
+        ]
+      }
+    },
+    "level_desertcour0001": {
+      "object": "node",
+      "id": "level_desertcour0001",
+      "type": "level",
+      "name": "Main floor",
+      "parentId": "building_desertcour0001",
+      "visible": true,
+      "metadata": {},
+      "children": [
+        "slab_desertcour0001",
+        "slab_desertcour0002",
+        "slab_desertcour0003",
+        "slab_desertcour0004",
+        "slab_desertcour0005",
+        "slab_desertcour0006",
+        "slab_desertcour0007",
+        "wall_desertcour0001",
+        "wall_desertcour0002",
+        "wall_desertcour0003",
+        "wall_desertcour0004",
+        "wall_desertcour0005",
+        "wall_desertcour0006",
+        "wall_desertcour0007",
+        "wall_desertcour0008",
+        "wall_desertcour0009",
+        "wall_desertcour0010",
+        "wall_desertcour0011",
+        "wall_desertcour0012",
+        "wall_desertcour0013",
+        "column_desertcour0001",
+        "column_desertcour0002",
+        "fence_desertcour0001",
+        "zone_desertcour0001",
+        "zone_desertcour0002",
+        "zone_desertcour0003",
+        "zone_desertcour0004",
+        "zone_desertcour0005",
+        "zone_desertcour0006"
+      ],
+      "level": 0,
+      "baseElevation": 0,
+      "height": 3.1
+    },
+    "level_desertcour0002": {
+      "object": "node",
+      "id": "level_desertcour0002",
+      "type": "level",
+      "name": "Roof",
+      "parentId": "building_desertcour0001",
+      "visible": true,
+      "metadata": {},
+      "children": [
+        "roof_desertcour0001"
+      ],
+      "level": 1,
+      "baseElevation": 0,
+      "height": 0.8
+    },
+    "slab_desertcour0001": {
+      "object": "node",
+      "id": "slab_desertcour0001",
+      "type": "slab",
+      "name": "Desert Lot Gravel",
+      "parentId": "level_desertcour0001",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#c9bba6",
+          "roughness": 0.8,
+          "metalness": 0.02,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "polygon": [
+        [
+          -11,
+          -11
+        ],
+        [
+          12,
+          -11
+        ],
+        [
+          12,
+          11
+        ],
+        [
+          -11,
+          11
+        ]
+      ],
+      "holes": [],
+      "holeMetadata": [],
+      "elevation": 0,
+      "thickness": 0.04,
+      "recessed": false,
+      "autoFromWalls": false
+    },
+    "slab_desertcour0002": {
+      "object": "node",
+      "id": "slab_desertcour0002",
+      "type": "slab",
+      "name": "Concrete Driveway",
+      "parentId": "level_desertcour0001",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#9ca3af",
+          "roughness": 0.8,
+          "metalness": 0.02,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "polygon": [
+        [
+          2.5,
+          -10.5
+        ],
+        [
+          9.5,
+          -10.5
+        ],
+        [
+          9.5,
+          -5.5
+        ],
+        [
+          2.5,
+          -5.5
+        ]
+      ],
+      "holes": [],
+      "holeMetadata": [],
+      "elevation": 0.02,
+      "thickness": 0.05,
+      "recessed": false,
+      "autoFromWalls": false
+    },
+    "slab_desertcour0003": {
+      "object": "node",
+      "id": "slab_desertcour0003",
+      "type": "slab",
+      "name": "Travertine Courtyard",
+      "parentId": "level_desertcour0001",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#d6ccb8",
+          "roughness": 0.8,
+          "metalness": 0.02,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "polygon": [
+        [
+          -3.5,
+          -1.5
+        ],
+        [
+          4.5,
+          -1.5
+        ],
+        [
+          4.5,
+          8.5
+        ],
+        [
+          -3.5,
+          8.5
+        ]
+      ],
+      "holes": [],
+      "holeMetadata": [],
+      "elevation": 0.05,
+      "thickness": 0.08,
+      "recessed": false,
+      "autoFromWalls": false
+    },
+    "slab_desertcour0004": {
+      "object": "node",
+      "id": "slab_desertcour0004",
+      "type": "slab",
+      "name": "Courtyard Lap Pool",
+      "parentId": "level_desertcour0001",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#38bdf8",
+          "roughness": 0.12,
+          "metalness": 0.1,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "polygon": [
+        [
+          -2.2,
+          0.2
+        ],
+        [
+          3.2,
+          0.2
+        ],
+        [
+          3.2,
+          5.2
+        ],
+        [
+          -2.2,
+          5.2
+        ]
+      ],
+      "holes": [],
+      "holeMetadata": [],
+      "elevation": 0.06,
+      "thickness": 0.04,
+      "recessed": false,
+      "autoFromWalls": false
+    },
+    "slab_desertcour0005": {
+      "object": "node",
+      "id": "slab_desertcour0005",
+      "type": "slab",
+      "name": "North Pavilion Slab",
+      "parentId": "level_desertcour0001",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#dfd6c7",
+          "roughness": 0.8,
+          "metalness": 0.02,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "polygon": [
+        [
+          -9.5,
+          -6.5
+        ],
+        [
+          9.5,
+          -6.5
+        ],
+        [
+          9.5,
+          -1.5
+        ],
+        [
+          -9.5,
+          -1.5
+        ]
+      ],
+      "holes": [],
+      "holeMetadata": [],
+      "elevation": 0.08,
+      "thickness": 0.14,
+      "recessed": false,
+      "autoFromWalls": false
+    },
+    "slab_desertcour0006": {
+      "object": "node",
+      "id": "slab_desertcour0006",
+      "type": "slab",
+      "name": "West Bedroom Wing Slab",
+      "parentId": "level_desertcour0001",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#dfd6c7",
+          "roughness": 0.8,
+          "metalness": 0.02,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "polygon": [
+        [
+          -9.5,
+          -1.5
+        ],
+        [
+          -3.5,
+          -1.5
+        ],
+        [
+          -3.5,
+          8.5
+        ],
+        [
+          -9.5,
+          8.5
+        ]
+      ],
+      "holes": [],
+      "holeMetadata": [],
+      "elevation": 0.08,
+      "thickness": 0.14,
+      "recessed": false,
+      "autoFromWalls": false
+    },
+    "slab_desertcour0007": {
+      "object": "node",
+      "id": "slab_desertcour0007",
+      "type": "slab",
+      "name": "East Wing Slab",
+      "parentId": "level_desertcour0001",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#cbd5e1",
+          "roughness": 0.8,
+          "metalness": 0.02,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "polygon": [
+        [
+          4.5,
+          -1.5
+        ],
+        [
+          9.5,
+          -1.5
+        ],
+        [
+          9.5,
+          7.5
+        ],
+        [
+          4.5,
+          7.5
+        ]
+      ],
+      "holes": [],
+      "holeMetadata": [],
+      "elevation": 0.08,
+      "thickness": 0.14,
+      "recessed": false,
+      "autoFromWalls": false
+    },
+    "wall_desertcour0001": {
+      "object": "node",
+      "id": "wall_desertcour0001",
+      "type": "wall",
+      "name": "Front North Facade",
+      "parentId": "level_desertcour0001",
+      "visible": true,
+      "metadata": {},
+      "children": [
+        "door_desertcour0001",
+        "door_desertcour0002",
+        "window_desertcour0001"
+      ],
+      "interiorMaterial": {
+        "properties": {
+          "color": "#f8f6f2",
+          "roughness": 0.9,
+          "metalness": 0,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "exteriorMaterial": {
+        "properties": {
+          "color": "#e7dfd3",
+          "roughness": 0.84,
+          "metalness": 0.03,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "thickness": 0.2,
+      "height": 3.1,
+      "start": [
+        9.5,
+        -6.5
+      ],
+      "end": [
+        -9.5,
+        -6.5
+      ],
+      "frontSide": "exterior",
+      "backSide": "interior"
+    },
+    "wall_desertcour0002": {
+      "object": "node",
+      "id": "wall_desertcour0002",
+      "type": "wall",
+      "name": "West Facade",
+      "parentId": "level_desertcour0001",
+      "visible": true,
+      "metadata": {},
+      "children": [
+        "window_desertcour0003",
+        "window_desertcour0004"
+      ],
+      "interiorMaterial": {
+        "properties": {
+          "color": "#f8f6f2",
+          "roughness": 0.9,
+          "metalness": 0,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "exteriorMaterial": {
+        "properties": {
+          "color": "#e7dfd3",
+          "roughness": 0.84,
+          "metalness": 0.03,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "thickness": 0.2,
+      "height": 3.1,
+      "start": [
+        -9.5,
+        -6.5
+      ],
+      "end": [
+        -9.5,
+        8.5
+      ],
+      "frontSide": "exterior",
+      "backSide": "interior"
+    },
+    "wall_desertcour0003": {
+      "object": "node",
+      "id": "wall_desertcour0003",
+      "type": "wall",
+      "name": "West Wing South Wall",
+      "parentId": "level_desertcour0001",
+      "visible": true,
+      "metadata": {},
+      "children": [],
+      "interiorMaterial": {
+        "properties": {
+          "color": "#f8f6f2",
+          "roughness": 0.9,
+          "metalness": 0,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "exteriorMaterial": {
+        "properties": {
+          "color": "#2d3138",
+          "roughness": 0.84,
+          "metalness": 0.03,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "thickness": 0.2,
+      "height": 3.1,
+      "start": [
+        -9.5,
+        8.5
+      ],
+      "end": [
+        -3.5,
+        8.5
+      ],
+      "frontSide": "exterior",
+      "backSide": "interior"
+    },
+    "wall_desertcour0004": {
+      "object": "node",
+      "id": "wall_desertcour0004",
+      "type": "wall",
+      "name": "West Courtyard Glass Wall",
+      "parentId": "level_desertcour0001",
+      "visible": true,
+      "metadata": {},
+      "children": [
+        "door_desertcour0004",
+        "window_desertcour0002"
+      ],
+      "interiorMaterial": {
+        "properties": {
+          "color": "#f8f6f2",
+          "roughness": 0.9,
+          "metalness": 0,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "exteriorMaterial": {
+        "properties": {
+          "color": "#e7dfd3",
+          "roughness": 0.84,
+          "metalness": 0.03,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "thickness": 0.2,
+      "height": 3.1,
+      "start": [
+        -3.5,
+        8.5
+      ],
+      "end": [
+        -3.5,
+        -1.5
+      ],
+      "frontSide": "exterior",
+      "backSide": "interior"
+    },
+    "wall_desertcour0005": {
+      "object": "node",
+      "id": "wall_desertcour0005",
+      "type": "wall",
+      "name": "North Courtyard Glass Wall",
+      "parentId": "level_desertcour0001",
+      "visible": true,
+      "metadata": {},
+      "children": [
+        "door_desertcour0003"
+      ],
+      "interiorMaterial": {
+        "properties": {
+          "color": "#f8f6f2",
+          "roughness": 0.9,
+          "metalness": 0,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "exteriorMaterial": {
+        "properties": {
+          "color": "#e7dfd3",
+          "roughness": 0.84,
+          "metalness": 0.03,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "thickness": 0.2,
+      "height": 3.1,
+      "start": [
+        -3.5,
+        -1.5
+      ],
+      "end": [
+        4.5,
+        -1.5
+      ],
+      "frontSide": "exterior",
+      "backSide": "interior"
+    },
+    "wall_desertcour0006": {
+      "object": "node",
+      "id": "wall_desertcour0006",
+      "type": "wall",
+      "name": "East Courtyard Wall",
+      "parentId": "level_desertcour0001",
+      "visible": true,
+      "metadata": {},
+      "children": [
+        "door_desertcour0005"
+      ],
+      "interiorMaterial": {
+        "properties": {
+          "color": "#f8f6f2",
+          "roughness": 0.9,
+          "metalness": 0,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "exteriorMaterial": {
+        "properties": {
+          "color": "#e7dfd3",
+          "roughness": 0.84,
+          "metalness": 0.03,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "thickness": 0.2,
+      "height": 3.1,
+      "start": [
+        4.5,
+        -1.5
+      ],
+      "end": [
+        4.5,
+        7.5
+      ],
+      "frontSide": "exterior",
+      "backSide": "interior"
+    },
+    "wall_desertcour0007": {
+      "object": "node",
+      "id": "wall_desertcour0007",
+      "type": "wall",
+      "name": "East Wing South Wall",
+      "parentId": "level_desertcour0001",
+      "visible": true,
+      "metadata": {},
+      "children": [],
+      "interiorMaterial": {
+        "properties": {
+          "color": "#f8f6f2",
+          "roughness": 0.9,
+          "metalness": 0,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "exteriorMaterial": {
+        "properties": {
+          "color": "#2d3138",
+          "roughness": 0.84,
+          "metalness": 0.03,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "thickness": 0.2,
+      "height": 3.1,
+      "start": [
+        4.5,
+        7.5
+      ],
+      "end": [
+        9.5,
+        7.5
+      ],
+      "frontSide": "exterior",
+      "backSide": "interior"
+    },
+    "wall_desertcour0008": {
+      "object": "node",
+      "id": "wall_desertcour0008",
+      "type": "wall",
+      "name": "East Facade",
+      "parentId": "level_desertcour0001",
+      "visible": true,
+      "metadata": {},
+      "children": [
+        "window_desertcour0005"
+      ],
+      "interiorMaterial": {
+        "properties": {
+          "color": "#f8f6f2",
+          "roughness": 0.9,
+          "metalness": 0,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "exteriorMaterial": {
+        "properties": {
+          "color": "#e7dfd3",
+          "roughness": 0.84,
+          "metalness": 0.03,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "thickness": 0.2,
+      "height": 3.1,
+      "start": [
+        9.5,
+        7.5
+      ],
+      "end": [
+        9.5,
+        -6.5
+      ],
+      "frontSide": "exterior",
+      "backSide": "interior"
+    },
+    "wall_desertcour0009": {
+      "object": "node",
+      "id": "wall_desertcour0009",
+      "type": "wall",
+      "name": "Garage Partition",
+      "parentId": "level_desertcour0001",
+      "visible": true,
+      "metadata": {},
+      "children": [
+        "door_desertcour0006"
+      ],
+      "interiorMaterial": {
+        "properties": {
+          "color": "#f8f6f2",
+          "roughness": 0.9,
+          "metalness": 0,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "exteriorMaterial": {
+        "properties": {
+          "color": "#f8f6f2",
+          "roughness": 0.84,
+          "metalness": 0.03,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "thickness": 0.14,
+      "height": 3.1,
+      "start": [
+        3.2,
+        -6.5
+      ],
+      "end": [
+        3.2,
+        -1.5
+      ],
+      "frontSide": "interior",
+      "backSide": "interior"
+    },
+    "wall_desertcour0010": {
+      "object": "node",
+      "id": "wall_desertcour0010",
+      "type": "wall",
+      "name": "Pantry Wall",
+      "parentId": "level_desertcour0001",
+      "visible": true,
+      "metadata": {},
+      "children": [],
+      "interiorMaterial": {
+        "properties": {
+          "color": "#f8f6f2",
+          "roughness": 0.9,
+          "metalness": 0,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "exteriorMaterial": {
+        "properties": {
+          "color": "#f8f6f2",
+          "roughness": 0.84,
+          "metalness": 0.03,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "thickness": 0.12,
+      "height": 3.1,
+      "start": [
+        -3.5,
+        -6.5
+      ],
+      "end": [
+        -3.5,
+        -3.4
+      ],
+      "frontSide": "interior",
+      "backSide": "interior"
+    },
+    "wall_desertcour0011": {
+      "object": "node",
+      "id": "wall_desertcour0011",
+      "type": "wall",
+      "name": "Primary Suite Partition",
+      "parentId": "level_desertcour0001",
+      "visible": true,
+      "metadata": {},
+      "children": [
+        "door_desertcour0007"
+      ],
+      "interiorMaterial": {
+        "properties": {
+          "color": "#f8f6f2",
+          "roughness": 0.9,
+          "metalness": 0,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "exteriorMaterial": {
+        "properties": {
+          "color": "#f8f6f2",
+          "roughness": 0.84,
+          "metalness": 0.03,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "thickness": 0.12,
+      "height": 3.1,
+      "start": [
+        -9.5,
+        2.5
+      ],
+      "end": [
+        -3.5,
+        2.5
+      ],
+      "frontSide": "interior",
+      "backSide": "interior"
+    },
+    "wall_desertcour0012": {
+      "object": "node",
+      "id": "wall_desertcour0012",
+      "type": "wall",
+      "name": "Primary Bath Wall",
+      "parentId": "level_desertcour0001",
+      "visible": true,
+      "metadata": {},
+      "children": [],
+      "interiorMaterial": {
+        "properties": {
+          "color": "#f8f6f2",
+          "roughness": 0.9,
+          "metalness": 0,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "exteriorMaterial": {
+        "properties": {
+          "color": "#f8f6f2",
+          "roughness": 0.84,
+          "metalness": 0.03,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "thickness": 0.12,
+      "height": 3.1,
+      "start": [
+        -9.5,
+        5.2
+      ],
+      "end": [
+        -5.2,
+        5.2
+      ],
+      "frontSide": "interior",
+      "backSide": "interior"
+    },
+    "wall_desertcour0013": {
+      "object": "node",
+      "id": "wall_desertcour0013",
+      "type": "wall",
+      "name": "Guest Suite Partition",
+      "parentId": "level_desertcour0001",
+      "visible": true,
+      "metadata": {},
+      "children": [
+        "door_desertcour0008"
+      ],
+      "interiorMaterial": {
+        "properties": {
+          "color": "#f8f6f2",
+          "roughness": 0.9,
+          "metalness": 0,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "exteriorMaterial": {
+        "properties": {
+          "color": "#f8f6f2",
+          "roughness": 0.84,
+          "metalness": 0.03,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "thickness": 0.12,
+      "height": 3.1,
+      "start": [
+        4.5,
+        2.5
+      ],
+      "end": [
+        9.5,
+        2.5
+      ],
+      "frontSide": "interior",
+      "backSide": "interior"
+    },
+    "door_desertcour0001": {
+      "object": "node",
+      "id": "door_desertcour0001",
+      "type": "door",
+      "name": "2-Car Modern Garage Door",
+      "parentId": "wall_desertcour0001",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#334155",
+          "roughness": 0.65,
+          "metalness": 0.08,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "position": [
+        3.2,
+        1.2,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "side": "front",
+      "floorThresholdVersion": 1,
+      "wallId": "wall_desertcour0001",
+      "width": 4.88,
+      "height": 2.4,
+      "constructionType": "framed",
+      "dimensionReference": "nominal",
+      "doorCategory": "garage",
+      "doorType": "garage-sectional",
+      "leafCount": 1,
+      "operationState": 0,
+      "slideDirection": "left",
+      "trackStyle": "none",
+      "garagePanelCount": 4,
+      "openingKind": "door",
+      "openingShape": "rectangle",
+      "openingRadiusMode": "all",
+      "openingTopRadii": [
+        0.15,
+        0.15
+      ],
+      "cornerRadius": 0.15,
+      "archHeight": 0.45,
+      "openingRevealRadius": 0.025,
+      "frameThickness": 0.05,
+      "threshold": true,
+      "thresholdHeight": 0.02,
+      "hingesSide": "left",
+      "swingDirection": "inward",
+      "swingAngle": 0,
+      "segments": [
+        {
+          "type": "panel",
+          "heightRatio": 1,
+          "columnRatios": [
+            1
+          ],
+          "dividerThickness": 0.02,
+          "panelDepth": 0.01,
+          "panelInset": 0.03
+        }
+      ],
+      "handle": false,
+      "handleHeight": 1.05,
+      "handleSide": "right",
+      "contentPadding": [
+        0.11,
+        0.11
+      ],
+      "doorCloser": false,
+      "panicBar": false,
+      "panicBarStyle": "crossbar",
+      "panicBarRods": false,
+      "panicBarHeight": 1
+    },
+    "door_desertcour0002": {
+      "object": "node",
+      "id": "door_desertcour0002",
+      "type": "door",
+      "name": "Walnut Pivot Entry Door",
+      "parentId": "wall_desertcour0001",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#78350f",
+          "roughness": 0.65,
+          "metalness": 0.08,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "position": [
+        9.6,
+        1.225,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "side": "front",
+      "floorThresholdVersion": 1,
+      "wallId": "wall_desertcour0001",
+      "width": 1.25,
+      "height": 2.45,
+      "constructionType": "framed",
+      "dimensionReference": "nominal",
+      "doorCategory": "interior",
+      "doorType": "hinged",
+      "leafCount": 1,
+      "operationState": 0,
+      "slideDirection": "left",
+      "trackStyle": "none",
+      "garagePanelCount": 4,
+      "openingKind": "door",
+      "openingShape": "rectangle",
+      "openingRadiusMode": "all",
+      "openingTopRadii": [
+        0.15,
+        0.15
+      ],
+      "cornerRadius": 0.15,
+      "archHeight": 0.45,
+      "openingRevealRadius": 0.025,
+      "frameThickness": 0.05,
+      "threshold": true,
+      "thresholdHeight": 0.02,
+      "hingesSide": "left",
+      "swingDirection": "inward",
+      "swingAngle": 0,
+      "segments": [
+        {
+          "type": "panel",
+          "heightRatio": 0.65,
+          "columnRatios": [
+            1
+          ],
+          "dividerThickness": 0.02,
+          "panelDepth": 0.01,
+          "panelInset": 0.03
+        },
+        {
+          "type": "glass",
+          "heightRatio": 0.35,
+          "columnRatios": [
+            1
+          ],
+          "dividerThickness": 0.02,
+          "panelDepth": 0.01,
+          "panelInset": 0.03
+        }
+      ],
+      "handle": true,
+      "handleHeight": 1.05,
+      "handleSide": "right",
+      "contentPadding": [
+        0.11,
+        0.11
+      ],
+      "doorCloser": false,
+      "panicBar": false,
+      "panicBarStyle": "crossbar",
+      "panicBarRods": false,
+      "panicBarHeight": 1
+    },
+    "window_desertcour0001": {
+      "object": "node",
+      "id": "window_desertcour0001",
+      "type": "window",
+      "name": "Front Gallery Window",
+      "parentId": "wall_desertcour0001",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#1e293b",
+          "roughness": 0.5,
+          "metalness": 0.12,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "position": [
+        14.5,
+        1.8,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "floorThresholdVersion": 1,
+      "wallId": "wall_desertcour0001",
+      "width": 2.6,
+      "height": 1.4,
+      "constructionType": "framed",
+      "dimensionReference": "nominal",
+      "openingKind": "window",
+      "windowType": "fixed",
+      "operationState": 0,
+      "awningDirection": "up",
+      "casementStyle": "single",
+      "hingesSide": "left",
+      "openingShape": "rectangle",
+      "openingRadiusMode": "all",
+      "openingCornerRadii": [
+        0.15,
+        0.15,
+        0.15,
+        0.15
+      ],
+      "cornerRadius": 0.15,
+      "archHeight": 0.35,
+      "openingRevealRadius": 0.025,
+      "frameThickness": 0.05,
+      "columnRatios": [
+        0.5,
+        0.5
+      ],
+      "rowRatios": [
+        0.5,
+        0.5
+      ],
+      "columnDividerThickness": 0.03,
+      "rowDividerThickness": 0.03,
+      "sill": true,
+      "sillDepth": 0.08,
+      "sillThickness": 0.03,
+      "shutters": "none"
+    },
+    "door_desertcour0003": {
+      "object": "node",
+      "id": "door_desertcour0003",
+      "type": "door",
+      "name": "Great Room Courtyard Slider",
+      "parentId": "wall_desertcour0005",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#1e293b",
+          "roughness": 0.65,
+          "metalness": 0.08,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "position": [
+        4,
+        1.275,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "side": "front",
+      "floorThresholdVersion": 1,
+      "wallId": "wall_desertcour0005",
+      "width": 4.4,
+      "height": 2.55,
+      "constructionType": "framed",
+      "dimensionReference": "nominal",
+      "doorCategory": "interior",
+      "doorType": "sliding",
+      "leafCount": 2,
+      "operationState": 0,
+      "slideDirection": "left",
+      "trackStyle": "none",
+      "garagePanelCount": 4,
+      "openingKind": "door",
+      "openingShape": "rectangle",
+      "openingRadiusMode": "all",
+      "openingTopRadii": [
+        0.15,
+        0.15
+      ],
+      "cornerRadius": 0.15,
+      "archHeight": 0.45,
+      "openingRevealRadius": 0.025,
+      "frameThickness": 0.05,
+      "threshold": true,
+      "thresholdHeight": 0.02,
+      "hingesSide": "left",
+      "swingDirection": "inward",
+      "swingAngle": 0,
+      "segments": [
+        {
+          "type": "glass",
+          "heightRatio": 1,
+          "columnRatios": [
+            1
+          ],
+          "dividerThickness": 0.03,
+          "panelDepth": 0.01,
+          "panelInset": 0.03
+        }
+      ],
+      "handle": true,
+      "handleHeight": 1.05,
+      "handleSide": "right",
+      "contentPadding": [
+        0.11,
+        0.11
+      ],
+      "doorCloser": false,
+      "panicBar": false,
+      "panicBarStyle": "crossbar",
+      "panicBarRods": false,
+      "panicBarHeight": 1
+    },
+    "door_desertcour0004": {
+      "object": "node",
+      "id": "door_desertcour0004",
+      "type": "door",
+      "name": "Primary Suite Pool Slider",
+      "parentId": "wall_desertcour0004",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#1e293b",
+          "roughness": 0.65,
+          "metalness": 0.08,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "position": [
+        3.2,
+        1.225,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "side": "front",
+      "floorThresholdVersion": 1,
+      "wallId": "wall_desertcour0004",
+      "width": 2.8,
+      "height": 2.45,
+      "constructionType": "framed",
+      "dimensionReference": "nominal",
+      "doorCategory": "interior",
+      "doorType": "sliding",
+      "leafCount": 2,
+      "operationState": 0,
+      "slideDirection": "left",
+      "trackStyle": "none",
+      "garagePanelCount": 4,
+      "openingKind": "door",
+      "openingShape": "rectangle",
+      "openingRadiusMode": "all",
+      "openingTopRadii": [
+        0.15,
+        0.15
+      ],
+      "cornerRadius": 0.15,
+      "archHeight": 0.45,
+      "openingRevealRadius": 0.025,
+      "frameThickness": 0.05,
+      "threshold": true,
+      "thresholdHeight": 0.02,
+      "hingesSide": "left",
+      "swingDirection": "inward",
+      "swingAngle": 0,
+      "segments": [
+        {
+          "type": "glass",
+          "heightRatio": 1,
+          "columnRatios": [
+            1
+          ],
+          "dividerThickness": 0.03,
+          "panelDepth": 0.01,
+          "panelInset": 0.03
+        }
+      ],
+      "handle": true,
+      "handleHeight": 1.05,
+      "handleSide": "right",
+      "contentPadding": [
+        0.11,
+        0.11
+      ],
+      "doorCloser": false,
+      "panicBar": false,
+      "panicBarStyle": "crossbar",
+      "panicBarRods": false,
+      "panicBarHeight": 1
+    },
+    "window_desertcour0002": {
+      "object": "node",
+      "id": "window_desertcour0002",
+      "type": "window",
+      "name": "Bed 2 Courtyard Glass",
+      "parentId": "wall_desertcour0004",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#1e293b",
+          "roughness": 0.5,
+          "metalness": 0.12,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "position": [
+        7.6,
+        1.55,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "floorThresholdVersion": 1,
+      "wallId": "wall_desertcour0004",
+      "width": 2.4,
+      "height": 1.8,
+      "constructionType": "framed",
+      "dimensionReference": "nominal",
+      "openingKind": "window",
+      "windowType": "fixed",
+      "operationState": 0,
+      "awningDirection": "up",
+      "casementStyle": "single",
+      "hingesSide": "left",
+      "openingShape": "rectangle",
+      "openingRadiusMode": "all",
+      "openingCornerRadii": [
+        0.15,
+        0.15,
+        0.15,
+        0.15
+      ],
+      "cornerRadius": 0.15,
+      "archHeight": 0.35,
+      "openingRevealRadius": 0.025,
+      "frameThickness": 0.05,
+      "columnRatios": [
+        0.5,
+        0.5
+      ],
+      "rowRatios": [
+        0.5,
+        0.5
+      ],
+      "columnDividerThickness": 0.03,
+      "rowDividerThickness": 0.03,
+      "sill": true,
+      "sillDepth": 0.08,
+      "sillThickness": 0.03,
+      "shutters": "none"
+    },
+    "door_desertcour0005": {
+      "object": "node",
+      "id": "door_desertcour0005",
+      "type": "door",
+      "name": "Guest Casita Slider",
+      "parentId": "wall_desertcour0006",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#1e293b",
+          "roughness": 0.65,
+          "metalness": 0.08,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "position": [
+        5.2,
+        1.2,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "side": "front",
+      "floorThresholdVersion": 1,
+      "wallId": "wall_desertcour0006",
+      "width": 2.2,
+      "height": 2.4,
+      "constructionType": "framed",
+      "dimensionReference": "nominal",
+      "doorCategory": "interior",
+      "doorType": "sliding",
+      "leafCount": 2,
+      "operationState": 0,
+      "slideDirection": "left",
+      "trackStyle": "none",
+      "garagePanelCount": 4,
+      "openingKind": "door",
+      "openingShape": "rectangle",
+      "openingRadiusMode": "all",
+      "openingTopRadii": [
+        0.15,
+        0.15
+      ],
+      "cornerRadius": 0.15,
+      "archHeight": 0.45,
+      "openingRevealRadius": 0.025,
+      "frameThickness": 0.05,
+      "threshold": true,
+      "thresholdHeight": 0.02,
+      "hingesSide": "left",
+      "swingDirection": "inward",
+      "swingAngle": 0,
+      "segments": [
+        {
+          "type": "glass",
+          "heightRatio": 1,
+          "columnRatios": [
+            1
+          ],
+          "dividerThickness": 0.03,
+          "panelDepth": 0.01,
+          "panelInset": 0.03
+        }
+      ],
+      "handle": true,
+      "handleHeight": 1.05,
+      "handleSide": "right",
+      "contentPadding": [
+        0.11,
+        0.11
+      ],
+      "doorCloser": false,
+      "panicBar": false,
+      "panicBarStyle": "crossbar",
+      "panicBarRods": false,
+      "panicBarHeight": 1
+    },
+    "window_desertcour0003": {
+      "object": "node",
+      "id": "window_desertcour0003",
+      "type": "window",
+      "name": "Window",
+      "parentId": "wall_desertcour0002",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#1e293b",
+          "roughness": 0.5,
+          "metalness": 0.12,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "position": [
+        4,
+        1.7,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "floorThresholdVersion": 1,
+      "wallId": "wall_desertcour0002",
+      "width": 2,
+      "height": 1.4,
+      "constructionType": "framed",
+      "dimensionReference": "nominal",
+      "openingKind": "window",
+      "windowType": "fixed",
+      "operationState": 0,
+      "awningDirection": "up",
+      "casementStyle": "single",
+      "hingesSide": "left",
+      "openingShape": "rectangle",
+      "openingRadiusMode": "all",
+      "openingCornerRadii": [
+        0.15,
+        0.15,
+        0.15,
+        0.15
+      ],
+      "cornerRadius": 0.15,
+      "archHeight": 0.35,
+      "openingRevealRadius": 0.025,
+      "frameThickness": 0.05,
+      "columnRatios": [
+        0.5,
+        0.5
+      ],
+      "rowRatios": [
+        0.5,
+        0.5
+      ],
+      "columnDividerThickness": 0.03,
+      "rowDividerThickness": 0.03,
+      "sill": true,
+      "sillDepth": 0.08,
+      "sillThickness": 0.03,
+      "shutters": "none"
+    },
+    "window_desertcour0004": {
+      "object": "node",
+      "id": "window_desertcour0004",
+      "type": "window",
+      "name": "Window",
+      "parentId": "wall_desertcour0002",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#1e293b",
+          "roughness": 0.5,
+          "metalness": 0.12,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "position": [
+        10.5,
+        1.7,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "floorThresholdVersion": 1,
+      "wallId": "wall_desertcour0002",
+      "width": 2.2,
+      "height": 1.4,
+      "constructionType": "framed",
+      "dimensionReference": "nominal",
+      "openingKind": "window",
+      "windowType": "fixed",
+      "operationState": 0,
+      "awningDirection": "up",
+      "casementStyle": "single",
+      "hingesSide": "left",
+      "openingShape": "rectangle",
+      "openingRadiusMode": "all",
+      "openingCornerRadii": [
+        0.15,
+        0.15,
+        0.15,
+        0.15
+      ],
+      "cornerRadius": 0.15,
+      "archHeight": 0.35,
+      "openingRevealRadius": 0.025,
+      "frameThickness": 0.05,
+      "columnRatios": [
+        0.5,
+        0.5
+      ],
+      "rowRatios": [
+        0.5,
+        0.5
+      ],
+      "columnDividerThickness": 0.03,
+      "rowDividerThickness": 0.03,
+      "sill": true,
+      "sillDepth": 0.08,
+      "sillThickness": 0.03,
+      "shutters": "none"
+    },
+    "window_desertcour0005": {
+      "object": "node",
+      "id": "window_desertcour0005",
+      "type": "window",
+      "name": "Window",
+      "parentId": "wall_desertcour0008",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#1e293b",
+          "roughness": 0.5,
+          "metalness": 0.12,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "position": [
+        3.8,
+        1.7,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "floorThresholdVersion": 1,
+      "wallId": "wall_desertcour0008",
+      "width": 1.8,
+      "height": 1.4,
+      "constructionType": "framed",
+      "dimensionReference": "nominal",
+      "openingKind": "window",
+      "windowType": "fixed",
+      "operationState": 0,
+      "awningDirection": "up",
+      "casementStyle": "single",
+      "hingesSide": "left",
+      "openingShape": "rectangle",
+      "openingRadiusMode": "all",
+      "openingCornerRadii": [
+        0.15,
+        0.15,
+        0.15,
+        0.15
+      ],
+      "cornerRadius": 0.15,
+      "archHeight": 0.35,
+      "openingRevealRadius": 0.025,
+      "frameThickness": 0.05,
+      "columnRatios": [
+        1
+      ],
+      "rowRatios": [
+        0.5,
+        0.5
+      ],
+      "columnDividerThickness": 0.03,
+      "rowDividerThickness": 0.03,
+      "sill": true,
+      "sillDepth": 0.08,
+      "sillThickness": 0.03,
+      "shutters": "none"
+    },
+    "door_desertcour0006": {
+      "object": "node",
+      "id": "door_desertcour0006",
+      "type": "door",
+      "name": "Garage Entry Door",
+      "parentId": "wall_desertcour0009",
+      "visible": true,
+      "metadata": {},
+      "position": [
+        2.5,
+        1.065,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "side": "front",
+      "floorThresholdVersion": 1,
+      "wallId": "wall_desertcour0009",
+      "width": 0.9,
+      "height": 2.13,
+      "constructionType": "framed",
+      "dimensionReference": "nominal",
+      "doorCategory": "interior",
+      "doorType": "hinged",
+      "leafCount": 1,
+      "operationState": 0,
+      "slideDirection": "left",
+      "trackStyle": "none",
+      "garagePanelCount": 4,
+      "openingKind": "door",
+      "openingShape": "rectangle",
+      "openingRadiusMode": "all",
+      "openingTopRadii": [
+        0.15,
+        0.15
+      ],
+      "cornerRadius": 0.15,
+      "archHeight": 0.45,
+      "openingRevealRadius": 0.025,
+      "frameThickness": 0.05,
+      "threshold": true,
+      "thresholdHeight": 0.02,
+      "hingesSide": "left",
+      "swingDirection": "inward",
+      "swingAngle": 0,
+      "segments": [
+        {
+          "type": "panel",
+          "heightRatio": 1,
+          "columnRatios": [
+            1
+          ],
+          "dividerThickness": 0.02,
+          "panelDepth": 0.01,
+          "panelInset": 0.03
+        }
+      ],
+      "handle": true,
+      "handleHeight": 1.05,
+      "handleSide": "right",
+      "contentPadding": [
+        0.11,
+        0.11
+      ],
+      "doorCloser": false,
+      "panicBar": false,
+      "panicBarStyle": "crossbar",
+      "panicBarRods": false,
+      "panicBarHeight": 1
+    },
+    "door_desertcour0007": {
+      "object": "node",
+      "id": "door_desertcour0007",
+      "type": "door",
+      "name": "Primary Suite Door",
+      "parentId": "wall_desertcour0011",
+      "visible": true,
+      "metadata": {},
+      "position": [
+        4.8,
+        1.065,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "side": "front",
+      "floorThresholdVersion": 1,
+      "wallId": "wall_desertcour0011",
+      "width": 0.9,
+      "height": 2.13,
+      "constructionType": "framed",
+      "dimensionReference": "nominal",
+      "doorCategory": "interior",
+      "doorType": "hinged",
+      "leafCount": 1,
+      "operationState": 0,
+      "slideDirection": "left",
+      "trackStyle": "none",
+      "garagePanelCount": 4,
+      "openingKind": "door",
+      "openingShape": "rectangle",
+      "openingRadiusMode": "all",
+      "openingTopRadii": [
+        0.15,
+        0.15
+      ],
+      "cornerRadius": 0.15,
+      "archHeight": 0.45,
+      "openingRevealRadius": 0.025,
+      "frameThickness": 0.05,
+      "threshold": true,
+      "thresholdHeight": 0.02,
+      "hingesSide": "left",
+      "swingDirection": "inward",
+      "swingAngle": 0,
+      "segments": [
+        {
+          "type": "panel",
+          "heightRatio": 1,
+          "columnRatios": [
+            1
+          ],
+          "dividerThickness": 0.02,
+          "panelDepth": 0.01,
+          "panelInset": 0.03
+        }
+      ],
+      "handle": true,
+      "handleHeight": 1.05,
+      "handleSide": "right",
+      "contentPadding": [
+        0.11,
+        0.11
+      ],
+      "doorCloser": false,
+      "panicBar": false,
+      "panicBarStyle": "crossbar",
+      "panicBarRods": false,
+      "panicBarHeight": 1
+    },
+    "door_desertcour0008": {
+      "object": "node",
+      "id": "door_desertcour0008",
+      "type": "door",
+      "name": "Guest Room Door",
+      "parentId": "wall_desertcour0013",
+      "visible": true,
+      "metadata": {},
+      "position": [
+        1.4,
+        1.065,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "side": "front",
+      "floorThresholdVersion": 1,
+      "wallId": "wall_desertcour0013",
+      "width": 0.9,
+      "height": 2.13,
+      "constructionType": "framed",
+      "dimensionReference": "nominal",
+      "doorCategory": "interior",
+      "doorType": "hinged",
+      "leafCount": 1,
+      "operationState": 0,
+      "slideDirection": "left",
+      "trackStyle": "none",
+      "garagePanelCount": 4,
+      "openingKind": "door",
+      "openingShape": "rectangle",
+      "openingRadiusMode": "all",
+      "openingTopRadii": [
+        0.15,
+        0.15
+      ],
+      "cornerRadius": 0.15,
+      "archHeight": 0.45,
+      "openingRevealRadius": 0.025,
+      "frameThickness": 0.05,
+      "threshold": true,
+      "thresholdHeight": 0.02,
+      "hingesSide": "left",
+      "swingDirection": "inward",
+      "swingAngle": 0,
+      "segments": [
+        {
+          "type": "panel",
+          "heightRatio": 1,
+          "columnRatios": [
+            1
+          ],
+          "dividerThickness": 0.02,
+          "panelDepth": 0.01,
+          "panelInset": 0.03
+        }
+      ],
+      "handle": true,
+      "handleHeight": 1.05,
+      "handleSide": "right",
+      "contentPadding": [
+        0.11,
+        0.11
+      ],
+      "doorCloser": false,
+      "panicBar": false,
+      "panicBarStyle": "crossbar",
+      "panicBarRods": false,
+      "panicBarHeight": 1
+    },
+    "column_desertcour0001": {
+      "object": "node",
+      "id": "column_desertcour0001",
+      "type": "column",
+      "name": "Column",
+      "parentId": "level_desertcour0001",
+      "visible": true,
+      "metadata": {},
+      "children": [],
+      "position": [
+        -3,
+        0,
+        7.8
+      ],
+      "rotation": 0,
+      "style": "plain",
+      "crossSection": "square",
+      "height": 3,
+      "radius": 0.12,
+      "width": 0.24,
+      "depth": 0.24,
+      "edgeSoftness": 0.025,
+      "baseHeight": 0.18,
+      "capitalHeight": 0.18,
+      "shaftProfile": "straight",
+      "shaftTaper": 0,
+      "shaftBulge": 0,
+      "shaftStartScale": 0.72,
+      "shaftEndScale": 0.72,
+      "shaftSegmentCount": 24,
+      "shaftTwistStep": 0,
+      "shaftCornerRadius": 0.035,
+      "shaftDetail": "none",
+      "baseStyle": "round-rings",
+      "baseWidthScale": 1.24,
+      "baseDepthScale": 1.24,
+      "baseTierCount": 3,
+      "baseStepSpread": 0.42,
+      "basePlinthHeightRatio": 0.44,
+      "baseRoundBandScale": 0.92,
+      "baseNeckScale": 0.72,
+      "baseRoundBandCount": 3,
+      "baseRibCount": 0,
+      "baseCarvingLevel": 0,
+      "basePanelInset": 0.02,
+      "capitalStyle": "simple",
+      "capitalWidthScale": 1.46,
+      "capitalDepthScale": 1.46,
+      "capitalTierCount": 3,
+      "capitalStepSpread": 0.42,
+      "capitalBandCount": 2,
+      "voluteSize": 0.08,
+      "voluteCount": 4,
+      "leafCount": 18,
+      "leafRows": 2,
+      "bracketDepth": 0.35,
+      "bracketTierCount": 3,
+      "pendantCount": 0,
+      "capitalCarvingLevel": 0,
+      "ringCount": 0,
+      "ringPlacement": "ends",
+      "ringThickness": 0.055,
+      "ringSpread": 0.16,
+      "fluteCount": 0,
+      "fluteDepth": 0.02,
+      "fluteWidth": 0.02,
+      "spiralTwist": 0,
+      "spiralRibCount": 0,
+      "panelCount": 0,
+      "panelInsetDepth": 0.02,
+      "panelShape": "rectangle",
+      "latheRingCount": 0,
+      "latheRingSpacing": "ends",
+      "carvingLevel": 0,
+      "carvingPlacement": "capital",
+      "lowerBandEnabled": false,
+      "lowerBandHeight": 0.24,
+      "lowerBandCarvingLevel": 0,
+      "dentilCount": 0,
+      "beadCount": 0,
+      "supportStyle": "vertical",
+      "braceWidth": 0.16,
+      "braceDepth": 0.16,
+      "braceBottomSpread": 1.2,
+      "braceTopSpread": 0.12,
+      "bracePlateEnabled": true,
+      "material": {
+        "properties": {
+          "color": "#2d3138",
+          "roughness": 0.78,
+          "metalness": 0.04,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      }
+    },
+    "column_desertcour0002": {
+      "object": "node",
+      "id": "column_desertcour0002",
+      "type": "column",
+      "name": "Column",
+      "parentId": "level_desertcour0001",
+      "visible": true,
+      "metadata": {},
+      "children": [],
+      "position": [
+        4,
+        0,
+        7.8
+      ],
+      "rotation": 0,
+      "style": "plain",
+      "crossSection": "square",
+      "height": 3,
+      "radius": 0.12,
+      "width": 0.24,
+      "depth": 0.24,
+      "edgeSoftness": 0.025,
+      "baseHeight": 0.18,
+      "capitalHeight": 0.18,
+      "shaftProfile": "straight",
+      "shaftTaper": 0,
+      "shaftBulge": 0,
+      "shaftStartScale": 0.72,
+      "shaftEndScale": 0.72,
+      "shaftSegmentCount": 24,
+      "shaftTwistStep": 0,
+      "shaftCornerRadius": 0.035,
+      "shaftDetail": "none",
+      "baseStyle": "round-rings",
+      "baseWidthScale": 1.24,
+      "baseDepthScale": 1.24,
+      "baseTierCount": 3,
+      "baseStepSpread": 0.42,
+      "basePlinthHeightRatio": 0.44,
+      "baseRoundBandScale": 0.92,
+      "baseNeckScale": 0.72,
+      "baseRoundBandCount": 3,
+      "baseRibCount": 0,
+      "baseCarvingLevel": 0,
+      "basePanelInset": 0.02,
+      "capitalStyle": "simple",
+      "capitalWidthScale": 1.46,
+      "capitalDepthScale": 1.46,
+      "capitalTierCount": 3,
+      "capitalStepSpread": 0.42,
+      "capitalBandCount": 2,
+      "voluteSize": 0.08,
+      "voluteCount": 4,
+      "leafCount": 18,
+      "leafRows": 2,
+      "bracketDepth": 0.35,
+      "bracketTierCount": 3,
+      "pendantCount": 0,
+      "capitalCarvingLevel": 0,
+      "ringCount": 0,
+      "ringPlacement": "ends",
+      "ringThickness": 0.055,
+      "ringSpread": 0.16,
+      "fluteCount": 0,
+      "fluteDepth": 0.02,
+      "fluteWidth": 0.02,
+      "spiralTwist": 0,
+      "spiralRibCount": 0,
+      "panelCount": 0,
+      "panelInsetDepth": 0.02,
+      "panelShape": "rectangle",
+      "latheRingCount": 0,
+      "latheRingSpacing": "ends",
+      "carvingLevel": 0,
+      "carvingPlacement": "capital",
+      "lowerBandEnabled": false,
+      "lowerBandHeight": 0.24,
+      "lowerBandCarvingLevel": 0,
+      "dentilCount": 0,
+      "beadCount": 0,
+      "supportStyle": "vertical",
+      "braceWidth": 0.16,
+      "braceDepth": 0.16,
+      "braceBottomSpread": 1.2,
+      "braceTopSpread": 0.12,
+      "bracePlateEnabled": true,
+      "material": {
+        "properties": {
+          "color": "#2d3138",
+          "roughness": 0.78,
+          "metalness": 0.04,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      }
+    },
+    "fence_desertcour0001": {
+      "object": "node",
+      "id": "fence_desertcour0001",
+      "type": "fence",
+      "name": "Courtyard Privacy Screen",
+      "parentId": "level_desertcour0001",
+      "visible": true,
+      "metadata": {},
+      "children": [],
+      "material": {
+        "properties": {
+          "color": "#c7baa7",
+          "roughness": 0.85,
+          "metalness": 0.02,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "start": [
+        -3.5,
+        9.2
+      ],
+      "end": [
+        4.5,
+        9.2
+      ],
+      "height": 1.7,
+      "thickness": 0.08,
+      "surfaceMode": "auto",
+      "transitionMode": "slope",
+      "transitionWidth": 0.8,
+      "baseHeight": 0.22,
+      "postSpacing": 2,
+      "picketSpacing": 0.27,
+      "patternDistribution": "automatic",
+      "patternAlignment": "center",
+      "patternCount": 4,
+      "patternRemainder": "leave",
+      "picketWidth": 0.07,
+      "picketTop": "flat",
+      "picketProfile": "level",
+      "picketTopClearance": 0.2,
+      "picketVariation": 0.23,
+      "picketRailProjection": 0.001,
+      "picketRailCount": 2,
+      "postSize": 0.1,
+      "topRailHeight": 0.04,
+      "groundClearance": 0,
+      "edgeInset": 0.015,
+      "slatGap": 0.01,
+      "postCap": "pyramid",
+      "baseStyle": "grounded",
+      "showInfill": true,
+      "infillPlacement": "center",
+      "color": "#c7baa7",
+      "style": "slat"
+    },
+    "zone_desertcour0001": {
+      "object": "node",
+      "id": "zone_desertcour0001",
+      "type": "zone",
+      "name": "Great Room & Kitchen",
+      "parentId": "level_desertcour0001",
+      "visible": true,
+      "metadata": {},
+      "polygon": [
+        [
+          -3.5,
+          -6.5
+        ],
+        [
+          3.2,
+          -6.5
+        ],
+        [
+          3.2,
+          -1.5
+        ],
+        [
+          -3.5,
+          -1.5
+        ]
+      ],
+      "holes": [],
+      "autoFromWalls": false,
+      "boundaryWallIds": [],
+      "boundarySeparatorIds": [],
+      "spaceRole": "generic",
+      "roomNumber": "",
+      "enclosureStatus": "auto",
+      "floorFinish": "",
+      "wallFinish": "",
+      "ceilingFinish": "",
+      "ceilingHeight": 3.1,
+      "occupancy": "",
+      "clearDimensionPolicy": "none",
+      "color": "#38bdf8"
+    },
+    "zone_desertcour0002": {
+      "object": "node",
+      "id": "zone_desertcour0002",
+      "type": "zone",
+      "name": "2-Car Garage",
+      "parentId": "level_desertcour0001",
+      "visible": true,
+      "metadata": {},
+      "polygon": [
+        [
+          3.2,
+          -6.5
+        ],
+        [
+          9.5,
+          -6.5
+        ],
+        [
+          9.5,
+          -1.5
+        ],
+        [
+          3.2,
+          -1.5
+        ]
+      ],
+      "holes": [],
+      "autoFromWalls": false,
+      "boundaryWallIds": [],
+      "boundarySeparatorIds": [],
+      "spaceRole": "generic",
+      "roomNumber": "",
+      "enclosureStatus": "auto",
+      "floorFinish": "",
+      "wallFinish": "",
+      "ceilingFinish": "",
+      "ceilingHeight": 3.1,
+      "occupancy": "",
+      "clearDimensionPolicy": "none",
+      "color": "#64748b"
+    },
+    "zone_desertcour0003": {
+      "object": "node",
+      "id": "zone_desertcour0003",
+      "type": "zone",
+      "name": "Primary Suite",
+      "parentId": "level_desertcour0001",
+      "visible": true,
+      "metadata": {},
+      "polygon": [
+        [
+          -9.5,
+          2.5
+        ],
+        [
+          -3.5,
+          2.5
+        ],
+        [
+          -3.5,
+          8.5
+        ],
+        [
+          -9.5,
+          8.5
+        ]
+      ],
+      "holes": [],
+      "autoFromWalls": false,
+      "boundaryWallIds": [],
+      "boundarySeparatorIds": [],
+      "spaceRole": "generic",
+      "roomNumber": "",
+      "enclosureStatus": "auto",
+      "floorFinish": "",
+      "wallFinish": "",
+      "ceilingFinish": "",
+      "ceilingHeight": 3.1,
+      "occupancy": "",
+      "clearDimensionPolicy": "none",
+      "color": "#818cf8"
+    },
+    "zone_desertcour0004": {
+      "object": "node",
+      "id": "zone_desertcour0004",
+      "type": "zone",
+      "name": "Bedroom 2",
+      "parentId": "level_desertcour0001",
+      "visible": true,
+      "metadata": {},
+      "polygon": [
+        [
+          -9.5,
+          -1.5
+        ],
+        [
+          -3.5,
+          -1.5
+        ],
+        [
+          -3.5,
+          2.5
+        ],
+        [
+          -9.5,
+          2.5
+        ]
+      ],
+      "holes": [],
+      "autoFromWalls": false,
+      "boundaryWallIds": [],
+      "boundarySeparatorIds": [],
+      "spaceRole": "generic",
+      "roomNumber": "",
+      "enclosureStatus": "auto",
+      "floorFinish": "",
+      "wallFinish": "",
+      "ceilingFinish": "",
+      "ceilingHeight": 3.1,
+      "occupancy": "",
+      "clearDimensionPolicy": "none",
+      "color": "#a78bfa"
+    },
+    "zone_desertcour0005": {
+      "object": "node",
+      "id": "zone_desertcour0005",
+      "type": "zone",
+      "name": "Guest Suite / Office",
+      "parentId": "level_desertcour0001",
+      "visible": true,
+      "metadata": {},
+      "polygon": [
+        [
+          4.5,
+          -1.5
+        ],
+        [
+          9.5,
+          -1.5
+        ],
+        [
+          9.5,
+          7.5
+        ],
+        [
+          4.5,
+          7.5
+        ]
+      ],
+      "holes": [],
+      "autoFromWalls": false,
+      "boundaryWallIds": [],
+      "boundarySeparatorIds": [],
+      "spaceRole": "generic",
+      "roomNumber": "",
+      "enclosureStatus": "auto",
+      "floorFinish": "",
+      "wallFinish": "",
+      "ceilingFinish": "",
+      "ceilingHeight": 3.1,
+      "occupancy": "",
+      "clearDimensionPolicy": "none",
+      "color": "#34d399"
+    },
+    "zone_desertcour0006": {
+      "object": "node",
+      "id": "zone_desertcour0006",
+      "type": "zone",
+      "name": "Pool Courtyard",
+      "parentId": "level_desertcour0001",
+      "visible": true,
+      "metadata": {},
+      "polygon": [
+        [
+          -3.5,
+          -1.5
+        ],
+        [
+          4.5,
+          -1.5
+        ],
+        [
+          4.5,
+          8.5
+        ],
+        [
+          -3.5,
+          8.5
+        ]
+      ],
+      "holes": [],
+      "autoFromWalls": false,
+      "boundaryWallIds": [],
+      "boundarySeparatorIds": [],
+      "spaceRole": "generic",
+      "roomNumber": "",
+      "enclosureStatus": "auto",
+      "floorFinish": "",
+      "wallFinish": "",
+      "ceilingFinish": "",
+      "ceilingHeight": 3.1,
+      "occupancy": "",
+      "clearDimensionPolicy": "none",
+      "color": "#0ea5e9"
+    },
+    "roof_desertcour0001": {
+      "object": "node",
+      "id": "roof_desertcour0001",
+      "type": "roof",
+      "name": "Roof Assembly",
+      "parentId": "level_desertcour0002",
+      "visible": true,
+      "metadata": {},
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": 0,
+      "support": {
+        "kind": "level"
+      },
+      "children": [
+        "rseg_desertcour0001",
+        "rseg_desertcour0002",
+        "rseg_desertcour0003"
+      ]
+    },
+    "rseg_desertcour0001": {
+      "object": "node",
+      "id": "rseg_desertcour0001",
+      "type": "roof-segment",
+      "name": "North Flat Roof",
+      "parentId": "roof_desertcour0001",
+      "visible": true,
+      "metadata": {},
+      "topMaterial": {
+        "properties": {
+          "color": "#3f4550",
+          "roughness": 0.72,
+          "metalness": 0.12,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "edgeMaterial": {
+        "properties": {
+          "color": "#1e293b",
+          "roughness": 0.65,
+          "metalness": 0.15,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "wallMaterial": {
+        "properties": {
+          "color": "#2d3138",
+          "roughness": 0.85,
+          "metalness": 0.02,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "position": [
+        0,
+        0,
+        -4
+      ],
+      "rotation": 0,
+      "roofType": "flat",
+      "width": 19.6,
+      "depth": 5.6,
+      "trim": {
+        "left": 0,
+        "right": 0,
+        "front": 0,
+        "back": 0,
+        "frontLeft": 0,
+        "frontRight": 0,
+        "backLeft": 0,
+        "backRight": 0,
+        "frontLeftX": 0,
+        "frontLeftZ": 0,
+        "frontRightX": 0,
+        "frontRightZ": 0,
+        "backLeftX": 0,
+        "backLeftZ": 0,
+        "backRightX": 0,
+        "backRightZ": 0
+      },
+      "wallHeight": 0.45,
+      "pitch": 2,
+      "wallThickness": 0.1,
+      "deckThickness": 0.12,
+      "overhang": 0.65,
+      "shingleThickness": 0.06,
+      "managedByParent": false,
+      "wallShell": "auto",
+      "shedInsetEndPanels": false,
+      "gambrelLowerWidthRatio": 0.5,
+      "gambrelLowerHeightRatio": 0.6,
+      "mansardSteepWidthRatio": 0.15,
+      "mansardSteepHeightRatio": 0.7,
+      "dutchHipWidthRatio": 0.25,
+      "dutchHipHeightRatio": 0.5,
+      "dutchWaistLengthRatio": 0.98,
+      "dutchGabletRake": 0.48,
+      "dutchTopRakeThickness": 0.21,
+      "children": []
+    },
+    "rseg_desertcour0002": {
+      "object": "node",
+      "id": "rseg_desertcour0002",
+      "type": "roof-segment",
+      "name": "West Wing Flat Roof",
+      "parentId": "roof_desertcour0001",
+      "visible": true,
+      "metadata": {},
+      "topMaterial": {
+        "properties": {
+          "color": "#3f4550",
+          "roughness": 0.72,
+          "metalness": 0.12,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "edgeMaterial": {
+        "properties": {
+          "color": "#1e293b",
+          "roughness": 0.65,
+          "metalness": 0.15,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "wallMaterial": {
+        "properties": {
+          "color": "#2d3138",
+          "roughness": 0.85,
+          "metalness": 0.02,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "position": [
+        -6.5,
+        0,
+        3.5
+      ],
+      "rotation": 0,
+      "roofType": "flat",
+      "width": 6.6,
+      "depth": 10.6,
+      "trim": {
+        "left": 0,
+        "right": 0,
+        "front": 0,
+        "back": 0,
+        "frontLeft": 0,
+        "frontRight": 0,
+        "backLeft": 0,
+        "backRight": 0,
+        "frontLeftX": 0,
+        "frontLeftZ": 0,
+        "frontRightX": 0,
+        "frontRightZ": 0,
+        "backLeftX": 0,
+        "backLeftZ": 0,
+        "backRightX": 0,
+        "backRightZ": 0
+      },
+      "wallHeight": 0.45,
+      "pitch": 2,
+      "wallThickness": 0.1,
+      "deckThickness": 0.12,
+      "overhang": 0.55,
+      "shingleThickness": 0.06,
+      "managedByParent": false,
+      "wallShell": "auto",
+      "shedInsetEndPanels": false,
+      "gambrelLowerWidthRatio": 0.5,
+      "gambrelLowerHeightRatio": 0.6,
+      "mansardSteepWidthRatio": 0.15,
+      "mansardSteepHeightRatio": 0.7,
+      "dutchHipWidthRatio": 0.25,
+      "dutchHipHeightRatio": 0.5,
+      "dutchWaistLengthRatio": 0.98,
+      "dutchGabletRake": 0.48,
+      "dutchTopRakeThickness": 0.21,
+      "children": []
+    },
+    "rseg_desertcour0003": {
+      "object": "node",
+      "id": "rseg_desertcour0003",
+      "type": "roof-segment",
+      "name": "East Wing Flat Roof",
+      "parentId": "roof_desertcour0001",
+      "visible": true,
+      "metadata": {},
+      "topMaterial": {
+        "properties": {
+          "color": "#3f4550",
+          "roughness": 0.72,
+          "metalness": 0.12,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "edgeMaterial": {
+        "properties": {
+          "color": "#1e293b",
+          "roughness": 0.65,
+          "metalness": 0.15,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "wallMaterial": {
+        "properties": {
+          "color": "#2d3138",
+          "roughness": 0.85,
+          "metalness": 0.02,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "position": [
+        7,
+        0,
+        3
+      ],
+      "rotation": 0,
+      "roofType": "flat",
+      "width": 5.6,
+      "depth": 9.6,
+      "trim": {
+        "left": 0,
+        "right": 0,
+        "front": 0,
+        "back": 0,
+        "frontLeft": 0,
+        "frontRight": 0,
+        "backLeft": 0,
+        "backRight": 0,
+        "frontLeftX": 0,
+        "frontLeftZ": 0,
+        "frontRightX": 0,
+        "frontRightZ": 0,
+        "backLeftX": 0,
+        "backLeftZ": 0,
+        "backRightX": 0,
+        "backRightZ": 0
+      },
+      "wallHeight": 0.45,
+      "pitch": 2,
+      "wallThickness": 0.1,
+      "deckThickness": 0.12,
+      "overhang": 0.55,
+      "shingleThickness": 0.06,
+      "managedByParent": false,
+      "wallShell": "auto",
+      "shedInsetEndPanels": false,
+      "gambrelLowerWidthRatio": 0.5,
+      "gambrelLowerHeightRatio": 0.6,
+      "mansardSteepWidthRatio": 0.15,
+      "mansardSteepHeightRatio": 0.7,
+      "dutchHipWidthRatio": 0.25,
+      "dutchHipHeightRatio": 0.5,
+      "dutchWaistLengthRatio": 0.98,
+      "dutchGabletRake": 0.48,
+      "dutchTopRakeThickness": 0.21,
+      "children": []
+    }
+  }
+}

@@ -1,0 +1,2348 @@
+{
+  "rootNodeIds": [
+    "site_spanishmed0001"
+  ],
+  "nodes": {
+    "site_spanishmed0001": {
+      "object": "node",
+      "id": "site_spanishmed0001",
+      "type": "site",
+      "name": "Mediterranean Courtyard Villa Site",
+      "parentId": null,
+      "visible": true,
+      "metadata": {},
+      "polygon": {
+        "type": "polygon",
+        "points": [
+          [
+            -11.5,
+            -11
+          ],
+          [
+            11.5,
+            -11
+          ],
+          [
+            11.5,
+            11
+          ],
+          [
+            -11.5,
+            11
+          ]
+        ]
+      },
+      "children": [
+        "building_spanishmed0001"
+      ],
+      "camera": {
+        "mode": "perspective",
+        "position": [
+          24.15,
+          18.86,
+          28.75
+        ],
+        "target": [
+          0,
+          1.4,
+          0
+        ]
+      }
+    },
+    "building_spanishmed0001": {
+      "object": "node",
+      "id": "building_spanishmed0001",
+      "type": "building",
+      "name": "Mediterranean Courtyard Villa",
+      "parentId": "site_spanishmed0001",
+      "visible": true,
+      "metadata": {},
+      "children": [
+        "level_spanishmed0001",
+        "level_spanishmed0002"
+      ],
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "camera": {
+        "mode": "perspective",
+        "position": [
+          24.15,
+          18.86,
+          28.75
+        ],
+        "target": [
+          0,
+          1.4,
+          0
+        ]
+      }
+    },
+    "level_spanishmed0001": {
+      "object": "node",
+      "id": "level_spanishmed0001",
+      "type": "level",
+      "name": "Main floor",
+      "parentId": "building_spanishmed0001",
+      "visible": true,
+      "metadata": {},
+      "children": [
+        "slab_spanishmed0001",
+        "slab_spanishmed0002",
+        "slab_spanishmed0003",
+        "slab_spanishmed0004",
+        "slab_spanishmed0005",
+        "slab_spanishmed0006",
+        "wall_spanishmed0001",
+        "wall_spanishmed0002",
+        "wall_spanishmed0003",
+        "wall_spanishmed0004",
+        "wall_spanishmed0005",
+        "wall_spanishmed0006",
+        "wall_spanishmed0007",
+        "wall_spanishmed0008",
+        "wall_spanishmed0009",
+        "wall_spanishmed0010",
+        "wall_spanishmed0011",
+        "column_spanishmed0001",
+        "column_spanishmed0002",
+        "column_spanishmed0003",
+        "fence_spanishmed0001",
+        "zone_spanishmed0001",
+        "zone_spanishmed0002",
+        "zone_spanishmed0003",
+        "zone_spanishmed0004",
+        "zone_spanishmed0005",
+        "zone_spanishmed0006"
+      ],
+      "level": 0,
+      "baseElevation": 0,
+      "height": 3
+    },
+    "level_spanishmed0002": {
+      "object": "node",
+      "id": "level_spanishmed0002",
+      "type": "level",
+      "name": "Roof",
+      "parentId": "building_spanishmed0001",
+      "visible": true,
+      "metadata": {},
+      "children": [
+        "roof_spanishmed0001"
+      ],
+      "level": 1,
+      "baseElevation": 0,
+      "height": 2.2
+    },
+    "slab_spanishmed0001": {
+      "object": "node",
+      "id": "slab_spanishmed0001",
+      "type": "slab",
+      "name": "Villa Grounds",
+      "parentId": "level_spanishmed0001",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#9c9278",
+          "roughness": 0.8,
+          "metalness": 0.02,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "polygon": [
+        [
+          -11.5,
+          -11
+        ],
+        [
+          11.5,
+          -11
+        ],
+        [
+          11.5,
+          11
+        ],
+        [
+          -11.5,
+          11
+        ]
+      ],
+      "holes": [],
+      "holeMetadata": [],
+      "elevation": 0,
+      "thickness": 0.04,
+      "recessed": false,
+      "autoFromWalls": false
+    },
+    "slab_spanishmed0002": {
+      "object": "node",
+      "id": "slab_spanishmed0002",
+      "type": "slab",
+      "name": "Central Tiled Courtyard",
+      "parentId": "level_spanishmed0001",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#c48f65",
+          "roughness": 0.8,
+          "metalness": 0.02,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "polygon": [
+        [
+          -3.5,
+          -1.5
+        ],
+        [
+          3.5,
+          -1.5
+        ],
+        [
+          3.5,
+          7.5
+        ],
+        [
+          -3.5,
+          7.5
+        ]
+      ],
+      "holes": [],
+      "holeMetadata": [],
+      "elevation": 0.06,
+      "thickness": 0.08,
+      "recessed": false,
+      "autoFromWalls": false
+    },
+    "slab_spanishmed0003": {
+      "object": "node",
+      "id": "slab_spanishmed0003",
+      "type": "slab",
+      "name": "Courtyard Fountain Basin",
+      "parentId": "level_spanishmed0001",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#38bdf8",
+          "roughness": 0.1,
+          "metalness": 0.02,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "polygon": [
+        [
+          -1.2,
+          2
+        ],
+        [
+          1.2,
+          2
+        ],
+        [
+          1.2,
+          4.4
+        ],
+        [
+          -1.2,
+          4.4
+        ]
+      ],
+      "holes": [],
+      "holeMetadata": [],
+      "elevation": 0.1,
+      "thickness": 0.08,
+      "recessed": false,
+      "autoFromWalls": false
+    },
+    "slab_spanishmed0004": {
+      "object": "node",
+      "id": "slab_spanishmed0004",
+      "type": "slab",
+      "name": "Main Villa Slab",
+      "parentId": "level_spanishmed0001",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#d8b792",
+          "roughness": 0.8,
+          "metalness": 0.02,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "polygon": [
+        [
+          -9.5,
+          -7
+        ],
+        [
+          9.5,
+          -7
+        ],
+        [
+          9.5,
+          -1.5
+        ],
+        [
+          -9.5,
+          -1.5
+        ]
+      ],
+      "holes": [],
+      "holeMetadata": [],
+      "elevation": 0.1,
+      "thickness": 0.16,
+      "recessed": false,
+      "autoFromWalls": false
+    },
+    "slab_spanishmed0005": {
+      "object": "node",
+      "id": "slab_spanishmed0005",
+      "type": "slab",
+      "name": "West Suite Wing Slab",
+      "parentId": "level_spanishmed0001",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#d8b792",
+          "roughness": 0.8,
+          "metalness": 0.02,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "polygon": [
+        [
+          -9.5,
+          -1.5
+        ],
+        [
+          -3.5,
+          -1.5
+        ],
+        [
+          -3.5,
+          7.5
+        ],
+        [
+          -9.5,
+          7.5
+        ]
+      ],
+      "holes": [],
+      "holeMetadata": [],
+      "elevation": 0.1,
+      "thickness": 0.16,
+      "recessed": false,
+      "autoFromWalls": false
+    },
+    "slab_spanishmed0006": {
+      "object": "node",
+      "id": "slab_spanishmed0006",
+      "type": "slab",
+      "name": "East Casita Wing Slab",
+      "parentId": "level_spanishmed0001",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#d8b792",
+          "roughness": 0.8,
+          "metalness": 0.02,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "polygon": [
+        [
+          3.5,
+          -1.5
+        ],
+        [
+          9.5,
+          -1.5
+        ],
+        [
+          9.5,
+          7.5
+        ],
+        [
+          3.5,
+          7.5
+        ]
+      ],
+      "holes": [],
+      "holeMetadata": [],
+      "elevation": 0.1,
+      "thickness": 0.16,
+      "recessed": false,
+      "autoFromWalls": false
+    },
+    "wall_spanishmed0001": {
+      "object": "node",
+      "id": "wall_spanishmed0001",
+      "type": "wall",
+      "name": "Wall",
+      "parentId": "level_spanishmed0001",
+      "visible": true,
+      "metadata": {},
+      "children": [
+        "door_spanishmed0001",
+        "window_spanishmed0001",
+        "window_spanishmed0002"
+      ],
+      "interiorMaterial": {
+        "properties": {
+          "color": "#fbf6ee",
+          "roughness": 0.9,
+          "metalness": 0,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "exteriorMaterial": {
+        "properties": {
+          "color": "#f1e4cf",
+          "roughness": 0.84,
+          "metalness": 0.03,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "thickness": 0.2,
+      "height": 3,
+      "start": [
+        9.5,
+        -7
+      ],
+      "end": [
+        -9.5,
+        -7
+      ],
+      "frontSide": "exterior",
+      "backSide": "interior"
+    },
+    "wall_spanishmed0002": {
+      "object": "node",
+      "id": "wall_spanishmed0002",
+      "type": "wall",
+      "name": "Wall",
+      "parentId": "level_spanishmed0001",
+      "visible": true,
+      "metadata": {},
+      "children": [
+        "window_spanishmed0003"
+      ],
+      "interiorMaterial": {
+        "properties": {
+          "color": "#fbf6ee",
+          "roughness": 0.9,
+          "metalness": 0,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "exteriorMaterial": {
+        "properties": {
+          "color": "#f1e4cf",
+          "roughness": 0.84,
+          "metalness": 0.03,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "thickness": 0.2,
+      "height": 3,
+      "start": [
+        -9.5,
+        -7
+      ],
+      "end": [
+        -9.5,
+        7.5
+      ],
+      "frontSide": "exterior",
+      "backSide": "interior"
+    },
+    "wall_spanishmed0003": {
+      "object": "node",
+      "id": "wall_spanishmed0003",
+      "type": "wall",
+      "name": "Wall",
+      "parentId": "level_spanishmed0001",
+      "visible": true,
+      "metadata": {},
+      "children": [],
+      "interiorMaterial": {
+        "properties": {
+          "color": "#fbf6ee",
+          "roughness": 0.9,
+          "metalness": 0,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "exteriorMaterial": {
+        "properties": {
+          "color": "#f1e4cf",
+          "roughness": 0.84,
+          "metalness": 0.03,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "thickness": 0.2,
+      "height": 3,
+      "start": [
+        -9.5,
+        7.5
+      ],
+      "end": [
+        -3.5,
+        7.5
+      ],
+      "frontSide": "exterior",
+      "backSide": "interior"
+    },
+    "wall_spanishmed0004": {
+      "object": "node",
+      "id": "wall_spanishmed0004",
+      "type": "wall",
+      "name": "Wall",
+      "parentId": "level_spanishmed0001",
+      "visible": true,
+      "metadata": {},
+      "children": [
+        "door_spanishmed0003"
+      ],
+      "interiorMaterial": {
+        "properties": {
+          "color": "#fbf6ee",
+          "roughness": 0.9,
+          "metalness": 0,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "exteriorMaterial": {
+        "properties": {
+          "color": "#f1e4cf",
+          "roughness": 0.84,
+          "metalness": 0.03,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "thickness": 0.2,
+      "height": 3,
+      "start": [
+        -3.5,
+        7.5
+      ],
+      "end": [
+        -3.5,
+        -1.5
+      ],
+      "frontSide": "exterior",
+      "backSide": "interior"
+    },
+    "wall_spanishmed0005": {
+      "object": "node",
+      "id": "wall_spanishmed0005",
+      "type": "wall",
+      "name": "Wall",
+      "parentId": "level_spanishmed0001",
+      "visible": true,
+      "metadata": {},
+      "children": [
+        "door_spanishmed0002"
+      ],
+      "interiorMaterial": {
+        "properties": {
+          "color": "#fbf6ee",
+          "roughness": 0.9,
+          "metalness": 0,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "exteriorMaterial": {
+        "properties": {
+          "color": "#f1e4cf",
+          "roughness": 0.84,
+          "metalness": 0.03,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "thickness": 0.2,
+      "height": 3,
+      "start": [
+        -3.5,
+        -1.5
+      ],
+      "end": [
+        3.5,
+        -1.5
+      ],
+      "frontSide": "exterior",
+      "backSide": "interior"
+    },
+    "wall_spanishmed0006": {
+      "object": "node",
+      "id": "wall_spanishmed0006",
+      "type": "wall",
+      "name": "Wall",
+      "parentId": "level_spanishmed0001",
+      "visible": true,
+      "metadata": {},
+      "children": [
+        "door_spanishmed0004"
+      ],
+      "interiorMaterial": {
+        "properties": {
+          "color": "#fbf6ee",
+          "roughness": 0.9,
+          "metalness": 0,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "exteriorMaterial": {
+        "properties": {
+          "color": "#f1e4cf",
+          "roughness": 0.84,
+          "metalness": 0.03,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "thickness": 0.2,
+      "height": 3,
+      "start": [
+        3.5,
+        -1.5
+      ],
+      "end": [
+        3.5,
+        7.5
+      ],
+      "frontSide": "exterior",
+      "backSide": "interior"
+    },
+    "wall_spanishmed0007": {
+      "object": "node",
+      "id": "wall_spanishmed0007",
+      "type": "wall",
+      "name": "Wall",
+      "parentId": "level_spanishmed0001",
+      "visible": true,
+      "metadata": {},
+      "children": [],
+      "interiorMaterial": {
+        "properties": {
+          "color": "#fbf6ee",
+          "roughness": 0.9,
+          "metalness": 0,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "exteriorMaterial": {
+        "properties": {
+          "color": "#f1e4cf",
+          "roughness": 0.84,
+          "metalness": 0.03,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "thickness": 0.2,
+      "height": 3,
+      "start": [
+        3.5,
+        7.5
+      ],
+      "end": [
+        9.5,
+        7.5
+      ],
+      "frontSide": "exterior",
+      "backSide": "interior"
+    },
+    "wall_spanishmed0008": {
+      "object": "node",
+      "id": "wall_spanishmed0008",
+      "type": "wall",
+      "name": "Wall",
+      "parentId": "level_spanishmed0001",
+      "visible": true,
+      "metadata": {},
+      "children": [
+        "window_spanishmed0004"
+      ],
+      "interiorMaterial": {
+        "properties": {
+          "color": "#fbf6ee",
+          "roughness": 0.9,
+          "metalness": 0,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "exteriorMaterial": {
+        "properties": {
+          "color": "#f1e4cf",
+          "roughness": 0.84,
+          "metalness": 0.03,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "thickness": 0.2,
+      "height": 3,
+      "start": [
+        9.5,
+        7.5
+      ],
+      "end": [
+        9.5,
+        -7
+      ],
+      "frontSide": "exterior",
+      "backSide": "interior"
+    },
+    "wall_spanishmed0009": {
+      "object": "node",
+      "id": "wall_spanishmed0009",
+      "type": "wall",
+      "name": "Wall",
+      "parentId": "level_spanishmed0001",
+      "visible": true,
+      "metadata": {},
+      "children": [],
+      "interiorMaterial": {
+        "properties": {
+          "color": "#fbf6ee",
+          "roughness": 0.9,
+          "metalness": 0,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "exteriorMaterial": {
+        "properties": {
+          "color": "#fbf6ee",
+          "roughness": 0.84,
+          "metalness": 0.03,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "thickness": 0.14,
+      "height": 3,
+      "start": [
+        -3.5,
+        -7
+      ],
+      "end": [
+        -3.5,
+        -1.5
+      ],
+      "frontSide": "interior",
+      "backSide": "interior"
+    },
+    "wall_spanishmed0010": {
+      "object": "node",
+      "id": "wall_spanishmed0010",
+      "type": "wall",
+      "name": "Wall",
+      "parentId": "level_spanishmed0001",
+      "visible": true,
+      "metadata": {},
+      "children": [],
+      "interiorMaterial": {
+        "properties": {
+          "color": "#fbf6ee",
+          "roughness": 0.9,
+          "metalness": 0,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "exteriorMaterial": {
+        "properties": {
+          "color": "#fbf6ee",
+          "roughness": 0.84,
+          "metalness": 0.03,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "thickness": 0.14,
+      "height": 3,
+      "start": [
+        3.5,
+        -7
+      ],
+      "end": [
+        3.5,
+        -1.5
+      ],
+      "frontSide": "interior",
+      "backSide": "interior"
+    },
+    "wall_spanishmed0011": {
+      "object": "node",
+      "id": "wall_spanishmed0011",
+      "type": "wall",
+      "name": "Wall",
+      "parentId": "level_spanishmed0001",
+      "visible": true,
+      "metadata": {},
+      "children": [],
+      "interiorMaterial": {
+        "properties": {
+          "color": "#fbf6ee",
+          "roughness": 0.9,
+          "metalness": 0,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "exteriorMaterial": {
+        "properties": {
+          "color": "#fbf6ee",
+          "roughness": 0.84,
+          "metalness": 0.03,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "thickness": 0.12,
+      "height": 3,
+      "start": [
+        -9.5,
+        3
+      ],
+      "end": [
+        -3.5,
+        3
+      ],
+      "frontSide": "interior",
+      "backSide": "interior"
+    },
+    "door_spanishmed0001": {
+      "object": "node",
+      "id": "door_spanishmed0001",
+      "type": "door",
+      "name": "Arched Double Entry Doors",
+      "parentId": "wall_spanishmed0001",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#3d2c22",
+          "roughness": 0.65,
+          "metalness": 0.08,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "position": [
+        9.5,
+        1.225,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "side": "front",
+      "floorThresholdVersion": 1,
+      "wallId": "wall_spanishmed0001",
+      "width": 1.6,
+      "height": 2.45,
+      "constructionType": "framed",
+      "dimensionReference": "nominal",
+      "doorCategory": "interior",
+      "doorType": "double",
+      "leafCount": 2,
+      "operationState": 0,
+      "slideDirection": "left",
+      "trackStyle": "none",
+      "garagePanelCount": 4,
+      "openingKind": "door",
+      "openingShape": "arch",
+      "openingRadiusMode": "all",
+      "openingTopRadii": [
+        0.15,
+        0.15
+      ],
+      "cornerRadius": 0.15,
+      "archHeight": 0.45,
+      "openingRevealRadius": 0.025,
+      "frameThickness": 0.05,
+      "threshold": true,
+      "thresholdHeight": 0.02,
+      "hingesSide": "left",
+      "swingDirection": "inward",
+      "swingAngle": 0,
+      "segments": [
+        {
+          "type": "panel",
+          "heightRatio": 1,
+          "columnRatios": [
+            1
+          ],
+          "dividerThickness": 0.02,
+          "panelDepth": 0.01,
+          "panelInset": 0.03
+        }
+      ],
+      "handle": true,
+      "handleHeight": 1.05,
+      "handleSide": "right",
+      "contentPadding": [
+        0.11,
+        0.11
+      ],
+      "doorCloser": false,
+      "panicBar": false,
+      "panicBarStyle": "crossbar",
+      "panicBarRods": false,
+      "panicBarHeight": 1
+    },
+    "window_spanishmed0001": {
+      "object": "node",
+      "id": "window_spanishmed0001",
+      "type": "window",
+      "name": "Window",
+      "parentId": "wall_spanishmed0001",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#3d2c22",
+          "roughness": 0.5,
+          "metalness": 0.12,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "position": [
+        3.5,
+        1.7,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "floorThresholdVersion": 1,
+      "wallId": "wall_spanishmed0001",
+      "width": 1.8,
+      "height": 1.7,
+      "constructionType": "framed",
+      "dimensionReference": "nominal",
+      "openingKind": "window",
+      "windowType": "fixed",
+      "operationState": 0,
+      "awningDirection": "up",
+      "casementStyle": "single",
+      "hingesSide": "left",
+      "openingShape": "arch",
+      "openingRadiusMode": "all",
+      "openingCornerRadii": [
+        0.15,
+        0.15,
+        0.15,
+        0.15
+      ],
+      "cornerRadius": 0.15,
+      "archHeight": 0.35,
+      "openingRevealRadius": 0.025,
+      "frameThickness": 0.05,
+      "columnRatios": [
+        1
+      ],
+      "rowRatios": [
+        0.5,
+        0.5
+      ],
+      "columnDividerThickness": 0.03,
+      "rowDividerThickness": 0.03,
+      "sill": true,
+      "sillDepth": 0.08,
+      "sillThickness": 0.03,
+      "shutters": "none"
+    },
+    "window_spanishmed0002": {
+      "object": "node",
+      "id": "window_spanishmed0002",
+      "type": "window",
+      "name": "Window",
+      "parentId": "wall_spanishmed0001",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#3d2c22",
+          "roughness": 0.5,
+          "metalness": 0.12,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "position": [
+        15.5,
+        1.7,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "floorThresholdVersion": 1,
+      "wallId": "wall_spanishmed0001",
+      "width": 1.8,
+      "height": 1.7,
+      "constructionType": "framed",
+      "dimensionReference": "nominal",
+      "openingKind": "window",
+      "windowType": "fixed",
+      "operationState": 0,
+      "awningDirection": "up",
+      "casementStyle": "single",
+      "hingesSide": "left",
+      "openingShape": "arch",
+      "openingRadiusMode": "all",
+      "openingCornerRadii": [
+        0.15,
+        0.15,
+        0.15,
+        0.15
+      ],
+      "cornerRadius": 0.15,
+      "archHeight": 0.35,
+      "openingRevealRadius": 0.025,
+      "frameThickness": 0.05,
+      "columnRatios": [
+        1
+      ],
+      "rowRatios": [
+        0.5,
+        0.5
+      ],
+      "columnDividerThickness": 0.03,
+      "rowDividerThickness": 0.03,
+      "sill": true,
+      "sillDepth": 0.08,
+      "sillThickness": 0.03,
+      "shutters": "none"
+    },
+    "door_spanishmed0002": {
+      "object": "node",
+      "id": "door_spanishmed0002",
+      "type": "door",
+      "name": "Loggia Arched French Doors",
+      "parentId": "wall_spanishmed0005",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#3d2c22",
+          "roughness": 0.65,
+          "metalness": 0.08,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "position": [
+        3.5,
+        1.225,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "side": "front",
+      "floorThresholdVersion": 1,
+      "wallId": "wall_spanishmed0005",
+      "width": 2.8,
+      "height": 2.45,
+      "constructionType": "framed",
+      "dimensionReference": "nominal",
+      "doorCategory": "interior",
+      "doorType": "french",
+      "leafCount": 2,
+      "operationState": 0,
+      "slideDirection": "left",
+      "trackStyle": "none",
+      "garagePanelCount": 4,
+      "openingKind": "door",
+      "openingShape": "arch",
+      "openingRadiusMode": "all",
+      "openingTopRadii": [
+        0.15,
+        0.15
+      ],
+      "cornerRadius": 0.15,
+      "archHeight": 0.45,
+      "openingRevealRadius": 0.025,
+      "frameThickness": 0.05,
+      "threshold": true,
+      "thresholdHeight": 0.02,
+      "hingesSide": "left",
+      "swingDirection": "inward",
+      "swingAngle": 0,
+      "segments": [
+        {
+          "type": "glass",
+          "heightRatio": 1,
+          "columnRatios": [
+            1
+          ],
+          "dividerThickness": 0.03,
+          "panelDepth": 0.01,
+          "panelInset": 0.03
+        }
+      ],
+      "handle": true,
+      "handleHeight": 1.05,
+      "handleSide": "right",
+      "contentPadding": [
+        0.11,
+        0.11
+      ],
+      "doorCloser": false,
+      "panicBar": false,
+      "panicBarStyle": "crossbar",
+      "panicBarRods": false,
+      "panicBarHeight": 1
+    },
+    "door_spanishmed0003": {
+      "object": "node",
+      "id": "door_spanishmed0003",
+      "type": "door",
+      "name": "Door",
+      "parentId": "wall_spanishmed0004",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#3d2c22",
+          "roughness": 0.65,
+          "metalness": 0.08,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "position": [
+        4.5,
+        1.175,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "side": "front",
+      "floorThresholdVersion": 1,
+      "wallId": "wall_spanishmed0004",
+      "width": 2,
+      "height": 2.35,
+      "constructionType": "framed",
+      "dimensionReference": "nominal",
+      "doorCategory": "interior",
+      "doorType": "french",
+      "leafCount": 2,
+      "operationState": 0,
+      "slideDirection": "left",
+      "trackStyle": "none",
+      "garagePanelCount": 4,
+      "openingKind": "door",
+      "openingShape": "arch",
+      "openingRadiusMode": "all",
+      "openingTopRadii": [
+        0.15,
+        0.15
+      ],
+      "cornerRadius": 0.15,
+      "archHeight": 0.45,
+      "openingRevealRadius": 0.025,
+      "frameThickness": 0.05,
+      "threshold": true,
+      "thresholdHeight": 0.02,
+      "hingesSide": "left",
+      "swingDirection": "inward",
+      "swingAngle": 0,
+      "segments": [
+        {
+          "type": "glass",
+          "heightRatio": 1,
+          "columnRatios": [
+            1
+          ],
+          "dividerThickness": 0.03,
+          "panelDepth": 0.01,
+          "panelInset": 0.03
+        }
+      ],
+      "handle": true,
+      "handleHeight": 1.05,
+      "handleSide": "right",
+      "contentPadding": [
+        0.11,
+        0.11
+      ],
+      "doorCloser": false,
+      "panicBar": false,
+      "panicBarStyle": "crossbar",
+      "panicBarRods": false,
+      "panicBarHeight": 1
+    },
+    "door_spanishmed0004": {
+      "object": "node",
+      "id": "door_spanishmed0004",
+      "type": "door",
+      "name": "Door",
+      "parentId": "wall_spanishmed0006",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#3d2c22",
+          "roughness": 0.65,
+          "metalness": 0.08,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "position": [
+        4.5,
+        1.175,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "side": "front",
+      "floorThresholdVersion": 1,
+      "wallId": "wall_spanishmed0006",
+      "width": 2,
+      "height": 2.35,
+      "constructionType": "framed",
+      "dimensionReference": "nominal",
+      "doorCategory": "interior",
+      "doorType": "french",
+      "leafCount": 2,
+      "operationState": 0,
+      "slideDirection": "left",
+      "trackStyle": "none",
+      "garagePanelCount": 4,
+      "openingKind": "door",
+      "openingShape": "arch",
+      "openingRadiusMode": "all",
+      "openingTopRadii": [
+        0.15,
+        0.15
+      ],
+      "cornerRadius": 0.15,
+      "archHeight": 0.45,
+      "openingRevealRadius": 0.025,
+      "frameThickness": 0.05,
+      "threshold": true,
+      "thresholdHeight": 0.02,
+      "hingesSide": "left",
+      "swingDirection": "inward",
+      "swingAngle": 0,
+      "segments": [
+        {
+          "type": "glass",
+          "heightRatio": 1,
+          "columnRatios": [
+            1
+          ],
+          "dividerThickness": 0.03,
+          "panelDepth": 0.01,
+          "panelInset": 0.03
+        }
+      ],
+      "handle": true,
+      "handleHeight": 1.05,
+      "handleSide": "right",
+      "contentPadding": [
+        0.11,
+        0.11
+      ],
+      "doorCloser": false,
+      "panicBar": false,
+      "panicBarStyle": "crossbar",
+      "panicBarRods": false,
+      "panicBarHeight": 1
+    },
+    "window_spanishmed0003": {
+      "object": "node",
+      "id": "window_spanishmed0003",
+      "type": "window",
+      "name": "Window",
+      "parentId": "wall_spanishmed0002",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#3d2c22",
+          "roughness": 0.5,
+          "metalness": 0.12,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "position": [
+        6,
+        1.65,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "floorThresholdVersion": 1,
+      "wallId": "wall_spanishmed0002",
+      "width": 1.6,
+      "height": 1.6,
+      "constructionType": "framed",
+      "dimensionReference": "nominal",
+      "openingKind": "window",
+      "windowType": "fixed",
+      "operationState": 0,
+      "awningDirection": "up",
+      "casementStyle": "single",
+      "hingesSide": "left",
+      "openingShape": "arch",
+      "openingRadiusMode": "all",
+      "openingCornerRadii": [
+        0.15,
+        0.15,
+        0.15,
+        0.15
+      ],
+      "cornerRadius": 0.15,
+      "archHeight": 0.35,
+      "openingRevealRadius": 0.025,
+      "frameThickness": 0.05,
+      "columnRatios": [
+        1
+      ],
+      "rowRatios": [
+        0.5,
+        0.5
+      ],
+      "columnDividerThickness": 0.03,
+      "rowDividerThickness": 0.03,
+      "sill": true,
+      "sillDepth": 0.08,
+      "sillThickness": 0.03,
+      "shutters": "none"
+    },
+    "window_spanishmed0004": {
+      "object": "node",
+      "id": "window_spanishmed0004",
+      "type": "window",
+      "name": "Window",
+      "parentId": "wall_spanishmed0008",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#3d2c22",
+          "roughness": 0.5,
+          "metalness": 0.12,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "position": [
+        6,
+        1.65,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "floorThresholdVersion": 1,
+      "wallId": "wall_spanishmed0008",
+      "width": 1.6,
+      "height": 1.6,
+      "constructionType": "framed",
+      "dimensionReference": "nominal",
+      "openingKind": "window",
+      "windowType": "fixed",
+      "operationState": 0,
+      "awningDirection": "up",
+      "casementStyle": "single",
+      "hingesSide": "left",
+      "openingShape": "arch",
+      "openingRadiusMode": "all",
+      "openingCornerRadii": [
+        0.15,
+        0.15,
+        0.15,
+        0.15
+      ],
+      "cornerRadius": 0.15,
+      "archHeight": 0.35,
+      "openingRevealRadius": 0.025,
+      "frameThickness": 0.05,
+      "columnRatios": [
+        1
+      ],
+      "rowRatios": [
+        0.5,
+        0.5
+      ],
+      "columnDividerThickness": 0.03,
+      "rowDividerThickness": 0.03,
+      "sill": true,
+      "sillDepth": 0.08,
+      "sillThickness": 0.03,
+      "shutters": "none"
+    },
+    "column_spanishmed0001": {
+      "object": "node",
+      "id": "column_spanishmed0001",
+      "type": "column",
+      "name": "Loggia Column",
+      "parentId": "level_spanishmed0001",
+      "visible": true,
+      "metadata": {},
+      "children": [],
+      "position": [
+        -2.8,
+        0,
+        -0.3
+      ],
+      "rotation": 0,
+      "style": "plain",
+      "crossSection": "round",
+      "height": 2.95,
+      "radius": 0.16,
+      "width": 0.22,
+      "depth": 0.22,
+      "edgeSoftness": 0.025,
+      "baseHeight": 0.18,
+      "capitalHeight": 0.18,
+      "shaftProfile": "straight",
+      "shaftTaper": 0,
+      "shaftBulge": 0,
+      "shaftStartScale": 0.72,
+      "shaftEndScale": 0.72,
+      "shaftSegmentCount": 24,
+      "shaftTwistStep": 0,
+      "shaftCornerRadius": 0.035,
+      "shaftDetail": "none",
+      "baseStyle": "round-rings",
+      "baseWidthScale": 1.24,
+      "baseDepthScale": 1.24,
+      "baseTierCount": 3,
+      "baseStepSpread": 0.42,
+      "basePlinthHeightRatio": 0.44,
+      "baseRoundBandScale": 0.92,
+      "baseNeckScale": 0.72,
+      "baseRoundBandCount": 3,
+      "baseRibCount": 0,
+      "baseCarvingLevel": 0,
+      "basePanelInset": 0.02,
+      "capitalStyle": "simple",
+      "capitalWidthScale": 1.46,
+      "capitalDepthScale": 1.46,
+      "capitalTierCount": 3,
+      "capitalStepSpread": 0.42,
+      "capitalBandCount": 2,
+      "voluteSize": 0.08,
+      "voluteCount": 4,
+      "leafCount": 18,
+      "leafRows": 2,
+      "bracketDepth": 0.35,
+      "bracketTierCount": 3,
+      "pendantCount": 0,
+      "capitalCarvingLevel": 0,
+      "ringCount": 0,
+      "ringPlacement": "ends",
+      "ringThickness": 0.055,
+      "ringSpread": 0.16,
+      "fluteCount": 0,
+      "fluteDepth": 0.02,
+      "fluteWidth": 0.02,
+      "spiralTwist": 0,
+      "spiralRibCount": 0,
+      "panelCount": 0,
+      "panelInsetDepth": 0.02,
+      "panelShape": "rectangle",
+      "latheRingCount": 0,
+      "latheRingSpacing": "ends",
+      "carvingLevel": 0,
+      "carvingPlacement": "capital",
+      "lowerBandEnabled": false,
+      "lowerBandHeight": 0.24,
+      "lowerBandCarvingLevel": 0,
+      "dentilCount": 0,
+      "beadCount": 0,
+      "supportStyle": "vertical",
+      "braceWidth": 0.16,
+      "braceDepth": 0.16,
+      "braceBottomSpread": 1.2,
+      "braceTopSpread": 0.12,
+      "bracePlateEnabled": true,
+      "material": {
+        "properties": {
+          "color": "#f1e4cf",
+          "roughness": 0.78,
+          "metalness": 0.04,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      }
+    },
+    "column_spanishmed0002": {
+      "object": "node",
+      "id": "column_spanishmed0002",
+      "type": "column",
+      "name": "Loggia Column",
+      "parentId": "level_spanishmed0001",
+      "visible": true,
+      "metadata": {},
+      "children": [],
+      "position": [
+        0,
+        0,
+        -0.3
+      ],
+      "rotation": 0,
+      "style": "plain",
+      "crossSection": "round",
+      "height": 2.95,
+      "radius": 0.16,
+      "width": 0.22,
+      "depth": 0.22,
+      "edgeSoftness": 0.025,
+      "baseHeight": 0.18,
+      "capitalHeight": 0.18,
+      "shaftProfile": "straight",
+      "shaftTaper": 0,
+      "shaftBulge": 0,
+      "shaftStartScale": 0.72,
+      "shaftEndScale": 0.72,
+      "shaftSegmentCount": 24,
+      "shaftTwistStep": 0,
+      "shaftCornerRadius": 0.035,
+      "shaftDetail": "none",
+      "baseStyle": "round-rings",
+      "baseWidthScale": 1.24,
+      "baseDepthScale": 1.24,
+      "baseTierCount": 3,
+      "baseStepSpread": 0.42,
+      "basePlinthHeightRatio": 0.44,
+      "baseRoundBandScale": 0.92,
+      "baseNeckScale": 0.72,
+      "baseRoundBandCount": 3,
+      "baseRibCount": 0,
+      "baseCarvingLevel": 0,
+      "basePanelInset": 0.02,
+      "capitalStyle": "simple",
+      "capitalWidthScale": 1.46,
+      "capitalDepthScale": 1.46,
+      "capitalTierCount": 3,
+      "capitalStepSpread": 0.42,
+      "capitalBandCount": 2,
+      "voluteSize": 0.08,
+      "voluteCount": 4,
+      "leafCount": 18,
+      "leafRows": 2,
+      "bracketDepth": 0.35,
+      "bracketTierCount": 3,
+      "pendantCount": 0,
+      "capitalCarvingLevel": 0,
+      "ringCount": 0,
+      "ringPlacement": "ends",
+      "ringThickness": 0.055,
+      "ringSpread": 0.16,
+      "fluteCount": 0,
+      "fluteDepth": 0.02,
+      "fluteWidth": 0.02,
+      "spiralTwist": 0,
+      "spiralRibCount": 0,
+      "panelCount": 0,
+      "panelInsetDepth": 0.02,
+      "panelShape": "rectangle",
+      "latheRingCount": 0,
+      "latheRingSpacing": "ends",
+      "carvingLevel": 0,
+      "carvingPlacement": "capital",
+      "lowerBandEnabled": false,
+      "lowerBandHeight": 0.24,
+      "lowerBandCarvingLevel": 0,
+      "dentilCount": 0,
+      "beadCount": 0,
+      "supportStyle": "vertical",
+      "braceWidth": 0.16,
+      "braceDepth": 0.16,
+      "braceBottomSpread": 1.2,
+      "braceTopSpread": 0.12,
+      "bracePlateEnabled": true,
+      "material": {
+        "properties": {
+          "color": "#f1e4cf",
+          "roughness": 0.78,
+          "metalness": 0.04,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      }
+    },
+    "column_spanishmed0003": {
+      "object": "node",
+      "id": "column_spanishmed0003",
+      "type": "column",
+      "name": "Loggia Column",
+      "parentId": "level_spanishmed0001",
+      "visible": true,
+      "metadata": {},
+      "children": [],
+      "position": [
+        2.8,
+        0,
+        -0.3
+      ],
+      "rotation": 0,
+      "style": "plain",
+      "crossSection": "round",
+      "height": 2.95,
+      "radius": 0.16,
+      "width": 0.22,
+      "depth": 0.22,
+      "edgeSoftness": 0.025,
+      "baseHeight": 0.18,
+      "capitalHeight": 0.18,
+      "shaftProfile": "straight",
+      "shaftTaper": 0,
+      "shaftBulge": 0,
+      "shaftStartScale": 0.72,
+      "shaftEndScale": 0.72,
+      "shaftSegmentCount": 24,
+      "shaftTwistStep": 0,
+      "shaftCornerRadius": 0.035,
+      "shaftDetail": "none",
+      "baseStyle": "round-rings",
+      "baseWidthScale": 1.24,
+      "baseDepthScale": 1.24,
+      "baseTierCount": 3,
+      "baseStepSpread": 0.42,
+      "basePlinthHeightRatio": 0.44,
+      "baseRoundBandScale": 0.92,
+      "baseNeckScale": 0.72,
+      "baseRoundBandCount": 3,
+      "baseRibCount": 0,
+      "baseCarvingLevel": 0,
+      "basePanelInset": 0.02,
+      "capitalStyle": "simple",
+      "capitalWidthScale": 1.46,
+      "capitalDepthScale": 1.46,
+      "capitalTierCount": 3,
+      "capitalStepSpread": 0.42,
+      "capitalBandCount": 2,
+      "voluteSize": 0.08,
+      "voluteCount": 4,
+      "leafCount": 18,
+      "leafRows": 2,
+      "bracketDepth": 0.35,
+      "bracketTierCount": 3,
+      "pendantCount": 0,
+      "capitalCarvingLevel": 0,
+      "ringCount": 0,
+      "ringPlacement": "ends",
+      "ringThickness": 0.055,
+      "ringSpread": 0.16,
+      "fluteCount": 0,
+      "fluteDepth": 0.02,
+      "fluteWidth": 0.02,
+      "spiralTwist": 0,
+      "spiralRibCount": 0,
+      "panelCount": 0,
+      "panelInsetDepth": 0.02,
+      "panelShape": "rectangle",
+      "latheRingCount": 0,
+      "latheRingSpacing": "ends",
+      "carvingLevel": 0,
+      "carvingPlacement": "capital",
+      "lowerBandEnabled": false,
+      "lowerBandHeight": 0.24,
+      "lowerBandCarvingLevel": 0,
+      "dentilCount": 0,
+      "beadCount": 0,
+      "supportStyle": "vertical",
+      "braceWidth": 0.16,
+      "braceDepth": 0.16,
+      "braceBottomSpread": 1.2,
+      "braceTopSpread": 0.12,
+      "bracePlateEnabled": true,
+      "material": {
+        "properties": {
+          "color": "#f1e4cf",
+          "roughness": 0.78,
+          "metalness": 0.04,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      }
+    },
+    "fence_spanishmed0001": {
+      "object": "node",
+      "id": "fence_spanishmed0001",
+      "type": "fence",
+      "name": "Courtyard Garden Wall",
+      "parentId": "level_spanishmed0001",
+      "visible": true,
+      "metadata": {},
+      "children": [],
+      "material": {
+        "properties": {
+          "color": "#f1e4cf",
+          "roughness": 0.85,
+          "metalness": 0.02,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "start": [
+        -3.5,
+        7.6
+      ],
+      "end": [
+        3.5,
+        7.6
+      ],
+      "height": 1.6,
+      "thickness": 0.08,
+      "surfaceMode": "auto",
+      "transitionMode": "slope",
+      "transitionWidth": 0.8,
+      "baseHeight": 0.22,
+      "postSpacing": 2,
+      "picketSpacing": 0.27,
+      "patternDistribution": "automatic",
+      "patternAlignment": "center",
+      "patternCount": 4,
+      "patternRemainder": "leave",
+      "picketWidth": 0.07,
+      "picketTop": "flat",
+      "picketProfile": "level",
+      "picketTopClearance": 0.2,
+      "picketVariation": 0.23,
+      "picketRailProjection": 0.001,
+      "picketRailCount": 2,
+      "postSize": 0.1,
+      "topRailHeight": 0.04,
+      "groundClearance": 0,
+      "edgeInset": 0.015,
+      "slatGap": 0.01,
+      "postCap": "pyramid",
+      "baseStyle": "grounded",
+      "showInfill": true,
+      "infillPlacement": "center",
+      "color": "#f1e4cf",
+      "style": "slat"
+    },
+    "roof_spanishmed0001": {
+      "object": "node",
+      "id": "roof_spanishmed0001",
+      "type": "roof",
+      "name": "Roof Assembly",
+      "parentId": "level_spanishmed0002",
+      "visible": true,
+      "metadata": {},
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": 0,
+      "support": {
+        "kind": "level"
+      },
+      "children": [
+        "rseg_spanishmed0001",
+        "rseg_spanishmed0002",
+        "rseg_spanishmed0003"
+      ]
+    },
+    "rseg_spanishmed0001": {
+      "object": "node",
+      "id": "rseg_spanishmed0001",
+      "type": "roof-segment",
+      "name": "Main Terracotta Hip Roof",
+      "parentId": "roof_spanishmed0001",
+      "visible": true,
+      "metadata": {},
+      "topMaterial": {
+        "properties": {
+          "color": "#b55233",
+          "roughness": 0.72,
+          "metalness": 0.12,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "edgeMaterial": {
+        "properties": {
+          "color": "#3d2c22",
+          "roughness": 0.65,
+          "metalness": 0.15,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "wallMaterial": {
+        "properties": {
+          "color": "#f1e4cf",
+          "roughness": 0.85,
+          "metalness": 0.02,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "position": [
+        0,
+        0,
+        -4.25
+      ],
+      "rotation": 0,
+      "roofType": "hip",
+      "width": 19.6,
+      "depth": 6.2,
+      "trim": {
+        "left": 0,
+        "right": 0,
+        "front": 0,
+        "back": 0,
+        "frontLeft": 0,
+        "frontRight": 0,
+        "backLeft": 0,
+        "backRight": 0,
+        "frontLeftX": 0,
+        "frontLeftZ": 0,
+        "frontRightX": 0,
+        "frontRightZ": 0,
+        "backLeftX": 0,
+        "backLeftZ": 0,
+        "backRightX": 0,
+        "backRightZ": 0
+      },
+      "wallHeight": 0.25,
+      "pitch": 22,
+      "wallThickness": 0.1,
+      "deckThickness": 0.12,
+      "overhang": 0.55,
+      "shingleThickness": 0.06,
+      "managedByParent": false,
+      "wallShell": "auto",
+      "shedInsetEndPanels": false,
+      "gambrelLowerWidthRatio": 0.5,
+      "gambrelLowerHeightRatio": 0.6,
+      "mansardSteepWidthRatio": 0.15,
+      "mansardSteepHeightRatio": 0.7,
+      "dutchHipWidthRatio": 0.25,
+      "dutchHipHeightRatio": 0.5,
+      "dutchWaistLengthRatio": 0.98,
+      "dutchGabletRake": 0.48,
+      "dutchTopRakeThickness": 0.21,
+      "children": []
+    },
+    "rseg_spanishmed0002": {
+      "object": "node",
+      "id": "rseg_spanishmed0002",
+      "type": "roof-segment",
+      "name": "West Wing Tile Roof",
+      "parentId": "roof_spanishmed0001",
+      "visible": true,
+      "metadata": {},
+      "topMaterial": {
+        "properties": {
+          "color": "#b55233",
+          "roughness": 0.72,
+          "metalness": 0.12,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "edgeMaterial": {
+        "properties": {
+          "color": "#3d2c22",
+          "roughness": 0.65,
+          "metalness": 0.15,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "wallMaterial": {
+        "properties": {
+          "color": "#f1e4cf",
+          "roughness": 0.85,
+          "metalness": 0.02,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "position": [
+        -6.5,
+        0,
+        3
+      ],
+      "rotation": 0,
+      "roofType": "hip",
+      "width": 6.6,
+      "depth": 9.6,
+      "trim": {
+        "left": 0,
+        "right": 0,
+        "front": 0,
+        "back": 0,
+        "frontLeft": 0,
+        "frontRight": 0,
+        "backLeft": 0,
+        "backRight": 0,
+        "frontLeftX": 0,
+        "frontLeftZ": 0,
+        "frontRightX": 0,
+        "frontRightZ": 0,
+        "backLeftX": 0,
+        "backLeftZ": 0,
+        "backRightX": 0,
+        "backRightZ": 0
+      },
+      "wallHeight": 0.25,
+      "pitch": 22,
+      "wallThickness": 0.1,
+      "deckThickness": 0.12,
+      "overhang": 0.5,
+      "shingleThickness": 0.06,
+      "managedByParent": false,
+      "wallShell": "auto",
+      "shedInsetEndPanels": false,
+      "gambrelLowerWidthRatio": 0.5,
+      "gambrelLowerHeightRatio": 0.6,
+      "mansardSteepWidthRatio": 0.15,
+      "mansardSteepHeightRatio": 0.7,
+      "dutchHipWidthRatio": 0.25,
+      "dutchHipHeightRatio": 0.5,
+      "dutchWaistLengthRatio": 0.98,
+      "dutchGabletRake": 0.48,
+      "dutchTopRakeThickness": 0.21,
+      "children": []
+    },
+    "rseg_spanishmed0003": {
+      "object": "node",
+      "id": "rseg_spanishmed0003",
+      "type": "roof-segment",
+      "name": "East Casita Tile Roof",
+      "parentId": "roof_spanishmed0001",
+      "visible": true,
+      "metadata": {},
+      "topMaterial": {
+        "properties": {
+          "color": "#b55233",
+          "roughness": 0.72,
+          "metalness": 0.12,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "edgeMaterial": {
+        "properties": {
+          "color": "#3d2c22",
+          "roughness": 0.65,
+          "metalness": 0.15,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "wallMaterial": {
+        "properties": {
+          "color": "#f1e4cf",
+          "roughness": 0.85,
+          "metalness": 0.02,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "position": [
+        6.5,
+        0,
+        3
+      ],
+      "rotation": 0,
+      "roofType": "hip",
+      "width": 6.6,
+      "depth": 9.6,
+      "trim": {
+        "left": 0,
+        "right": 0,
+        "front": 0,
+        "back": 0,
+        "frontLeft": 0,
+        "frontRight": 0,
+        "backLeft": 0,
+        "backRight": 0,
+        "frontLeftX": 0,
+        "frontLeftZ": 0,
+        "frontRightX": 0,
+        "frontRightZ": 0,
+        "backLeftX": 0,
+        "backLeftZ": 0,
+        "backRightX": 0,
+        "backRightZ": 0
+      },
+      "wallHeight": 0.25,
+      "pitch": 22,
+      "wallThickness": 0.1,
+      "deckThickness": 0.12,
+      "overhang": 0.5,
+      "shingleThickness": 0.06,
+      "managedByParent": false,
+      "wallShell": "auto",
+      "shedInsetEndPanels": false,
+      "gambrelLowerWidthRatio": 0.5,
+      "gambrelLowerHeightRatio": 0.6,
+      "mansardSteepWidthRatio": 0.15,
+      "mansardSteepHeightRatio": 0.7,
+      "dutchHipWidthRatio": 0.25,
+      "dutchHipHeightRatio": 0.5,
+      "dutchWaistLengthRatio": 0.98,
+      "dutchGabletRake": 0.48,
+      "dutchTopRakeThickness": 0.21,
+      "children": []
+    },
+    "zone_spanishmed0001": {
+      "object": "node",
+      "id": "zone_spanishmed0001",
+      "type": "zone",
+      "name": "Great Hall & Dining",
+      "parentId": "level_spanishmed0001",
+      "visible": true,
+      "metadata": {},
+      "polygon": [
+        [
+          -3.5,
+          -7
+        ],
+        [
+          3.5,
+          -7
+        ],
+        [
+          3.5,
+          -1.5
+        ],
+        [
+          -3.5,
+          -1.5
+        ]
+      ],
+      "holes": [],
+      "autoFromWalls": false,
+      "boundaryWallIds": [],
+      "boundarySeparatorIds": [],
+      "spaceRole": "generic",
+      "roomNumber": "",
+      "enclosureStatus": "auto",
+      "floorFinish": "",
+      "wallFinish": "",
+      "ceilingFinish": "",
+      "ceilingHeight": 3,
+      "occupancy": "",
+      "clearDimensionPolicy": "none",
+      "color": "#f59e0b"
+    },
+    "zone_spanishmed0002": {
+      "object": "node",
+      "id": "zone_spanishmed0002",
+      "type": "zone",
+      "name": "Kitchen & Pantry",
+      "parentId": "level_spanishmed0001",
+      "visible": true,
+      "metadata": {},
+      "polygon": [
+        [
+          3.5,
+          -7
+        ],
+        [
+          9.5,
+          -7
+        ],
+        [
+          9.5,
+          -1.5
+        ],
+        [
+          3.5,
+          -1.5
+        ]
+      ],
+      "holes": [],
+      "autoFromWalls": false,
+      "boundaryWallIds": [],
+      "boundarySeparatorIds": [],
+      "spaceRole": "generic",
+      "roomNumber": "",
+      "enclosureStatus": "auto",
+      "floorFinish": "",
+      "wallFinish": "",
+      "ceilingFinish": "",
+      "ceilingHeight": 3,
+      "occupancy": "",
+      "clearDimensionPolicy": "none",
+      "color": "#34d399"
+    },
+    "zone_spanishmed0003": {
+      "object": "node",
+      "id": "zone_spanishmed0003",
+      "type": "zone",
+      "name": "Primary Suite",
+      "parentId": "level_spanishmed0001",
+      "visible": true,
+      "metadata": {},
+      "polygon": [
+        [
+          -9.5,
+          3
+        ],
+        [
+          -3.5,
+          3
+        ],
+        [
+          -3.5,
+          7.5
+        ],
+        [
+          -9.5,
+          7.5
+        ]
+      ],
+      "holes": [],
+      "autoFromWalls": false,
+      "boundaryWallIds": [],
+      "boundarySeparatorIds": [],
+      "spaceRole": "generic",
+      "roomNumber": "",
+      "enclosureStatus": "auto",
+      "floorFinish": "",
+      "wallFinish": "",
+      "ceilingFinish": "",
+      "ceilingHeight": 3,
+      "occupancy": "",
+      "clearDimensionPolicy": "none",
+      "color": "#818cf8"
+    },
+    "zone_spanishmed0004": {
+      "object": "node",
+      "id": "zone_spanishmed0004",
+      "type": "zone",
+      "name": "Bedroom 2",
+      "parentId": "level_spanishmed0001",
+      "visible": true,
+      "metadata": {},
+      "polygon": [
+        [
+          -9.5,
+          -1.5
+        ],
+        [
+          -3.5,
+          -1.5
+        ],
+        [
+          -3.5,
+          3
+        ],
+        [
+          -9.5,
+          3
+        ]
+      ],
+      "holes": [],
+      "autoFromWalls": false,
+      "boundaryWallIds": [],
+      "boundarySeparatorIds": [],
+      "spaceRole": "generic",
+      "roomNumber": "",
+      "enclosureStatus": "auto",
+      "floorFinish": "",
+      "wallFinish": "",
+      "ceilingFinish": "",
+      "ceilingHeight": 3,
+      "occupancy": "",
+      "clearDimensionPolicy": "none",
+      "color": "#a78bfa"
+    },
+    "zone_spanishmed0005": {
+      "object": "node",
+      "id": "zone_spanishmed0005",
+      "type": "zone",
+      "name": "Guest Casita",
+      "parentId": "level_spanishmed0001",
+      "visible": true,
+      "metadata": {},
+      "polygon": [
+        [
+          3.5,
+          -1.5
+        ],
+        [
+          9.5,
+          -1.5
+        ],
+        [
+          9.5,
+          7.5
+        ],
+        [
+          3.5,
+          7.5
+        ]
+      ],
+      "holes": [],
+      "autoFromWalls": false,
+      "boundaryWallIds": [],
+      "boundarySeparatorIds": [],
+      "spaceRole": "generic",
+      "roomNumber": "",
+      "enclosureStatus": "auto",
+      "floorFinish": "",
+      "wallFinish": "",
+      "ceilingFinish": "",
+      "ceilingHeight": 3,
+      "occupancy": "",
+      "clearDimensionPolicy": "none",
+      "color": "#38bdf8"
+    },
+    "zone_spanishmed0006": {
+      "object": "node",
+      "id": "zone_spanishmed0006",
+      "type": "zone",
+      "name": "Fountain Courtyard",
+      "parentId": "level_spanishmed0001",
+      "visible": true,
+      "metadata": {},
+      "polygon": [
+        [
+          -3.5,
+          -1.5
+        ],
+        [
+          3.5,
+          -1.5
+        ],
+        [
+          3.5,
+          7.5
+        ],
+        [
+          -3.5,
+          7.5
+        ]
+      ],
+      "holes": [],
+      "autoFromWalls": false,
+      "boundaryWallIds": [],
+      "boundarySeparatorIds": [],
+      "spaceRole": "generic",
+      "roomNumber": "",
+      "enclosureStatus": "auto",
+      "floorFinish": "",
+      "wallFinish": "",
+      "ceilingFinish": "",
+      "ceilingHeight": 3,
+      "occupancy": "",
+      "clearDimensionPolicy": "none",
+      "color": "#0ea5e9"
+    }
+  }
+}

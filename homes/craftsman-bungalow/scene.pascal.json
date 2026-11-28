@@ -1,0 +1,2584 @@
+{
+  "rootNodeIds": [
+    "site_craftsmanb0001"
+  ],
+  "nodes": {
+    "site_craftsmanb0001": {
+      "object": "node",
+      "id": "site_craftsmanb0001",
+      "type": "site",
+      "name": "American Craftsman Bungalow Site",
+      "parentId": null,
+      "visible": true,
+      "metadata": {},
+      "polygon": {
+        "type": "polygon",
+        "points": [
+          [
+            -9,
+            -10
+          ],
+          [
+            9,
+            -10
+          ],
+          [
+            9,
+            10
+          ],
+          [
+            -9,
+            10
+          ]
+        ]
+      },
+      "children": [
+        "building_craftsmanb0001"
+      ],
+      "camera": {
+        "mode": "perspective",
+        "position": [
+          19,
+          15.6,
+          -26
+        ],
+        "target": [
+          0,
+          1.4,
+          0
+        ]
+      }
+    },
+    "building_craftsmanb0001": {
+      "object": "node",
+      "id": "building_craftsmanb0001",
+      "type": "building",
+      "name": "American Craftsman Bungalow",
+      "parentId": "site_craftsmanb0001",
+      "visible": true,
+      "metadata": {},
+      "children": [
+        "level_craftsmanb0001",
+        "level_craftsmanb0002"
+      ],
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "camera": {
+        "mode": "perspective",
+        "position": [
+          19,
+          15.6,
+          -26
+        ],
+        "target": [
+          0,
+          1.4,
+          0
+        ]
+      }
+    },
+    "level_craftsmanb0001": {
+      "object": "node",
+      "id": "level_craftsmanb0001",
+      "type": "level",
+      "name": "Main floor",
+      "parentId": "building_craftsmanb0001",
+      "visible": true,
+      "metadata": {},
+      "children": [
+        "slab_craftsmanb0001",
+        "slab_craftsmanb0002",
+        "slab_craftsmanb0003",
+        "slab_craftsmanb0004",
+        "wall_craftsmanb0001",
+        "wall_craftsmanb0002",
+        "wall_craftsmanb0003",
+        "wall_craftsmanb0004",
+        "wall_craftsmanb0005",
+        "wall_craftsmanb0006",
+        "wall_craftsmanb0007",
+        "wall_craftsmanb0008",
+        "column_craftsmanb0001",
+        "column_craftsmanb0002",
+        "column_craftsmanb0003",
+        "column_craftsmanb0004",
+        "column_craftsmanb0005",
+        "column_craftsmanb0006",
+        "column_craftsmanb0007",
+        "column_craftsmanb0008",
+        "zone_craftsmanb0001",
+        "zone_craftsmanb0002",
+        "zone_craftsmanb0003",
+        "zone_craftsmanb0004",
+        "zone_craftsmanb0005",
+        "zone_craftsmanb0006"
+      ],
+      "level": 0,
+      "baseElevation": 0,
+      "height": 2.8
+    },
+    "level_craftsmanb0002": {
+      "object": "node",
+      "id": "level_craftsmanb0002",
+      "type": "level",
+      "name": "Roof",
+      "parentId": "building_craftsmanb0001",
+      "visible": true,
+      "metadata": {},
+      "children": [
+        "roof_craftsmanb0001"
+      ],
+      "level": 1,
+      "baseElevation": 0,
+      "height": 2.2
+    },
+    "slab_craftsmanb0001": {
+      "object": "node",
+      "id": "slab_craftsmanb0001",
+      "type": "slab",
+      "name": "Bungalow Yard",
+      "parentId": "level_craftsmanb0001",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#6b8c58",
+          "roughness": 0.8,
+          "metalness": 0.02,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "polygon": [
+        [
+          -9,
+          -10
+        ],
+        [
+          9,
+          -10
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          -9,
+          10
+        ]
+      ],
+      "holes": [],
+      "holeMetadata": [],
+      "elevation": 0,
+      "thickness": 0.04,
+      "recessed": false,
+      "autoFromWalls": false
+    },
+    "slab_craftsmanb0002": {
+      "object": "node",
+      "id": "slab_craftsmanb0002",
+      "type": "slab",
+      "name": "Main House Slab",
+      "parentId": "level_craftsmanb0001",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#c8a97e",
+          "roughness": 0.8,
+          "metalness": 0.02,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "polygon": [
+        [
+          -6.5,
+          -5
+        ],
+        [
+          6.5,
+          -5
+        ],
+        [
+          6.5,
+          6.5
+        ],
+        [
+          -6.5,
+          6.5
+        ]
+      ],
+      "holes": [],
+      "holeMetadata": [],
+      "elevation": 0.12,
+      "thickness": 0.18,
+      "recessed": false,
+      "autoFromWalls": false
+    },
+    "slab_craftsmanb0003": {
+      "object": "node",
+      "id": "slab_craftsmanb0003",
+      "type": "slab",
+      "name": "Covered Front Porch",
+      "parentId": "level_craftsmanb0001",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#9ca3af",
+          "roughness": 0.8,
+          "metalness": 0.02,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "polygon": [
+        [
+          -6.5,
+          -7.8
+        ],
+        [
+          6.5,
+          -7.8
+        ],
+        [
+          6.5,
+          -5
+        ],
+        [
+          -6.5,
+          -5
+        ]
+      ],
+      "holes": [],
+      "holeMetadata": [],
+      "elevation": 0.1,
+      "thickness": 0.16,
+      "recessed": false,
+      "autoFromWalls": false
+    },
+    "slab_craftsmanb0004": {
+      "object": "node",
+      "id": "slab_craftsmanb0004",
+      "type": "slab",
+      "name": "Front Walkway",
+      "parentId": "level_craftsmanb0001",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#a8a29e",
+          "roughness": 0.8,
+          "metalness": 0.02,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "polygon": [
+        [
+          -1.4,
+          -9.8
+        ],
+        [
+          1.4,
+          -9.8
+        ],
+        [
+          1.4,
+          -7.8
+        ],
+        [
+          -1.4,
+          -7.8
+        ]
+      ],
+      "holes": [],
+      "holeMetadata": [],
+      "elevation": 0.04,
+      "thickness": 0.05,
+      "recessed": false,
+      "autoFromWalls": false
+    },
+    "wall_craftsmanb0001": {
+      "object": "node",
+      "id": "wall_craftsmanb0001",
+      "type": "wall",
+      "name": "South Wall",
+      "parentId": "level_craftsmanb0001",
+      "visible": true,
+      "metadata": {},
+      "children": [
+        "door_craftsmanb0002",
+        "window_craftsmanb0003"
+      ],
+      "interiorMaterial": {
+        "properties": {
+          "color": "#fafaf7",
+          "roughness": 0.9,
+          "metalness": 0,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "exteriorMaterial": {
+        "properties": {
+          "color": "#6c7c6b",
+          "roughness": 0.84,
+          "metalness": 0.03,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "thickness": 0.2,
+      "height": 2.8,
+      "start": [
+        -6.5,
+        6.5
+      ],
+      "end": [
+        6.5,
+        6.5
+      ],
+      "frontSide": "exterior",
+      "backSide": "interior"
+    },
+    "wall_craftsmanb0002": {
+      "object": "node",
+      "id": "wall_craftsmanb0002",
+      "type": "wall",
+      "name": "East Wall",
+      "parentId": "level_craftsmanb0001",
+      "visible": true,
+      "metadata": {},
+      "children": [
+        "window_craftsmanb0004",
+        "window_craftsmanb0005"
+      ],
+      "interiorMaterial": {
+        "properties": {
+          "color": "#fafaf7",
+          "roughness": 0.9,
+          "metalness": 0,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "exteriorMaterial": {
+        "properties": {
+          "color": "#6c7c6b",
+          "roughness": 0.84,
+          "metalness": 0.03,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "thickness": 0.2,
+      "height": 2.8,
+      "start": [
+        6.5,
+        6.5
+      ],
+      "end": [
+        6.5,
+        -5
+      ],
+      "frontSide": "exterior",
+      "backSide": "interior"
+    },
+    "wall_craftsmanb0003": {
+      "object": "node",
+      "id": "wall_craftsmanb0003",
+      "type": "wall",
+      "name": "North Wall",
+      "parentId": "level_craftsmanb0001",
+      "visible": true,
+      "metadata": {},
+      "children": [
+        "door_craftsmanb0001",
+        "window_craftsmanb0001",
+        "window_craftsmanb0002"
+      ],
+      "interiorMaterial": {
+        "properties": {
+          "color": "#fafaf7",
+          "roughness": 0.9,
+          "metalness": 0,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "exteriorMaterial": {
+        "properties": {
+          "color": "#6c7c6b",
+          "roughness": 0.84,
+          "metalness": 0.03,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "thickness": 0.2,
+      "height": 2.8,
+      "start": [
+        6.5,
+        -5
+      ],
+      "end": [
+        -6.5,
+        -5
+      ],
+      "frontSide": "exterior",
+      "backSide": "interior"
+    },
+    "wall_craftsmanb0004": {
+      "object": "node",
+      "id": "wall_craftsmanb0004",
+      "type": "wall",
+      "name": "West Wall",
+      "parentId": "level_craftsmanb0001",
+      "visible": true,
+      "metadata": {},
+      "children": [
+        "window_craftsmanb0006",
+        "window_craftsmanb0007"
+      ],
+      "interiorMaterial": {
+        "properties": {
+          "color": "#fafaf7",
+          "roughness": 0.9,
+          "metalness": 0,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "exteriorMaterial": {
+        "properties": {
+          "color": "#6c7c6b",
+          "roughness": 0.84,
+          "metalness": 0.03,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "thickness": 0.2,
+      "height": 2.8,
+      "start": [
+        -6.5,
+        -5
+      ],
+      "end": [
+        -6.5,
+        6.5
+      ],
+      "frontSide": "exterior",
+      "backSide": "interior"
+    },
+    "wall_craftsmanb0005": {
+      "object": "node",
+      "id": "wall_craftsmanb0005",
+      "type": "wall",
+      "name": "Center Spine Wall",
+      "parentId": "level_craftsmanb0001",
+      "visible": true,
+      "metadata": {},
+      "children": [],
+      "interiorMaterial": {
+        "properties": {
+          "color": "#fafaf7",
+          "roughness": 0.9,
+          "metalness": 0,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "exteriorMaterial": {
+        "properties": {
+          "color": "#fafaf7",
+          "roughness": 0.84,
+          "metalness": 0.03,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "thickness": 0.12,
+      "height": 2.8,
+      "start": [
+        -0.5,
+        -5
+      ],
+      "end": [
+        -0.5,
+        6.5
+      ],
+      "frontSide": "interior",
+      "backSide": "interior"
+    },
+    "wall_craftsmanb0006": {
+      "object": "node",
+      "id": "wall_craftsmanb0006",
+      "type": "wall",
+      "name": "Wall",
+      "parentId": "level_craftsmanb0001",
+      "visible": true,
+      "metadata": {},
+      "children": [],
+      "interiorMaterial": {
+        "properties": {
+          "color": "#fafaf7",
+          "roughness": 0.9,
+          "metalness": 0,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "exteriorMaterial": {
+        "properties": {
+          "color": "#fafaf7",
+          "roughness": 0.84,
+          "metalness": 0.03,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "thickness": 0.12,
+      "height": 2.8,
+      "start": [
+        -6.5,
+        0.8
+      ],
+      "end": [
+        -0.5,
+        0.8
+      ],
+      "frontSide": "interior",
+      "backSide": "interior"
+    },
+    "wall_craftsmanb0007": {
+      "object": "node",
+      "id": "wall_craftsmanb0007",
+      "type": "wall",
+      "name": "Wall",
+      "parentId": "level_craftsmanb0001",
+      "visible": true,
+      "metadata": {},
+      "children": [],
+      "interiorMaterial": {
+        "properties": {
+          "color": "#fafaf7",
+          "roughness": 0.9,
+          "metalness": 0,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "exteriorMaterial": {
+        "properties": {
+          "color": "#fafaf7",
+          "roughness": 0.84,
+          "metalness": 0.03,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "thickness": 0.12,
+      "height": 2.8,
+      "start": [
+        -0.5,
+        1.5
+      ],
+      "end": [
+        6.5,
+        1.5
+      ],
+      "frontSide": "interior",
+      "backSide": "interior"
+    },
+    "wall_craftsmanb0008": {
+      "object": "node",
+      "id": "wall_craftsmanb0008",
+      "type": "wall",
+      "name": "Wall",
+      "parentId": "level_craftsmanb0001",
+      "visible": true,
+      "metadata": {},
+      "children": [],
+      "interiorMaterial": {
+        "properties": {
+          "color": "#fafaf7",
+          "roughness": 0.9,
+          "metalness": 0,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "exteriorMaterial": {
+        "properties": {
+          "color": "#fafaf7",
+          "roughness": 0.84,
+          "metalness": 0.03,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "thickness": 0.12,
+      "height": 2.8,
+      "start": [
+        -0.5,
+        -1.2
+      ],
+      "end": [
+        6.5,
+        -1.2
+      ],
+      "frontSide": "interior",
+      "backSide": "interior"
+    },
+    "door_craftsmanb0001": {
+      "object": "node",
+      "id": "door_craftsmanb0001",
+      "type": "door",
+      "name": "Craftsman Wood Entry Door",
+      "parentId": "wall_craftsmanb0003",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#78350f",
+          "roughness": 0.65,
+          "metalness": 0.08,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "position": [
+        6.5,
+        1.065,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "side": "front",
+      "floorThresholdVersion": 1,
+      "wallId": "wall_craftsmanb0003",
+      "width": 1.05,
+      "height": 2.13,
+      "constructionType": "framed",
+      "dimensionReference": "nominal",
+      "doorCategory": "interior",
+      "doorType": "hinged",
+      "leafCount": 1,
+      "operationState": 0,
+      "slideDirection": "left",
+      "trackStyle": "none",
+      "garagePanelCount": 4,
+      "openingKind": "door",
+      "openingShape": "rectangle",
+      "openingRadiusMode": "all",
+      "openingTopRadii": [
+        0.15,
+        0.15
+      ],
+      "cornerRadius": 0.15,
+      "archHeight": 0.45,
+      "openingRevealRadius": 0.025,
+      "frameThickness": 0.05,
+      "threshold": true,
+      "thresholdHeight": 0.02,
+      "hingesSide": "left",
+      "swingDirection": "inward",
+      "swingAngle": 0,
+      "segments": [
+        {
+          "type": "panel",
+          "heightRatio": 0.7,
+          "columnRatios": [
+            1
+          ],
+          "dividerThickness": 0.02,
+          "panelDepth": 0.01,
+          "panelInset": 0.03
+        },
+        {
+          "type": "glass",
+          "heightRatio": 0.3,
+          "columnRatios": [
+            1
+          ],
+          "dividerThickness": 0.02,
+          "panelDepth": 0.01,
+          "panelInset": 0.03
+        }
+      ],
+      "handle": true,
+      "handleHeight": 1.05,
+      "handleSide": "right",
+      "contentPadding": [
+        0.11,
+        0.11
+      ],
+      "doorCloser": false,
+      "panicBar": false,
+      "panicBarStyle": "crossbar",
+      "panicBarRods": false,
+      "panicBarHeight": 1
+    },
+    "window_craftsmanb0001": {
+      "object": "node",
+      "id": "window_craftsmanb0001",
+      "type": "window",
+      "name": "Front Parlor Triple Window",
+      "parentId": "wall_craftsmanb0003",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#f5f5f0",
+          "roughness": 0.5,
+          "metalness": 0.12,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "position": [
+        2.8,
+        1.6,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "floorThresholdVersion": 1,
+      "wallId": "wall_craftsmanb0003",
+      "width": 2.2,
+      "height": 1.5,
+      "constructionType": "framed",
+      "dimensionReference": "nominal",
+      "openingKind": "window",
+      "windowType": "fixed",
+      "operationState": 0,
+      "awningDirection": "up",
+      "casementStyle": "single",
+      "hingesSide": "left",
+      "openingShape": "rectangle",
+      "openingRadiusMode": "all",
+      "openingCornerRadii": [
+        0.15,
+        0.15,
+        0.15,
+        0.15
+      ],
+      "cornerRadius": 0.15,
+      "archHeight": 0.35,
+      "openingRevealRadius": 0.025,
+      "frameThickness": 0.05,
+      "columnRatios": [
+        0.33,
+        0.34,
+        0.33
+      ],
+      "rowRatios": [
+        0.35,
+        0.65
+      ],
+      "columnDividerThickness": 0.03,
+      "rowDividerThickness": 0.03,
+      "sill": true,
+      "sillDepth": 0.08,
+      "sillThickness": 0.03,
+      "shutters": "none"
+    },
+    "window_craftsmanb0002": {
+      "object": "node",
+      "id": "window_craftsmanb0002",
+      "type": "window",
+      "name": "Front Study Triple Window",
+      "parentId": "wall_craftsmanb0003",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#f5f5f0",
+          "roughness": 0.5,
+          "metalness": 0.12,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "position": [
+        10.2,
+        1.6,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "floorThresholdVersion": 1,
+      "wallId": "wall_craftsmanb0003",
+      "width": 2.2,
+      "height": 1.5,
+      "constructionType": "framed",
+      "dimensionReference": "nominal",
+      "openingKind": "window",
+      "windowType": "fixed",
+      "operationState": 0,
+      "awningDirection": "up",
+      "casementStyle": "single",
+      "hingesSide": "left",
+      "openingShape": "rectangle",
+      "openingRadiusMode": "all",
+      "openingCornerRadii": [
+        0.15,
+        0.15,
+        0.15,
+        0.15
+      ],
+      "cornerRadius": 0.15,
+      "archHeight": 0.35,
+      "openingRevealRadius": 0.025,
+      "frameThickness": 0.05,
+      "columnRatios": [
+        0.33,
+        0.34,
+        0.33
+      ],
+      "rowRatios": [
+        0.35,
+        0.65
+      ],
+      "columnDividerThickness": 0.03,
+      "rowDividerThickness": 0.03,
+      "sill": true,
+      "sillDepth": 0.08,
+      "sillThickness": 0.03,
+      "shutters": "none"
+    },
+    "door_craftsmanb0002": {
+      "object": "node",
+      "id": "door_craftsmanb0002",
+      "type": "door",
+      "name": "Rear Garden French Door",
+      "parentId": "wall_craftsmanb0001",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#f5f5f0",
+          "roughness": 0.65,
+          "metalness": 0.08,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "position": [
+        3.2,
+        1.065,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "side": "front",
+      "floorThresholdVersion": 1,
+      "wallId": "wall_craftsmanb0001",
+      "width": 1.8,
+      "height": 2.13,
+      "constructionType": "framed",
+      "dimensionReference": "nominal",
+      "doorCategory": "interior",
+      "doorType": "french",
+      "leafCount": 2,
+      "operationState": 0,
+      "slideDirection": "left",
+      "trackStyle": "none",
+      "garagePanelCount": 4,
+      "openingKind": "door",
+      "openingShape": "rectangle",
+      "openingRadiusMode": "all",
+      "openingTopRadii": [
+        0.15,
+        0.15
+      ],
+      "cornerRadius": 0.15,
+      "archHeight": 0.45,
+      "openingRevealRadius": 0.025,
+      "frameThickness": 0.05,
+      "threshold": true,
+      "thresholdHeight": 0.02,
+      "hingesSide": "left",
+      "swingDirection": "inward",
+      "swingAngle": 0,
+      "segments": [
+        {
+          "type": "glass",
+          "heightRatio": 1,
+          "columnRatios": [
+            1
+          ],
+          "dividerThickness": 0.03,
+          "panelDepth": 0.01,
+          "panelInset": 0.03
+        }
+      ],
+      "handle": true,
+      "handleHeight": 1.05,
+      "handleSide": "right",
+      "contentPadding": [
+        0.11,
+        0.11
+      ],
+      "doorCloser": false,
+      "panicBar": false,
+      "panicBarStyle": "crossbar",
+      "panicBarRods": false,
+      "panicBarHeight": 1
+    },
+    "window_craftsmanb0003": {
+      "object": "node",
+      "id": "window_craftsmanb0003",
+      "type": "window",
+      "name": "Window",
+      "parentId": "wall_craftsmanb0001",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#f5f5f0",
+          "roughness": 0.5,
+          "metalness": 0.12,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "position": [
+        9.2,
+        1.6,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "floorThresholdVersion": 1,
+      "wallId": "wall_craftsmanb0001",
+      "width": 2,
+      "height": 1.4,
+      "constructionType": "framed",
+      "dimensionReference": "nominal",
+      "openingKind": "window",
+      "windowType": "fixed",
+      "operationState": 0,
+      "awningDirection": "up",
+      "casementStyle": "single",
+      "hingesSide": "left",
+      "openingShape": "rectangle",
+      "openingRadiusMode": "all",
+      "openingCornerRadii": [
+        0.15,
+        0.15,
+        0.15,
+        0.15
+      ],
+      "cornerRadius": 0.15,
+      "archHeight": 0.35,
+      "openingRevealRadius": 0.025,
+      "frameThickness": 0.05,
+      "columnRatios": [
+        0.5,
+        0.5
+      ],
+      "rowRatios": [
+        0.5,
+        0.5
+      ],
+      "columnDividerThickness": 0.03,
+      "rowDividerThickness": 0.03,
+      "sill": true,
+      "sillDepth": 0.08,
+      "sillThickness": 0.03,
+      "shutters": "none"
+    },
+    "window_craftsmanb0004": {
+      "object": "node",
+      "id": "window_craftsmanb0004",
+      "type": "window",
+      "name": "Window",
+      "parentId": "wall_craftsmanb0002",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#f5f5f0",
+          "roughness": 0.5,
+          "metalness": 0.12,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "position": [
+        3.2,
+        1.6,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "floorThresholdVersion": 1,
+      "wallId": "wall_craftsmanb0002",
+      "width": 1.6,
+      "height": 1.4,
+      "constructionType": "framed",
+      "dimensionReference": "nominal",
+      "openingKind": "window",
+      "windowType": "fixed",
+      "operationState": 0,
+      "awningDirection": "up",
+      "casementStyle": "single",
+      "hingesSide": "left",
+      "openingShape": "rectangle",
+      "openingRadiusMode": "all",
+      "openingCornerRadii": [
+        0.15,
+        0.15,
+        0.15,
+        0.15
+      ],
+      "cornerRadius": 0.15,
+      "archHeight": 0.35,
+      "openingRevealRadius": 0.025,
+      "frameThickness": 0.05,
+      "columnRatios": [
+        1
+      ],
+      "rowRatios": [
+        0.5,
+        0.5
+      ],
+      "columnDividerThickness": 0.03,
+      "rowDividerThickness": 0.03,
+      "sill": true,
+      "sillDepth": 0.08,
+      "sillThickness": 0.03,
+      "shutters": "none"
+    },
+    "window_craftsmanb0005": {
+      "object": "node",
+      "id": "window_craftsmanb0005",
+      "type": "window",
+      "name": "Window",
+      "parentId": "wall_craftsmanb0002",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#f5f5f0",
+          "roughness": 0.5,
+          "metalness": 0.12,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "position": [
+        8.2,
+        1.6,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "floorThresholdVersion": 1,
+      "wallId": "wall_craftsmanb0002",
+      "width": 1.6,
+      "height": 1.4,
+      "constructionType": "framed",
+      "dimensionReference": "nominal",
+      "openingKind": "window",
+      "windowType": "fixed",
+      "operationState": 0,
+      "awningDirection": "up",
+      "casementStyle": "single",
+      "hingesSide": "left",
+      "openingShape": "rectangle",
+      "openingRadiusMode": "all",
+      "openingCornerRadii": [
+        0.15,
+        0.15,
+        0.15,
+        0.15
+      ],
+      "cornerRadius": 0.15,
+      "archHeight": 0.35,
+      "openingRevealRadius": 0.025,
+      "frameThickness": 0.05,
+      "columnRatios": [
+        1
+      ],
+      "rowRatios": [
+        0.5,
+        0.5
+      ],
+      "columnDividerThickness": 0.03,
+      "rowDividerThickness": 0.03,
+      "sill": true,
+      "sillDepth": 0.08,
+      "sillThickness": 0.03,
+      "shutters": "none"
+    },
+    "window_craftsmanb0006": {
+      "object": "node",
+      "id": "window_craftsmanb0006",
+      "type": "window",
+      "name": "Window",
+      "parentId": "wall_craftsmanb0004",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#f5f5f0",
+          "roughness": 0.5,
+          "metalness": 0.12,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "position": [
+        3.2,
+        1.6,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "floorThresholdVersion": 1,
+      "wallId": "wall_craftsmanb0004",
+      "width": 1.6,
+      "height": 1.4,
+      "constructionType": "framed",
+      "dimensionReference": "nominal",
+      "openingKind": "window",
+      "windowType": "fixed",
+      "operationState": 0,
+      "awningDirection": "up",
+      "casementStyle": "single",
+      "hingesSide": "left",
+      "openingShape": "rectangle",
+      "openingRadiusMode": "all",
+      "openingCornerRadii": [
+        0.15,
+        0.15,
+        0.15,
+        0.15
+      ],
+      "cornerRadius": 0.15,
+      "archHeight": 0.35,
+      "openingRevealRadius": 0.025,
+      "frameThickness": 0.05,
+      "columnRatios": [
+        1
+      ],
+      "rowRatios": [
+        0.5,
+        0.5
+      ],
+      "columnDividerThickness": 0.03,
+      "rowDividerThickness": 0.03,
+      "sill": true,
+      "sillDepth": 0.08,
+      "sillThickness": 0.03,
+      "shutters": "none"
+    },
+    "window_craftsmanb0007": {
+      "object": "node",
+      "id": "window_craftsmanb0007",
+      "type": "window",
+      "name": "Window",
+      "parentId": "wall_craftsmanb0004",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#f5f5f0",
+          "roughness": 0.5,
+          "metalness": 0.12,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "position": [
+        8.2,
+        1.6,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "floorThresholdVersion": 1,
+      "wallId": "wall_craftsmanb0004",
+      "width": 1.6,
+      "height": 1.4,
+      "constructionType": "framed",
+      "dimensionReference": "nominal",
+      "openingKind": "window",
+      "windowType": "fixed",
+      "operationState": 0,
+      "awningDirection": "up",
+      "casementStyle": "single",
+      "hingesSide": "left",
+      "openingShape": "rectangle",
+      "openingRadiusMode": "all",
+      "openingCornerRadii": [
+        0.15,
+        0.15,
+        0.15,
+        0.15
+      ],
+      "cornerRadius": 0.15,
+      "archHeight": 0.35,
+      "openingRevealRadius": 0.025,
+      "frameThickness": 0.05,
+      "columnRatios": [
+        1
+      ],
+      "rowRatios": [
+        0.5,
+        0.5
+      ],
+      "columnDividerThickness": 0.03,
+      "rowDividerThickness": 0.03,
+      "sill": true,
+      "sillDepth": 0.08,
+      "sillThickness": 0.03,
+      "shutters": "none"
+    },
+    "column_craftsmanb0001": {
+      "object": "node",
+      "id": "column_craftsmanb0001",
+      "type": "column",
+      "name": "Craftsman Stone Pier",
+      "parentId": "level_craftsmanb0001",
+      "visible": true,
+      "metadata": {},
+      "children": [],
+      "position": [
+        -6,
+        0,
+        -7.4
+      ],
+      "rotation": 0,
+      "style": "plain",
+      "crossSection": "square",
+      "height": 1,
+      "radius": 0.12,
+      "width": 0.44,
+      "depth": 0.44,
+      "edgeSoftness": 0.025,
+      "baseHeight": 0.18,
+      "capitalHeight": 0.18,
+      "shaftProfile": "straight",
+      "shaftTaper": 0,
+      "shaftBulge": 0,
+      "shaftStartScale": 0.72,
+      "shaftEndScale": 0.72,
+      "shaftSegmentCount": 24,
+      "shaftTwistStep": 0,
+      "shaftCornerRadius": 0.035,
+      "shaftDetail": "none",
+      "baseStyle": "round-rings",
+      "baseWidthScale": 1.24,
+      "baseDepthScale": 1.24,
+      "baseTierCount": 3,
+      "baseStepSpread": 0.42,
+      "basePlinthHeightRatio": 0.44,
+      "baseRoundBandScale": 0.92,
+      "baseNeckScale": 0.72,
+      "baseRoundBandCount": 3,
+      "baseRibCount": 0,
+      "baseCarvingLevel": 0,
+      "basePanelInset": 0.02,
+      "capitalStyle": "simple",
+      "capitalWidthScale": 1.46,
+      "capitalDepthScale": 1.46,
+      "capitalTierCount": 3,
+      "capitalStepSpread": 0.42,
+      "capitalBandCount": 2,
+      "voluteSize": 0.08,
+      "voluteCount": 4,
+      "leafCount": 18,
+      "leafRows": 2,
+      "bracketDepth": 0.35,
+      "bracketTierCount": 3,
+      "pendantCount": 0,
+      "capitalCarvingLevel": 0,
+      "ringCount": 0,
+      "ringPlacement": "ends",
+      "ringThickness": 0.055,
+      "ringSpread": 0.16,
+      "fluteCount": 0,
+      "fluteDepth": 0.02,
+      "fluteWidth": 0.02,
+      "spiralTwist": 0,
+      "spiralRibCount": 0,
+      "panelCount": 0,
+      "panelInsetDepth": 0.02,
+      "panelShape": "rectangle",
+      "latheRingCount": 0,
+      "latheRingSpacing": "ends",
+      "carvingLevel": 0,
+      "carvingPlacement": "capital",
+      "lowerBandEnabled": false,
+      "lowerBandHeight": 0.24,
+      "lowerBandCarvingLevel": 0,
+      "dentilCount": 0,
+      "beadCount": 0,
+      "supportStyle": "vertical",
+      "braceWidth": 0.16,
+      "braceDepth": 0.16,
+      "braceBottomSpread": 1.2,
+      "braceTopSpread": 0.12,
+      "bracePlateEnabled": true,
+      "material": {
+        "properties": {
+          "color": "#78716c",
+          "roughness": 0.78,
+          "metalness": 0.04,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      }
+    },
+    "column_craftsmanb0002": {
+      "object": "node",
+      "id": "column_craftsmanb0002",
+      "type": "column",
+      "name": "Craftsman Porch Post",
+      "parentId": "level_craftsmanb0001",
+      "visible": true,
+      "metadata": {},
+      "children": [],
+      "position": [
+        -6,
+        1,
+        -7.4
+      ],
+      "rotation": 0,
+      "style": "plain",
+      "crossSection": "square",
+      "height": 1.8,
+      "radius": 0.12,
+      "width": 0.24,
+      "depth": 0.24,
+      "edgeSoftness": 0.025,
+      "baseHeight": 0.18,
+      "capitalHeight": 0.18,
+      "shaftProfile": "straight",
+      "shaftTaper": 0,
+      "shaftBulge": 0,
+      "shaftStartScale": 0.72,
+      "shaftEndScale": 0.72,
+      "shaftSegmentCount": 24,
+      "shaftTwistStep": 0,
+      "shaftCornerRadius": 0.035,
+      "shaftDetail": "none",
+      "baseStyle": "round-rings",
+      "baseWidthScale": 1.24,
+      "baseDepthScale": 1.24,
+      "baseTierCount": 3,
+      "baseStepSpread": 0.42,
+      "basePlinthHeightRatio": 0.44,
+      "baseRoundBandScale": 0.92,
+      "baseNeckScale": 0.72,
+      "baseRoundBandCount": 3,
+      "baseRibCount": 0,
+      "baseCarvingLevel": 0,
+      "basePanelInset": 0.02,
+      "capitalStyle": "simple",
+      "capitalWidthScale": 1.46,
+      "capitalDepthScale": 1.46,
+      "capitalTierCount": 3,
+      "capitalStepSpread": 0.42,
+      "capitalBandCount": 2,
+      "voluteSize": 0.08,
+      "voluteCount": 4,
+      "leafCount": 18,
+      "leafRows": 2,
+      "bracketDepth": 0.35,
+      "bracketTierCount": 3,
+      "pendantCount": 0,
+      "capitalCarvingLevel": 0,
+      "ringCount": 0,
+      "ringPlacement": "ends",
+      "ringThickness": 0.055,
+      "ringSpread": 0.16,
+      "fluteCount": 0,
+      "fluteDepth": 0.02,
+      "fluteWidth": 0.02,
+      "spiralTwist": 0,
+      "spiralRibCount": 0,
+      "panelCount": 0,
+      "panelInsetDepth": 0.02,
+      "panelShape": "rectangle",
+      "latheRingCount": 0,
+      "latheRingSpacing": "ends",
+      "carvingLevel": 0,
+      "carvingPlacement": "capital",
+      "lowerBandEnabled": false,
+      "lowerBandHeight": 0.24,
+      "lowerBandCarvingLevel": 0,
+      "dentilCount": 0,
+      "beadCount": 0,
+      "supportStyle": "vertical",
+      "braceWidth": 0.16,
+      "braceDepth": 0.16,
+      "braceBottomSpread": 1.2,
+      "braceTopSpread": 0.12,
+      "bracePlateEnabled": true,
+      "material": {
+        "properties": {
+          "color": "#f5f5f0",
+          "roughness": 0.78,
+          "metalness": 0.04,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      }
+    },
+    "column_craftsmanb0003": {
+      "object": "node",
+      "id": "column_craftsmanb0003",
+      "type": "column",
+      "name": "Craftsman Stone Pier",
+      "parentId": "level_craftsmanb0001",
+      "visible": true,
+      "metadata": {},
+      "children": [],
+      "position": [
+        -2.2,
+        0,
+        -7.4
+      ],
+      "rotation": 0,
+      "style": "plain",
+      "crossSection": "square",
+      "height": 1,
+      "radius": 0.12,
+      "width": 0.44,
+      "depth": 0.44,
+      "edgeSoftness": 0.025,
+      "baseHeight": 0.18,
+      "capitalHeight": 0.18,
+      "shaftProfile": "straight",
+      "shaftTaper": 0,
+      "shaftBulge": 0,
+      "shaftStartScale": 0.72,
+      "shaftEndScale": 0.72,
+      "shaftSegmentCount": 24,
+      "shaftTwistStep": 0,
+      "shaftCornerRadius": 0.035,
+      "shaftDetail": "none",
+      "baseStyle": "round-rings",
+      "baseWidthScale": 1.24,
+      "baseDepthScale": 1.24,
+      "baseTierCount": 3,
+      "baseStepSpread": 0.42,
+      "basePlinthHeightRatio": 0.44,
+      "baseRoundBandScale": 0.92,
+      "baseNeckScale": 0.72,
+      "baseRoundBandCount": 3,
+      "baseRibCount": 0,
+      "baseCarvingLevel": 0,
+      "basePanelInset": 0.02,
+      "capitalStyle": "simple",
+      "capitalWidthScale": 1.46,
+      "capitalDepthScale": 1.46,
+      "capitalTierCount": 3,
+      "capitalStepSpread": 0.42,
+      "capitalBandCount": 2,
+      "voluteSize": 0.08,
+      "voluteCount": 4,
+      "leafCount": 18,
+      "leafRows": 2,
+      "bracketDepth": 0.35,
+      "bracketTierCount": 3,
+      "pendantCount": 0,
+      "capitalCarvingLevel": 0,
+      "ringCount": 0,
+      "ringPlacement": "ends",
+      "ringThickness": 0.055,
+      "ringSpread": 0.16,
+      "fluteCount": 0,
+      "fluteDepth": 0.02,
+      "fluteWidth": 0.02,
+      "spiralTwist": 0,
+      "spiralRibCount": 0,
+      "panelCount": 0,
+      "panelInsetDepth": 0.02,
+      "panelShape": "rectangle",
+      "latheRingCount": 0,
+      "latheRingSpacing": "ends",
+      "carvingLevel": 0,
+      "carvingPlacement": "capital",
+      "lowerBandEnabled": false,
+      "lowerBandHeight": 0.24,
+      "lowerBandCarvingLevel": 0,
+      "dentilCount": 0,
+      "beadCount": 0,
+      "supportStyle": "vertical",
+      "braceWidth": 0.16,
+      "braceDepth": 0.16,
+      "braceBottomSpread": 1.2,
+      "braceTopSpread": 0.12,
+      "bracePlateEnabled": true,
+      "material": {
+        "properties": {
+          "color": "#78716c",
+          "roughness": 0.78,
+          "metalness": 0.04,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      }
+    },
+    "column_craftsmanb0004": {
+      "object": "node",
+      "id": "column_craftsmanb0004",
+      "type": "column",
+      "name": "Craftsman Porch Post",
+      "parentId": "level_craftsmanb0001",
+      "visible": true,
+      "metadata": {},
+      "children": [],
+      "position": [
+        -2.2,
+        1,
+        -7.4
+      ],
+      "rotation": 0,
+      "style": "plain",
+      "crossSection": "square",
+      "height": 1.8,
+      "radius": 0.12,
+      "width": 0.24,
+      "depth": 0.24,
+      "edgeSoftness": 0.025,
+      "baseHeight": 0.18,
+      "capitalHeight": 0.18,
+      "shaftProfile": "straight",
+      "shaftTaper": 0,
+      "shaftBulge": 0,
+      "shaftStartScale": 0.72,
+      "shaftEndScale": 0.72,
+      "shaftSegmentCount": 24,
+      "shaftTwistStep": 0,
+      "shaftCornerRadius": 0.035,
+      "shaftDetail": "none",
+      "baseStyle": "round-rings",
+      "baseWidthScale": 1.24,
+      "baseDepthScale": 1.24,
+      "baseTierCount": 3,
+      "baseStepSpread": 0.42,
+      "basePlinthHeightRatio": 0.44,
+      "baseRoundBandScale": 0.92,
+      "baseNeckScale": 0.72,
+      "baseRoundBandCount": 3,
+      "baseRibCount": 0,
+      "baseCarvingLevel": 0,
+      "basePanelInset": 0.02,
+      "capitalStyle": "simple",
+      "capitalWidthScale": 1.46,
+      "capitalDepthScale": 1.46,
+      "capitalTierCount": 3,
+      "capitalStepSpread": 0.42,
+      "capitalBandCount": 2,
+      "voluteSize": 0.08,
+      "voluteCount": 4,
+      "leafCount": 18,
+      "leafRows": 2,
+      "bracketDepth": 0.35,
+      "bracketTierCount": 3,
+      "pendantCount": 0,
+      "capitalCarvingLevel": 0,
+      "ringCount": 0,
+      "ringPlacement": "ends",
+      "ringThickness": 0.055,
+      "ringSpread": 0.16,
+      "fluteCount": 0,
+      "fluteDepth": 0.02,
+      "fluteWidth": 0.02,
+      "spiralTwist": 0,
+      "spiralRibCount": 0,
+      "panelCount": 0,
+      "panelInsetDepth": 0.02,
+      "panelShape": "rectangle",
+      "latheRingCount": 0,
+      "latheRingSpacing": "ends",
+      "carvingLevel": 0,
+      "carvingPlacement": "capital",
+      "lowerBandEnabled": false,
+      "lowerBandHeight": 0.24,
+      "lowerBandCarvingLevel": 0,
+      "dentilCount": 0,
+      "beadCount": 0,
+      "supportStyle": "vertical",
+      "braceWidth": 0.16,
+      "braceDepth": 0.16,
+      "braceBottomSpread": 1.2,
+      "braceTopSpread": 0.12,
+      "bracePlateEnabled": true,
+      "material": {
+        "properties": {
+          "color": "#f5f5f0",
+          "roughness": 0.78,
+          "metalness": 0.04,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      }
+    },
+    "column_craftsmanb0005": {
+      "object": "node",
+      "id": "column_craftsmanb0005",
+      "type": "column",
+      "name": "Craftsman Stone Pier",
+      "parentId": "level_craftsmanb0001",
+      "visible": true,
+      "metadata": {},
+      "children": [],
+      "position": [
+        2.2,
+        0,
+        -7.4
+      ],
+      "rotation": 0,
+      "style": "plain",
+      "crossSection": "square",
+      "height": 1,
+      "radius": 0.12,
+      "width": 0.44,
+      "depth": 0.44,
+      "edgeSoftness": 0.025,
+      "baseHeight": 0.18,
+      "capitalHeight": 0.18,
+      "shaftProfile": "straight",
+      "shaftTaper": 0,
+      "shaftBulge": 0,
+      "shaftStartScale": 0.72,
+      "shaftEndScale": 0.72,
+      "shaftSegmentCount": 24,
+      "shaftTwistStep": 0,
+      "shaftCornerRadius": 0.035,
+      "shaftDetail": "none",
+      "baseStyle": "round-rings",
+      "baseWidthScale": 1.24,
+      "baseDepthScale": 1.24,
+      "baseTierCount": 3,
+      "baseStepSpread": 0.42,
+      "basePlinthHeightRatio": 0.44,
+      "baseRoundBandScale": 0.92,
+      "baseNeckScale": 0.72,
+      "baseRoundBandCount": 3,
+      "baseRibCount": 0,
+      "baseCarvingLevel": 0,
+      "basePanelInset": 0.02,
+      "capitalStyle": "simple",
+      "capitalWidthScale": 1.46,
+      "capitalDepthScale": 1.46,
+      "capitalTierCount": 3,
+      "capitalStepSpread": 0.42,
+      "capitalBandCount": 2,
+      "voluteSize": 0.08,
+      "voluteCount": 4,
+      "leafCount": 18,
+      "leafRows": 2,
+      "bracketDepth": 0.35,
+      "bracketTierCount": 3,
+      "pendantCount": 0,
+      "capitalCarvingLevel": 0,
+      "ringCount": 0,
+      "ringPlacement": "ends",
+      "ringThickness": 0.055,
+      "ringSpread": 0.16,
+      "fluteCount": 0,
+      "fluteDepth": 0.02,
+      "fluteWidth": 0.02,
+      "spiralTwist": 0,
+      "spiralRibCount": 0,
+      "panelCount": 0,
+      "panelInsetDepth": 0.02,
+      "panelShape": "rectangle",
+      "latheRingCount": 0,
+      "latheRingSpacing": "ends",
+      "carvingLevel": 0,
+      "carvingPlacement": "capital",
+      "lowerBandEnabled": false,
+      "lowerBandHeight": 0.24,
+      "lowerBandCarvingLevel": 0,
+      "dentilCount": 0,
+      "beadCount": 0,
+      "supportStyle": "vertical",
+      "braceWidth": 0.16,
+      "braceDepth": 0.16,
+      "braceBottomSpread": 1.2,
+      "braceTopSpread": 0.12,
+      "bracePlateEnabled": true,
+      "material": {
+        "properties": {
+          "color": "#78716c",
+          "roughness": 0.78,
+          "metalness": 0.04,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      }
+    },
+    "column_craftsmanb0006": {
+      "object": "node",
+      "id": "column_craftsmanb0006",
+      "type": "column",
+      "name": "Craftsman Porch Post",
+      "parentId": "level_craftsmanb0001",
+      "visible": true,
+      "metadata": {},
+      "children": [],
+      "position": [
+        2.2,
+        1,
+        -7.4
+      ],
+      "rotation": 0,
+      "style": "plain",
+      "crossSection": "square",
+      "height": 1.8,
+      "radius": 0.12,
+      "width": 0.24,
+      "depth": 0.24,
+      "edgeSoftness": 0.025,
+      "baseHeight": 0.18,
+      "capitalHeight": 0.18,
+      "shaftProfile": "straight",
+      "shaftTaper": 0,
+      "shaftBulge": 0,
+      "shaftStartScale": 0.72,
+      "shaftEndScale": 0.72,
+      "shaftSegmentCount": 24,
+      "shaftTwistStep": 0,
+      "shaftCornerRadius": 0.035,
+      "shaftDetail": "none",
+      "baseStyle": "round-rings",
+      "baseWidthScale": 1.24,
+      "baseDepthScale": 1.24,
+      "baseTierCount": 3,
+      "baseStepSpread": 0.42,
+      "basePlinthHeightRatio": 0.44,
+      "baseRoundBandScale": 0.92,
+      "baseNeckScale": 0.72,
+      "baseRoundBandCount": 3,
+      "baseRibCount": 0,
+      "baseCarvingLevel": 0,
+      "basePanelInset": 0.02,
+      "capitalStyle": "simple",
+      "capitalWidthScale": 1.46,
+      "capitalDepthScale": 1.46,
+      "capitalTierCount": 3,
+      "capitalStepSpread": 0.42,
+      "capitalBandCount": 2,
+      "voluteSize": 0.08,
+      "voluteCount": 4,
+      "leafCount": 18,
+      "leafRows": 2,
+      "bracketDepth": 0.35,
+      "bracketTierCount": 3,
+      "pendantCount": 0,
+      "capitalCarvingLevel": 0,
+      "ringCount": 0,
+      "ringPlacement": "ends",
+      "ringThickness": 0.055,
+      "ringSpread": 0.16,
+      "fluteCount": 0,
+      "fluteDepth": 0.02,
+      "fluteWidth": 0.02,
+      "spiralTwist": 0,
+      "spiralRibCount": 0,
+      "panelCount": 0,
+      "panelInsetDepth": 0.02,
+      "panelShape": "rectangle",
+      "latheRingCount": 0,
+      "latheRingSpacing": "ends",
+      "carvingLevel": 0,
+      "carvingPlacement": "capital",
+      "lowerBandEnabled": false,
+      "lowerBandHeight": 0.24,
+      "lowerBandCarvingLevel": 0,
+      "dentilCount": 0,
+      "beadCount": 0,
+      "supportStyle": "vertical",
+      "braceWidth": 0.16,
+      "braceDepth": 0.16,
+      "braceBottomSpread": 1.2,
+      "braceTopSpread": 0.12,
+      "bracePlateEnabled": true,
+      "material": {
+        "properties": {
+          "color": "#f5f5f0",
+          "roughness": 0.78,
+          "metalness": 0.04,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      }
+    },
+    "column_craftsmanb0007": {
+      "object": "node",
+      "id": "column_craftsmanb0007",
+      "type": "column",
+      "name": "Craftsman Stone Pier",
+      "parentId": "level_craftsmanb0001",
+      "visible": true,
+      "metadata": {},
+      "children": [],
+      "position": [
+        6,
+        0,
+        -7.4
+      ],
+      "rotation": 0,
+      "style": "plain",
+      "crossSection": "square",
+      "height": 1,
+      "radius": 0.12,
+      "width": 0.44,
+      "depth": 0.44,
+      "edgeSoftness": 0.025,
+      "baseHeight": 0.18,
+      "capitalHeight": 0.18,
+      "shaftProfile": "straight",
+      "shaftTaper": 0,
+      "shaftBulge": 0,
+      "shaftStartScale": 0.72,
+      "shaftEndScale": 0.72,
+      "shaftSegmentCount": 24,
+      "shaftTwistStep": 0,
+      "shaftCornerRadius": 0.035,
+      "shaftDetail": "none",
+      "baseStyle": "round-rings",
+      "baseWidthScale": 1.24,
+      "baseDepthScale": 1.24,
+      "baseTierCount": 3,
+      "baseStepSpread": 0.42,
+      "basePlinthHeightRatio": 0.44,
+      "baseRoundBandScale": 0.92,
+      "baseNeckScale": 0.72,
+      "baseRoundBandCount": 3,
+      "baseRibCount": 0,
+      "baseCarvingLevel": 0,
+      "basePanelInset": 0.02,
+      "capitalStyle": "simple",
+      "capitalWidthScale": 1.46,
+      "capitalDepthScale": 1.46,
+      "capitalTierCount": 3,
+      "capitalStepSpread": 0.42,
+      "capitalBandCount": 2,
+      "voluteSize": 0.08,
+      "voluteCount": 4,
+      "leafCount": 18,
+      "leafRows": 2,
+      "bracketDepth": 0.35,
+      "bracketTierCount": 3,
+      "pendantCount": 0,
+      "capitalCarvingLevel": 0,
+      "ringCount": 0,
+      "ringPlacement": "ends",
+      "ringThickness": 0.055,
+      "ringSpread": 0.16,
+      "fluteCount": 0,
+      "fluteDepth": 0.02,
+      "fluteWidth": 0.02,
+      "spiralTwist": 0,
+      "spiralRibCount": 0,
+      "panelCount": 0,
+      "panelInsetDepth": 0.02,
+      "panelShape": "rectangle",
+      "latheRingCount": 0,
+      "latheRingSpacing": "ends",
+      "carvingLevel": 0,
+      "carvingPlacement": "capital",
+      "lowerBandEnabled": false,
+      "lowerBandHeight": 0.24,
+      "lowerBandCarvingLevel": 0,
+      "dentilCount": 0,
+      "beadCount": 0,
+      "supportStyle": "vertical",
+      "braceWidth": 0.16,
+      "braceDepth": 0.16,
+      "braceBottomSpread": 1.2,
+      "braceTopSpread": 0.12,
+      "bracePlateEnabled": true,
+      "material": {
+        "properties": {
+          "color": "#78716c",
+          "roughness": 0.78,
+          "metalness": 0.04,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      }
+    },
+    "column_craftsmanb0008": {
+      "object": "node",
+      "id": "column_craftsmanb0008",
+      "type": "column",
+      "name": "Craftsman Porch Post",
+      "parentId": "level_craftsmanb0001",
+      "visible": true,
+      "metadata": {},
+      "children": [],
+      "position": [
+        6,
+        1,
+        -7.4
+      ],
+      "rotation": 0,
+      "style": "plain",
+      "crossSection": "square",
+      "height": 1.8,
+      "radius": 0.12,
+      "width": 0.24,
+      "depth": 0.24,
+      "edgeSoftness": 0.025,
+      "baseHeight": 0.18,
+      "capitalHeight": 0.18,
+      "shaftProfile": "straight",
+      "shaftTaper": 0,
+      "shaftBulge": 0,
+      "shaftStartScale": 0.72,
+      "shaftEndScale": 0.72,
+      "shaftSegmentCount": 24,
+      "shaftTwistStep": 0,
+      "shaftCornerRadius": 0.035,
+      "shaftDetail": "none",
+      "baseStyle": "round-rings",
+      "baseWidthScale": 1.24,
+      "baseDepthScale": 1.24,
+      "baseTierCount": 3,
+      "baseStepSpread": 0.42,
+      "basePlinthHeightRatio": 0.44,
+      "baseRoundBandScale": 0.92,
+      "baseNeckScale": 0.72,
+      "baseRoundBandCount": 3,
+      "baseRibCount": 0,
+      "baseCarvingLevel": 0,
+      "basePanelInset": 0.02,
+      "capitalStyle": "simple",
+      "capitalWidthScale": 1.46,
+      "capitalDepthScale": 1.46,
+      "capitalTierCount": 3,
+      "capitalStepSpread": 0.42,
+      "capitalBandCount": 2,
+      "voluteSize": 0.08,
+      "voluteCount": 4,
+      "leafCount": 18,
+      "leafRows": 2,
+      "bracketDepth": 0.35,
+      "bracketTierCount": 3,
+      "pendantCount": 0,
+      "capitalCarvingLevel": 0,
+      "ringCount": 0,
+      "ringPlacement": "ends",
+      "ringThickness": 0.055,
+      "ringSpread": 0.16,
+      "fluteCount": 0,
+      "fluteDepth": 0.02,
+      "fluteWidth": 0.02,
+      "spiralTwist": 0,
+      "spiralRibCount": 0,
+      "panelCount": 0,
+      "panelInsetDepth": 0.02,
+      "panelShape": "rectangle",
+      "latheRingCount": 0,
+      "latheRingSpacing": "ends",
+      "carvingLevel": 0,
+      "carvingPlacement": "capital",
+      "lowerBandEnabled": false,
+      "lowerBandHeight": 0.24,
+      "lowerBandCarvingLevel": 0,
+      "dentilCount": 0,
+      "beadCount": 0,
+      "supportStyle": "vertical",
+      "braceWidth": 0.16,
+      "braceDepth": 0.16,
+      "braceBottomSpread": 1.2,
+      "braceTopSpread": 0.12,
+      "bracePlateEnabled": true,
+      "material": {
+        "properties": {
+          "color": "#f5f5f0",
+          "roughness": 0.78,
+          "metalness": 0.04,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      }
+    },
+    "zone_craftsmanb0001": {
+      "object": "node",
+      "id": "zone_craftsmanb0001",
+      "type": "zone",
+      "name": "Living & Dining Room",
+      "parentId": "level_craftsmanb0001",
+      "visible": true,
+      "metadata": {},
+      "polygon": [
+        [
+          -6.5,
+          -5
+        ],
+        [
+          -0.5,
+          -5
+        ],
+        [
+          -0.5,
+          0.8
+        ],
+        [
+          -6.5,
+          0.8
+        ]
+      ],
+      "holes": [],
+      "autoFromWalls": false,
+      "boundaryWallIds": [],
+      "boundarySeparatorIds": [],
+      "spaceRole": "generic",
+      "roomNumber": "",
+      "enclosureStatus": "auto",
+      "floorFinish": "",
+      "wallFinish": "",
+      "ceilingFinish": "",
+      "ceilingHeight": 2.8,
+      "occupancy": "",
+      "clearDimensionPolicy": "none",
+      "color": "#38bdf8"
+    },
+    "zone_craftsmanb0002": {
+      "object": "node",
+      "id": "zone_craftsmanb0002",
+      "type": "zone",
+      "name": "Kitchen & Mudroom",
+      "parentId": "level_craftsmanb0001",
+      "visible": true,
+      "metadata": {},
+      "polygon": [
+        [
+          -6.5,
+          0.8
+        ],
+        [
+          -0.5,
+          0.8
+        ],
+        [
+          -0.5,
+          6.5
+        ],
+        [
+          -6.5,
+          6.5
+        ]
+      ],
+      "holes": [],
+      "autoFromWalls": false,
+      "boundaryWallIds": [],
+      "boundarySeparatorIds": [],
+      "spaceRole": "generic",
+      "roomNumber": "",
+      "enclosureStatus": "auto",
+      "floorFinish": "",
+      "wallFinish": "",
+      "ceilingFinish": "",
+      "ceilingHeight": 2.8,
+      "occupancy": "",
+      "clearDimensionPolicy": "none",
+      "color": "#34d399"
+    },
+    "zone_craftsmanb0003": {
+      "object": "node",
+      "id": "zone_craftsmanb0003",
+      "type": "zone",
+      "name": "Front Study / Bed 3",
+      "parentId": "level_craftsmanb0001",
+      "visible": true,
+      "metadata": {},
+      "polygon": [
+        [
+          -0.5,
+          -5
+        ],
+        [
+          6.5,
+          -5
+        ],
+        [
+          6.5,
+          -1.2
+        ],
+        [
+          -0.5,
+          -1.2
+        ]
+      ],
+      "holes": [],
+      "autoFromWalls": false,
+      "boundaryWallIds": [],
+      "boundarySeparatorIds": [],
+      "spaceRole": "generic",
+      "roomNumber": "",
+      "enclosureStatus": "auto",
+      "floorFinish": "",
+      "wallFinish": "",
+      "ceilingFinish": "",
+      "ceilingHeight": 2.8,
+      "occupancy": "",
+      "clearDimensionPolicy": "none",
+      "color": "#a78bfa"
+    },
+    "zone_craftsmanb0004": {
+      "object": "node",
+      "id": "zone_craftsmanb0004",
+      "type": "zone",
+      "name": "Bedroom 2 & Bath",
+      "parentId": "level_craftsmanb0001",
+      "visible": true,
+      "metadata": {},
+      "polygon": [
+        [
+          -0.5,
+          -1.2
+        ],
+        [
+          6.5,
+          -1.2
+        ],
+        [
+          6.5,
+          1.5
+        ],
+        [
+          -0.5,
+          1.5
+        ]
+      ],
+      "holes": [],
+      "autoFromWalls": false,
+      "boundaryWallIds": [],
+      "boundarySeparatorIds": [],
+      "spaceRole": "generic",
+      "roomNumber": "",
+      "enclosureStatus": "auto",
+      "floorFinish": "",
+      "wallFinish": "",
+      "ceilingFinish": "",
+      "ceilingHeight": 2.8,
+      "occupancy": "",
+      "clearDimensionPolicy": "none",
+      "color": "#c084fc"
+    },
+    "zone_craftsmanb0005": {
+      "object": "node",
+      "id": "zone_craftsmanb0005",
+      "type": "zone",
+      "name": "Primary Bedroom",
+      "parentId": "level_craftsmanb0001",
+      "visible": true,
+      "metadata": {},
+      "polygon": [
+        [
+          -0.5,
+          1.5
+        ],
+        [
+          6.5,
+          1.5
+        ],
+        [
+          6.5,
+          6.5
+        ],
+        [
+          -0.5,
+          6.5
+        ]
+      ],
+      "holes": [],
+      "autoFromWalls": false,
+      "boundaryWallIds": [],
+      "boundarySeparatorIds": [],
+      "spaceRole": "generic",
+      "roomNumber": "",
+      "enclosureStatus": "auto",
+      "floorFinish": "",
+      "wallFinish": "",
+      "ceilingFinish": "",
+      "ceilingHeight": 2.8,
+      "occupancy": "",
+      "clearDimensionPolicy": "none",
+      "color": "#818cf8"
+    },
+    "zone_craftsmanb0006": {
+      "object": "node",
+      "id": "zone_craftsmanb0006",
+      "type": "zone",
+      "name": "Front Porch",
+      "parentId": "level_craftsmanb0001",
+      "visible": true,
+      "metadata": {},
+      "polygon": [
+        [
+          -6.5,
+          -7.8
+        ],
+        [
+          6.5,
+          -7.8
+        ],
+        [
+          6.5,
+          -5
+        ],
+        [
+          -6.5,
+          -5
+        ]
+      ],
+      "holes": [],
+      "autoFromWalls": false,
+      "boundaryWallIds": [],
+      "boundarySeparatorIds": [],
+      "spaceRole": "generic",
+      "roomNumber": "",
+      "enclosureStatus": "auto",
+      "floorFinish": "",
+      "wallFinish": "",
+      "ceilingFinish": "",
+      "ceilingHeight": 2.8,
+      "occupancy": "",
+      "clearDimensionPolicy": "none",
+      "color": "#f59e0b"
+    },
+    "roof_craftsmanb0001": {
+      "object": "node",
+      "id": "roof_craftsmanb0001",
+      "type": "roof",
+      "name": "Roof Assembly",
+      "parentId": "level_craftsmanb0002",
+      "visible": true,
+      "metadata": {},
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": 0,
+      "support": {
+        "kind": "level"
+      },
+      "children": [
+        "rseg_craftsmanb0001",
+        "rseg_craftsmanb0002"
+      ]
+    },
+    "rseg_craftsmanb0001": {
+      "object": "node",
+      "id": "rseg_craftsmanb0001",
+      "type": "roof-segment",
+      "name": "Main Craftsman Gable",
+      "parentId": "roof_craftsmanb0001",
+      "visible": true,
+      "metadata": {},
+      "topMaterial": {
+        "properties": {
+          "color": "#363b42",
+          "roughness": 0.72,
+          "metalness": 0.12,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "edgeMaterial": {
+        "properties": {
+          "color": "#f5f5f0",
+          "roughness": 0.65,
+          "metalness": 0.15,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "wallMaterial": {
+        "properties": {
+          "color": "#6c7c6b",
+          "roughness": 0.85,
+          "metalness": 0.02,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "position": [
+        0,
+        0,
+        0.75
+      ],
+      "rotation": 0,
+      "roofType": "gable",
+      "width": 13.6,
+      "depth": 12.1,
+      "trim": {
+        "left": 0,
+        "right": 0,
+        "front": 0,
+        "back": 0,
+        "frontLeft": 0,
+        "frontRight": 0,
+        "backLeft": 0,
+        "backRight": 0,
+        "frontLeftX": 0,
+        "frontLeftZ": 0,
+        "frontRightX": 0,
+        "frontRightZ": 0,
+        "backLeftX": 0,
+        "backLeftZ": 0,
+        "backRightX": 0,
+        "backRightZ": 0
+      },
+      "wallHeight": 0.3,
+      "pitch": 26,
+      "wallThickness": 0.1,
+      "deckThickness": 0.12,
+      "overhang": 0.65,
+      "shingleThickness": 0.06,
+      "managedByParent": false,
+      "wallShell": "auto",
+      "shedInsetEndPanels": false,
+      "gambrelLowerWidthRatio": 0.5,
+      "gambrelLowerHeightRatio": 0.6,
+      "mansardSteepWidthRatio": 0.15,
+      "mansardSteepHeightRatio": 0.7,
+      "dutchHipWidthRatio": 0.25,
+      "dutchHipHeightRatio": 0.5,
+      "dutchWaistLengthRatio": 0.98,
+      "dutchGabletRake": 0.48,
+      "dutchTopRakeThickness": 0.21,
+      "children": [
+        "chimney_craftsmanb0001"
+      ]
+    },
+    "rseg_craftsmanb0002": {
+      "object": "node",
+      "id": "rseg_craftsmanb0002",
+      "type": "roof-segment",
+      "name": "Front Porch Gable",
+      "parentId": "roof_craftsmanb0001",
+      "visible": true,
+      "metadata": {},
+      "topMaterial": {
+        "properties": {
+          "color": "#363b42",
+          "roughness": 0.72,
+          "metalness": 0.12,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "edgeMaterial": {
+        "properties": {
+          "color": "#f5f5f0",
+          "roughness": 0.65,
+          "metalness": 0.15,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "wallMaterial": {
+        "properties": {
+          "color": "#6c7c6b",
+          "roughness": 0.85,
+          "metalness": 0.02,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "position": [
+        0,
+        0,
+        -6.4
+      ],
+      "rotation": 0,
+      "roofType": "gable",
+      "width": 13.4,
+      "depth": 3.4,
+      "trim": {
+        "left": 0,
+        "right": 0,
+        "front": 0,
+        "back": 0,
+        "frontLeft": 0,
+        "frontRight": 0,
+        "backLeft": 0,
+        "backRight": 0,
+        "frontLeftX": 0,
+        "frontLeftZ": 0,
+        "frontRightX": 0,
+        "frontRightZ": 0,
+        "backLeftX": 0,
+        "backLeftZ": 0,
+        "backRightX": 0,
+        "backRightZ": 0
+      },
+      "wallHeight": 0.2,
+      "pitch": 22,
+      "wallThickness": 0.1,
+      "deckThickness": 0.12,
+      "overhang": 0.55,
+      "shingleThickness": 0.06,
+      "managedByParent": false,
+      "wallShell": "auto",
+      "shedInsetEndPanels": false,
+      "gambrelLowerWidthRatio": 0.5,
+      "gambrelLowerHeightRatio": 0.6,
+      "mansardSteepWidthRatio": 0.15,
+      "mansardSteepHeightRatio": 0.7,
+      "dutchHipWidthRatio": 0.25,
+      "dutchHipHeightRatio": 0.5,
+      "dutchWaistLengthRatio": 0.98,
+      "dutchGabletRake": 0.48,
+      "dutchTopRakeThickness": 0.21,
+      "children": []
+    },
+    "chimney_craftsmanb0001": {
+      "object": "node",
+      "id": "chimney_craftsmanb0001",
+      "type": "chimney",
+      "name": "Chimney",
+      "parentId": "rseg_craftsmanb0001",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#78716c",
+          "roughness": 0.9,
+          "metalness": 0.02,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "roofSegmentId": "rseg_craftsmanb0001",
+      "position": [
+        -5.2,
+        0,
+        -1.5
+      ],
+      "rotation": 0,
+      "bodyShape": "square",
+      "bodyHollowDepth": 0.6,
+      "bodyHollowMargin": 0.08,
+      "width": 1,
+      "depth": 0.75,
+      "heightAboveRidge": 0.95,
+      "cutoutOffset": 0,
+      "cornerBevel": 0,
+      "cap": true,
+      "capShape": "sloped",
+      "capOverhang": 0.04,
+      "capThickness": 0.08,
+      "flueCount": 1,
+      "flueShape": "round",
+      "flueHeight": 0.3,
+      "flueDiameter": 0.22,
+      "flueSpacing": 1,
+      "flueWallThickness": 0.02,
+      "shoulderStyle": "none",
+      "shoulderHeight": 0.5,
+      "shoulderExtent": 0.1,
+      "bandStyle": "none",
+      "bandHeight": 0.1,
+      "bandExtent": 0.04,
+      "bandOffset": 0.4,
+      "cricketStyle": "none",
+      "cricketLength": 0.6,
+      "cricketHeight": 0.4,
+      "cricketSide": "front",
+      "panelStyle": "none",
+      "panelDepth": 0.03,
+      "panelHeight": 0.8,
+      "panelOffsetTop": 0.15,
+      "panelMargin": 0.1
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "name": "@kruschdev/pascal-community-homes",
+  "version": "0.1.0",
+  "description": "Open-source collection of 12+ community-built, schema-verified 3D residential homes for Pascal Editor with parametric architectural blueprints, validation CLI, interactive gallery, and 1-click live editor import.",
+  "author": "Kevin Ruschman <kruschdev@users.noreply.github.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kruschdev/pascal-community-homes.git"
+  },
+  "homepage": "https://github.com/kruschdev/pascal-community-homes",
+  "bugs": {
+    "url": "https://github.com/kruschdev/pascal-community-homes/issues"
+  },
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./builder": "./src/builder.ts",
+    "./validator": "./src/validator.ts",
+    "./catalog": "./src/catalog.ts"
+  },
+  "bin": {
+    "pascal-homes": "./bin/pascal-homes.ts"
+  },
+  "scripts": {
+    "build:homes": "bun scripts/build-homes.ts",
+    "validate": "bun scripts/validate-homes.ts",
+    "push": "bun bin/pascal-homes.ts push",
+    "list": "bun bin/pascal-homes.ts list",
+    "render:thumbs": "bun scripts/render-thumbnails.ts",
+    "check-types": "tsc --noEmit",
+    "test": "bun test src",
+    "check": "bun run check-types && bun run build:homes && bun run validate && bun test"
+  },
+  "dependencies": {
+    "@pascal-app/core": "1.1.6",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.3.5",
+    "@types/node": "^22.19.12",
+    "typescript": "^5.9.3"
+  },
+  "keywords": [
+    "pascal",
+    "pascal-editor",
+    "architecture",
+    "3d-homes",
+    "floor-plans",
+    "residential",
+    "bim",
+    "aeco",
+    "community",
+    "open-source"
+  ]
+}

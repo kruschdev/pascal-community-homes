@@ -1,0 +1,2871 @@
+{
+  "rootNodeIds": [
+    "site_modernfarm0001"
+  ],
+  "nodes": {
+    "site_modernfarm0001": {
+      "object": "node",
+      "id": "site_modernfarm0001",
+      "type": "site",
+      "name": "Two-Story Modern Farmhouse Site",
+      "parentId": null,
+      "visible": true,
+      "metadata": {},
+      "polygon": {
+        "type": "polygon",
+        "points": [
+          [
+            -12,
+            -11
+          ],
+          [
+            12,
+            -11
+          ],
+          [
+            12,
+            11
+          ],
+          [
+            -12,
+            11
+          ]
+        ]
+      },
+      "children": [
+        "building_modernfarm0001"
+      ],
+      "camera": {
+        "mode": "perspective",
+        "position": [
+          25.2,
+          20.4,
+          -31.2
+        ],
+        "target": [
+          0,
+          1.4,
+          0
+        ]
+      }
+    },
+    "building_modernfarm0001": {
+      "object": "node",
+      "id": "building_modernfarm0001",
+      "type": "building",
+      "name": "Two-Story Modern Farmhouse",
+      "parentId": "site_modernfarm0001",
+      "visible": true,
+      "metadata": {},
+      "children": [
+        "level_modernfarm0001",
+        "level_modernfarm0002",
+        "level_modernfarm0003"
+      ],
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "camera": {
+        "mode": "perspective",
+        "position": [
+          25.2,
+          20.4,
+          -31.2
+        ],
+        "target": [
+          0,
+          1.4,
+          0
+        ]
+      }
+    },
+    "level_modernfarm0001": {
+      "object": "node",
+      "id": "level_modernfarm0001",
+      "type": "level",
+      "name": "Main floor",
+      "parentId": "building_modernfarm0001",
+      "visible": true,
+      "metadata": {},
+      "children": [
+        "slab_modernfarm0001",
+        "slab_modernfarm0002",
+        "slab_modernfarm0003",
+        "slab_modernfarm0004",
+        "wall_modernfarm0001",
+        "wall_modernfarm0002",
+        "wall_modernfarm0003",
+        "wall_modernfarm0004",
+        "wall_modernfarm0005",
+        "wall_modernfarm0006",
+        "column_modernfarm0001",
+        "column_modernfarm0002",
+        "column_modernfarm0003",
+        "column_modernfarm0004",
+        "stair_modernfarm0001",
+        "zone_modernfarm0001",
+        "zone_modernfarm0002"
+      ],
+      "level": 0,
+      "baseElevation": 0,
+      "height": 2.9
+    },
+    "level_modernfarm0002": {
+      "object": "node",
+      "id": "level_modernfarm0002",
+      "type": "level",
+      "name": "Floor 2",
+      "parentId": "building_modernfarm0001",
+      "visible": true,
+      "metadata": {},
+      "children": [
+        "slab_modernfarm0005",
+        "wall_modernfarm0007",
+        "wall_modernfarm0008",
+        "wall_modernfarm0009",
+        "wall_modernfarm0010",
+        "wall_modernfarm0011",
+        "wall_modernfarm0012",
+        "zone_modernfarm0003",
+        "zone_modernfarm0004",
+        "zone_modernfarm0005",
+        "roof_modernfarm0001"
+      ],
+      "level": 1,
+      "baseElevation": 0,
+      "height": 2.75
+    },
+    "level_modernfarm0003": {
+      "object": "node",
+      "id": "level_modernfarm0003",
+      "type": "level",
+      "name": "Roof",
+      "parentId": "building_modernfarm0001",
+      "visible": true,
+      "metadata": {},
+      "children": [
+        "roof_modernfarm0002"
+      ],
+      "level": 2,
+      "baseElevation": 0,
+      "height": 2.6
+    },
+    "slab_modernfarm0001": {
+      "object": "node",
+      "id": "slab_modernfarm0001",
+      "type": "slab",
+      "name": "Farmhouse Lawn",
+      "parentId": "level_modernfarm0001",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#6b8e55",
+          "roughness": 0.8,
+          "metalness": 0.02,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "polygon": [
+        [
+          -12,
+          -11
+        ],
+        [
+          12,
+          -11
+        ],
+        [
+          12,
+          11
+        ],
+        [
+          -12,
+          11
+        ]
+      ],
+      "holes": [],
+      "holeMetadata": [],
+      "elevation": 0,
+      "thickness": 0.04,
+      "recessed": false,
+      "autoFromWalls": false
+    },
+    "slab_modernfarm0002": {
+      "object": "node",
+      "id": "slab_modernfarm0002",
+      "type": "slab",
+      "name": "Gravel Driveway",
+      "parentId": "level_modernfarm0001",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#9ca3af",
+          "roughness": 0.8,
+          "metalness": 0.02,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "polygon": [
+        [
+          3.5,
+          -10.5
+        ],
+        [
+          10,
+          -10.5
+        ],
+        [
+          10,
+          -4.5
+        ],
+        [
+          3.5,
+          -4.5
+        ]
+      ],
+      "holes": [],
+      "holeMetadata": [],
+      "elevation": 0.02,
+      "thickness": 0.05,
+      "recessed": false,
+      "autoFromWalls": false
+    },
+    "slab_modernfarm0003": {
+      "object": "node",
+      "id": "slab_modernfarm0003",
+      "type": "slab",
+      "name": "Main Floor Slab",
+      "parentId": "level_modernfarm0001",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#d4b896",
+          "roughness": 0.8,
+          "metalness": 0.02,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "polygon": [
+        [
+          -8.5,
+          -4.5
+        ],
+        [
+          10,
+          -4.5
+        ],
+        [
+          10,
+          5.5
+        ],
+        [
+          -8.5,
+          5.5
+        ]
+      ],
+      "holes": [],
+      "holeMetadata": [],
+      "elevation": 0.1,
+      "thickness": 0.16,
+      "recessed": false,
+      "autoFromWalls": false
+    },
+    "slab_modernfarm0004": {
+      "object": "node",
+      "id": "slab_modernfarm0004",
+      "type": "slab",
+      "name": "Front Wrap Porch",
+      "parentId": "level_modernfarm0001",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#a89f91",
+          "roughness": 0.8,
+          "metalness": 0.02,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "polygon": [
+        [
+          -8.5,
+          -7.2
+        ],
+        [
+          3.5,
+          -7.2
+        ],
+        [
+          3.5,
+          -4.5
+        ],
+        [
+          -8.5,
+          -4.5
+        ]
+      ],
+      "holes": [],
+      "holeMetadata": [],
+      "elevation": 0.09,
+      "thickness": 0.14,
+      "recessed": false,
+      "autoFromWalls": false
+    },
+    "wall_modernfarm0001": {
+      "object": "node",
+      "id": "wall_modernfarm0001",
+      "type": "wall",
+      "name": "Front Farmhouse Facade",
+      "parentId": "level_modernfarm0001",
+      "visible": true,
+      "metadata": {},
+      "children": [
+        "door_modernfarm0001",
+        "door_modernfarm0002",
+        "window_modernfarm0001",
+        "window_modernfarm0002"
+      ],
+      "interiorMaterial": {
+        "properties": {
+          "color": "#ffffff",
+          "roughness": 0.9,
+          "metalness": 0,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "exteriorMaterial": {
+        "properties": {
+          "color": "#f6f7f8",
+          "roughness": 0.84,
+          "metalness": 0.03,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "thickness": 0.2,
+      "height": 2.9,
+      "start": [
+        10,
+        -4.5
+      ],
+      "end": [
+        -8.5,
+        -4.5
+      ],
+      "frontSide": "exterior",
+      "backSide": "interior"
+    },
+    "wall_modernfarm0002": {
+      "object": "node",
+      "id": "wall_modernfarm0002",
+      "type": "wall",
+      "name": "Wall",
+      "parentId": "level_modernfarm0001",
+      "visible": true,
+      "metadata": {},
+      "children": [
+        "window_modernfarm0004"
+      ],
+      "interiorMaterial": {
+        "properties": {
+          "color": "#ffffff",
+          "roughness": 0.9,
+          "metalness": 0,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "exteriorMaterial": {
+        "properties": {
+          "color": "#f6f7f8",
+          "roughness": 0.84,
+          "metalness": 0.03,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "thickness": 0.2,
+      "height": 2.9,
+      "start": [
+        -8.5,
+        -4.5
+      ],
+      "end": [
+        -8.5,
+        5.5
+      ],
+      "frontSide": "exterior",
+      "backSide": "interior"
+    },
+    "wall_modernfarm0003": {
+      "object": "node",
+      "id": "wall_modernfarm0003",
+      "type": "wall",
+      "name": "Wall",
+      "parentId": "level_modernfarm0001",
+      "visible": true,
+      "metadata": {},
+      "children": [
+        "door_modernfarm0003",
+        "window_modernfarm0003"
+      ],
+      "interiorMaterial": {
+        "properties": {
+          "color": "#ffffff",
+          "roughness": 0.9,
+          "metalness": 0,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "exteriorMaterial": {
+        "properties": {
+          "color": "#f6f7f8",
+          "roughness": 0.84,
+          "metalness": 0.03,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "thickness": 0.2,
+      "height": 2.9,
+      "start": [
+        -8.5,
+        5.5
+      ],
+      "end": [
+        10,
+        5.5
+      ],
+      "frontSide": "exterior",
+      "backSide": "interior"
+    },
+    "wall_modernfarm0004": {
+      "object": "node",
+      "id": "wall_modernfarm0004",
+      "type": "wall",
+      "name": "Wall",
+      "parentId": "level_modernfarm0001",
+      "visible": true,
+      "metadata": {},
+      "children": [],
+      "interiorMaterial": {
+        "properties": {
+          "color": "#ffffff",
+          "roughness": 0.9,
+          "metalness": 0,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "exteriorMaterial": {
+        "properties": {
+          "color": "#f6f7f8",
+          "roughness": 0.84,
+          "metalness": 0.03,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "thickness": 0.2,
+      "height": 2.9,
+      "start": [
+        10,
+        5.5
+      ],
+      "end": [
+        10,
+        -4.5
+      ],
+      "frontSide": "exterior",
+      "backSide": "interior"
+    },
+    "wall_modernfarm0005": {
+      "object": "node",
+      "id": "wall_modernfarm0005",
+      "type": "wall",
+      "name": "Garage Fire Wall",
+      "parentId": "level_modernfarm0001",
+      "visible": true,
+      "metadata": {},
+      "children": [
+        "door_modernfarm0004"
+      ],
+      "interiorMaterial": {
+        "properties": {
+          "color": "#ffffff",
+          "roughness": 0.9,
+          "metalness": 0,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "exteriorMaterial": {
+        "properties": {
+          "color": "#ffffff",
+          "roughness": 0.84,
+          "metalness": 0.03,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "thickness": 0.16,
+      "height": 2.9,
+      "start": [
+        3.5,
+        -4.5
+      ],
+      "end": [
+        3.5,
+        5.5
+      ],
+      "frontSide": "interior",
+      "backSide": "interior"
+    },
+    "wall_modernfarm0006": {
+      "object": "node",
+      "id": "wall_modernfarm0006",
+      "type": "wall",
+      "name": "Wall",
+      "parentId": "level_modernfarm0001",
+      "visible": true,
+      "metadata": {},
+      "children": [],
+      "interiorMaterial": {
+        "properties": {
+          "color": "#ffffff",
+          "roughness": 0.9,
+          "metalness": 0,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "exteriorMaterial": {
+        "properties": {
+          "color": "#ffffff",
+          "roughness": 0.84,
+          "metalness": 0.03,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "thickness": 0.12,
+      "height": 2.9,
+      "start": [
+        -2.5,
+        -4.5
+      ],
+      "end": [
+        -2.5,
+        0.5
+      ],
+      "frontSide": "interior",
+      "backSide": "interior"
+    },
+    "door_modernfarm0001": {
+      "object": "node",
+      "id": "door_modernfarm0001",
+      "type": "door",
+      "name": "Carriage 2-Car Garage Door",
+      "parentId": "wall_modernfarm0001",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#f8fafc",
+          "roughness": 0.65,
+          "metalness": 0.08,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "position": [
+        3.25,
+        1.2,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "side": "front",
+      "floorThresholdVersion": 1,
+      "wallId": "wall_modernfarm0001",
+      "width": 4.88,
+      "height": 2.4,
+      "constructionType": "framed",
+      "dimensionReference": "nominal",
+      "doorCategory": "garage",
+      "doorType": "garage-sectional",
+      "leafCount": 1,
+      "operationState": 0,
+      "slideDirection": "left",
+      "trackStyle": "none",
+      "garagePanelCount": 4,
+      "openingKind": "door",
+      "openingShape": "rectangle",
+      "openingRadiusMode": "all",
+      "openingTopRadii": [
+        0.15,
+        0.15
+      ],
+      "cornerRadius": 0.15,
+      "archHeight": 0.45,
+      "openingRevealRadius": 0.025,
+      "frameThickness": 0.05,
+      "threshold": true,
+      "thresholdHeight": 0.02,
+      "hingesSide": "left",
+      "swingDirection": "inward",
+      "swingAngle": 0,
+      "segments": [
+        {
+          "type": "panel",
+          "heightRatio": 1,
+          "columnRatios": [
+            1
+          ],
+          "dividerThickness": 0.02,
+          "panelDepth": 0.01,
+          "panelInset": 0.03
+        }
+      ],
+      "handle": false,
+      "handleHeight": 1.05,
+      "handleSide": "right",
+      "contentPadding": [
+        0.11,
+        0.11
+      ],
+      "doorCloser": false,
+      "panicBar": false,
+      "panicBarStyle": "crossbar",
+      "panicBarRods": false,
+      "panicBarHeight": 1
+    },
+    "door_modernfarm0002": {
+      "object": "node",
+      "id": "door_modernfarm0002",
+      "type": "door",
+      "name": "Farmhouse Entry Door",
+      "parentId": "wall_modernfarm0001",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#9c6638",
+          "roughness": 0.65,
+          "metalness": 0.08,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "position": [
+        12.5,
+        1.125,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "side": "front",
+      "floorThresholdVersion": 1,
+      "wallId": "wall_modernfarm0001",
+      "width": 1.15,
+      "height": 2.25,
+      "constructionType": "framed",
+      "dimensionReference": "nominal",
+      "doorCategory": "interior",
+      "doorType": "hinged",
+      "leafCount": 1,
+      "operationState": 0,
+      "slideDirection": "left",
+      "trackStyle": "none",
+      "garagePanelCount": 4,
+      "openingKind": "door",
+      "openingShape": "rectangle",
+      "openingRadiusMode": "all",
+      "openingTopRadii": [
+        0.15,
+        0.15
+      ],
+      "cornerRadius": 0.15,
+      "archHeight": 0.45,
+      "openingRevealRadius": 0.025,
+      "frameThickness": 0.05,
+      "threshold": true,
+      "thresholdHeight": 0.02,
+      "hingesSide": "left",
+      "swingDirection": "inward",
+      "swingAngle": 0,
+      "segments": [
+        {
+          "type": "panel",
+          "heightRatio": 0.6,
+          "columnRatios": [
+            1
+          ],
+          "dividerThickness": 0.02,
+          "panelDepth": 0.01,
+          "panelInset": 0.03
+        },
+        {
+          "type": "glass",
+          "heightRatio": 0.4,
+          "columnRatios": [
+            1
+          ],
+          "dividerThickness": 0.02,
+          "panelDepth": 0.01,
+          "panelInset": 0.03
+        }
+      ],
+      "handle": true,
+      "handleHeight": 1.05,
+      "handleSide": "right",
+      "contentPadding": [
+        0.11,
+        0.11
+      ],
+      "doorCloser": false,
+      "panicBar": false,
+      "panicBarStyle": "crossbar",
+      "panicBarRods": false,
+      "panicBarHeight": 1
+    },
+    "window_modernfarm0001": {
+      "object": "node",
+      "id": "window_modernfarm0001",
+      "type": "window",
+      "name": "Window",
+      "parentId": "wall_modernfarm0001",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#1f242c",
+          "roughness": 0.5,
+          "metalness": 0.12,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "position": [
+        8.8,
+        1.6,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "floorThresholdVersion": 1,
+      "wallId": "wall_modernfarm0001",
+      "width": 2,
+      "height": 1.6,
+      "constructionType": "framed",
+      "dimensionReference": "nominal",
+      "openingKind": "window",
+      "windowType": "fixed",
+      "operationState": 0,
+      "awningDirection": "up",
+      "casementStyle": "single",
+      "hingesSide": "left",
+      "openingShape": "rectangle",
+      "openingRadiusMode": "all",
+      "openingCornerRadii": [
+        0.15,
+        0.15,
+        0.15,
+        0.15
+      ],
+      "cornerRadius": 0.15,
+      "archHeight": 0.35,
+      "openingRevealRadius": 0.025,
+      "frameThickness": 0.05,
+      "columnRatios": [
+        0.5,
+        0.5
+      ],
+      "rowRatios": [
+        0.5,
+        0.5
+      ],
+      "columnDividerThickness": 0.03,
+      "rowDividerThickness": 0.03,
+      "sill": true,
+      "sillDepth": 0.08,
+      "sillThickness": 0.03,
+      "shutters": "none"
+    },
+    "window_modernfarm0002": {
+      "object": "node",
+      "id": "window_modernfarm0002",
+      "type": "window",
+      "name": "Window",
+      "parentId": "wall_modernfarm0001",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#1f242c",
+          "roughness": 0.5,
+          "metalness": 0.12,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "position": [
+        16,
+        1.6,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "floorThresholdVersion": 1,
+      "wallId": "wall_modernfarm0001",
+      "width": 2,
+      "height": 1.6,
+      "constructionType": "framed",
+      "dimensionReference": "nominal",
+      "openingKind": "window",
+      "windowType": "fixed",
+      "operationState": 0,
+      "awningDirection": "up",
+      "casementStyle": "single",
+      "hingesSide": "left",
+      "openingShape": "rectangle",
+      "openingRadiusMode": "all",
+      "openingCornerRadii": [
+        0.15,
+        0.15,
+        0.15,
+        0.15
+      ],
+      "cornerRadius": 0.15,
+      "archHeight": 0.35,
+      "openingRevealRadius": 0.025,
+      "frameThickness": 0.05,
+      "columnRatios": [
+        0.5,
+        0.5
+      ],
+      "rowRatios": [
+        0.5,
+        0.5
+      ],
+      "columnDividerThickness": 0.03,
+      "rowDividerThickness": 0.03,
+      "sill": true,
+      "sillDepth": 0.08,
+      "sillThickness": 0.03,
+      "shutters": "none"
+    },
+    "door_modernfarm0003": {
+      "object": "node",
+      "id": "door_modernfarm0003",
+      "type": "door",
+      "name": "Great Room Rear Doors",
+      "parentId": "wall_modernfarm0003",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#1f242c",
+          "roughness": 0.65,
+          "metalness": 0.08,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "position": [
+        6.2,
+        1.175,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "side": "front",
+      "floorThresholdVersion": 1,
+      "wallId": "wall_modernfarm0003",
+      "width": 3.4,
+      "height": 2.35,
+      "constructionType": "framed",
+      "dimensionReference": "nominal",
+      "doorCategory": "interior",
+      "doorType": "french",
+      "leafCount": 2,
+      "operationState": 0,
+      "slideDirection": "left",
+      "trackStyle": "none",
+      "garagePanelCount": 4,
+      "openingKind": "door",
+      "openingShape": "rectangle",
+      "openingRadiusMode": "all",
+      "openingTopRadii": [
+        0.15,
+        0.15
+      ],
+      "cornerRadius": 0.15,
+      "archHeight": 0.45,
+      "openingRevealRadius": 0.025,
+      "frameThickness": 0.05,
+      "threshold": true,
+      "thresholdHeight": 0.02,
+      "hingesSide": "left",
+      "swingDirection": "inward",
+      "swingAngle": 0,
+      "segments": [
+        {
+          "type": "glass",
+          "heightRatio": 1,
+          "columnRatios": [
+            1
+          ],
+          "dividerThickness": 0.03,
+          "panelDepth": 0.01,
+          "panelInset": 0.03
+        }
+      ],
+      "handle": true,
+      "handleHeight": 1.05,
+      "handleSide": "right",
+      "contentPadding": [
+        0.11,
+        0.11
+      ],
+      "doorCloser": false,
+      "panicBar": false,
+      "panicBarStyle": "crossbar",
+      "panicBarRods": false,
+      "panicBarHeight": 1
+    },
+    "window_modernfarm0003": {
+      "object": "node",
+      "id": "window_modernfarm0003",
+      "type": "window",
+      "name": "Window",
+      "parentId": "wall_modernfarm0003",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#1f242c",
+          "roughness": 0.5,
+          "metalness": 0.12,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "position": [
+        2.2,
+        1.6,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "floorThresholdVersion": 1,
+      "wallId": "wall_modernfarm0003",
+      "width": 2,
+      "height": 1.5,
+      "constructionType": "framed",
+      "dimensionReference": "nominal",
+      "openingKind": "window",
+      "windowType": "fixed",
+      "operationState": 0,
+      "awningDirection": "up",
+      "casementStyle": "single",
+      "hingesSide": "left",
+      "openingShape": "rectangle",
+      "openingRadiusMode": "all",
+      "openingCornerRadii": [
+        0.15,
+        0.15,
+        0.15,
+        0.15
+      ],
+      "cornerRadius": 0.15,
+      "archHeight": 0.35,
+      "openingRevealRadius": 0.025,
+      "frameThickness": 0.05,
+      "columnRatios": [
+        0.5,
+        0.5
+      ],
+      "rowRatios": [
+        0.5,
+        0.5
+      ],
+      "columnDividerThickness": 0.03,
+      "rowDividerThickness": 0.03,
+      "sill": true,
+      "sillDepth": 0.08,
+      "sillThickness": 0.03,
+      "shutters": "none"
+    },
+    "window_modernfarm0004": {
+      "object": "node",
+      "id": "window_modernfarm0004",
+      "type": "window",
+      "name": "Window",
+      "parentId": "wall_modernfarm0002",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#1f242c",
+          "roughness": 0.5,
+          "metalness": 0.12,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "position": [
+        5,
+        1.6,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "floorThresholdVersion": 1,
+      "wallId": "wall_modernfarm0002",
+      "width": 2.2,
+      "height": 1.6,
+      "constructionType": "framed",
+      "dimensionReference": "nominal",
+      "openingKind": "window",
+      "windowType": "fixed",
+      "operationState": 0,
+      "awningDirection": "up",
+      "casementStyle": "single",
+      "hingesSide": "left",
+      "openingShape": "rectangle",
+      "openingRadiusMode": "all",
+      "openingCornerRadii": [
+        0.15,
+        0.15,
+        0.15,
+        0.15
+      ],
+      "cornerRadius": 0.15,
+      "archHeight": 0.35,
+      "openingRevealRadius": 0.025,
+      "frameThickness": 0.05,
+      "columnRatios": [
+        0.5,
+        0.5
+      ],
+      "rowRatios": [
+        0.5,
+        0.5
+      ],
+      "columnDividerThickness": 0.03,
+      "rowDividerThickness": 0.03,
+      "sill": true,
+      "sillDepth": 0.08,
+      "sillThickness": 0.03,
+      "shutters": "none"
+    },
+    "door_modernfarm0004": {
+      "object": "node",
+      "id": "door_modernfarm0004",
+      "type": "door",
+      "name": "Mudroom Door",
+      "parentId": "wall_modernfarm0005",
+      "visible": true,
+      "metadata": {},
+      "position": [
+        6.5,
+        1.065,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "side": "front",
+      "floorThresholdVersion": 1,
+      "wallId": "wall_modernfarm0005",
+      "width": 0.9,
+      "height": 2.13,
+      "constructionType": "framed",
+      "dimensionReference": "nominal",
+      "doorCategory": "interior",
+      "doorType": "hinged",
+      "leafCount": 1,
+      "operationState": 0,
+      "slideDirection": "left",
+      "trackStyle": "none",
+      "garagePanelCount": 4,
+      "openingKind": "door",
+      "openingShape": "rectangle",
+      "openingRadiusMode": "all",
+      "openingTopRadii": [
+        0.15,
+        0.15
+      ],
+      "cornerRadius": 0.15,
+      "archHeight": 0.45,
+      "openingRevealRadius": 0.025,
+      "frameThickness": 0.05,
+      "threshold": true,
+      "thresholdHeight": 0.02,
+      "hingesSide": "left",
+      "swingDirection": "inward",
+      "swingAngle": 0,
+      "segments": [
+        {
+          "type": "panel",
+          "heightRatio": 1,
+          "columnRatios": [
+            1
+          ],
+          "dividerThickness": 0.02,
+          "panelDepth": 0.01,
+          "panelInset": 0.03
+        }
+      ],
+      "handle": true,
+      "handleHeight": 1.05,
+      "handleSide": "right",
+      "contentPadding": [
+        0.11,
+        0.11
+      ],
+      "doorCloser": false,
+      "panicBar": false,
+      "panicBarStyle": "crossbar",
+      "panicBarRods": false,
+      "panicBarHeight": 1
+    },
+    "column_modernfarm0001": {
+      "object": "node",
+      "id": "column_modernfarm0001",
+      "type": "column",
+      "name": "Cedar Porch Post",
+      "parentId": "level_modernfarm0001",
+      "visible": true,
+      "metadata": {},
+      "children": [],
+      "position": [
+        -8.1,
+        0,
+        -6.9
+      ],
+      "rotation": 0,
+      "style": "plain",
+      "crossSection": "square",
+      "height": 2.85,
+      "radius": 0.12,
+      "width": 0.2,
+      "depth": 0.2,
+      "edgeSoftness": 0.025,
+      "baseHeight": 0.18,
+      "capitalHeight": 0.18,
+      "shaftProfile": "straight",
+      "shaftTaper": 0,
+      "shaftBulge": 0,
+      "shaftStartScale": 0.72,
+      "shaftEndScale": 0.72,
+      "shaftSegmentCount": 24,
+      "shaftTwistStep": 0,
+      "shaftCornerRadius": 0.035,
+      "shaftDetail": "none",
+      "baseStyle": "round-rings",
+      "baseWidthScale": 1.24,
+      "baseDepthScale": 1.24,
+      "baseTierCount": 3,
+      "baseStepSpread": 0.42,
+      "basePlinthHeightRatio": 0.44,
+      "baseRoundBandScale": 0.92,
+      "baseNeckScale": 0.72,
+      "baseRoundBandCount": 3,
+      "baseRibCount": 0,
+      "baseCarvingLevel": 0,
+      "basePanelInset": 0.02,
+      "capitalStyle": "simple",
+      "capitalWidthScale": 1.46,
+      "capitalDepthScale": 1.46,
+      "capitalTierCount": 3,
+      "capitalStepSpread": 0.42,
+      "capitalBandCount": 2,
+      "voluteSize": 0.08,
+      "voluteCount": 4,
+      "leafCount": 18,
+      "leafRows": 2,
+      "bracketDepth": 0.35,
+      "bracketTierCount": 3,
+      "pendantCount": 0,
+      "capitalCarvingLevel": 0,
+      "ringCount": 0,
+      "ringPlacement": "ends",
+      "ringThickness": 0.055,
+      "ringSpread": 0.16,
+      "fluteCount": 0,
+      "fluteDepth": 0.02,
+      "fluteWidth": 0.02,
+      "spiralTwist": 0,
+      "spiralRibCount": 0,
+      "panelCount": 0,
+      "panelInsetDepth": 0.02,
+      "panelShape": "rectangle",
+      "latheRingCount": 0,
+      "latheRingSpacing": "ends",
+      "carvingLevel": 0,
+      "carvingPlacement": "capital",
+      "lowerBandEnabled": false,
+      "lowerBandHeight": 0.24,
+      "lowerBandCarvingLevel": 0,
+      "dentilCount": 0,
+      "beadCount": 0,
+      "supportStyle": "vertical",
+      "braceWidth": 0.16,
+      "braceDepth": 0.16,
+      "braceBottomSpread": 1.2,
+      "braceTopSpread": 0.12,
+      "bracePlateEnabled": true,
+      "material": {
+        "properties": {
+          "color": "#9c6638",
+          "roughness": 0.78,
+          "metalness": 0.04,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      }
+    },
+    "column_modernfarm0002": {
+      "object": "node",
+      "id": "column_modernfarm0002",
+      "type": "column",
+      "name": "Cedar Porch Post",
+      "parentId": "level_modernfarm0001",
+      "visible": true,
+      "metadata": {},
+      "children": [],
+      "position": [
+        -4.2,
+        0,
+        -6.9
+      ],
+      "rotation": 0,
+      "style": "plain",
+      "crossSection": "square",
+      "height": 2.85,
+      "radius": 0.12,
+      "width": 0.2,
+      "depth": 0.2,
+      "edgeSoftness": 0.025,
+      "baseHeight": 0.18,
+      "capitalHeight": 0.18,
+      "shaftProfile": "straight",
+      "shaftTaper": 0,
+      "shaftBulge": 0,
+      "shaftStartScale": 0.72,
+      "shaftEndScale": 0.72,
+      "shaftSegmentCount": 24,
+      "shaftTwistStep": 0,
+      "shaftCornerRadius": 0.035,
+      "shaftDetail": "none",
+      "baseStyle": "round-rings",
+      "baseWidthScale": 1.24,
+      "baseDepthScale": 1.24,
+      "baseTierCount": 3,
+      "baseStepSpread": 0.42,
+      "basePlinthHeightRatio": 0.44,
+      "baseRoundBandScale": 0.92,
+      "baseNeckScale": 0.72,
+      "baseRoundBandCount": 3,
+      "baseRibCount": 0,
+      "baseCarvingLevel": 0,
+      "basePanelInset": 0.02,
+      "capitalStyle": "simple",
+      "capitalWidthScale": 1.46,
+      "capitalDepthScale": 1.46,
+      "capitalTierCount": 3,
+      "capitalStepSpread": 0.42,
+      "capitalBandCount": 2,
+      "voluteSize": 0.08,
+      "voluteCount": 4,
+      "leafCount": 18,
+      "leafRows": 2,
+      "bracketDepth": 0.35,
+      "bracketTierCount": 3,
+      "pendantCount": 0,
+      "capitalCarvingLevel": 0,
+      "ringCount": 0,
+      "ringPlacement": "ends",
+      "ringThickness": 0.055,
+      "ringSpread": 0.16,
+      "fluteCount": 0,
+      "fluteDepth": 0.02,
+      "fluteWidth": 0.02,
+      "spiralTwist": 0,
+      "spiralRibCount": 0,
+      "panelCount": 0,
+      "panelInsetDepth": 0.02,
+      "panelShape": "rectangle",
+      "latheRingCount": 0,
+      "latheRingSpacing": "ends",
+      "carvingLevel": 0,
+      "carvingPlacement": "capital",
+      "lowerBandEnabled": false,
+      "lowerBandHeight": 0.24,
+      "lowerBandCarvingLevel": 0,
+      "dentilCount": 0,
+      "beadCount": 0,
+      "supportStyle": "vertical",
+      "braceWidth": 0.16,
+      "braceDepth": 0.16,
+      "braceBottomSpread": 1.2,
+      "braceTopSpread": 0.12,
+      "bracePlateEnabled": true,
+      "material": {
+        "properties": {
+          "color": "#9c6638",
+          "roughness": 0.78,
+          "metalness": 0.04,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      }
+    },
+    "column_modernfarm0003": {
+      "object": "node",
+      "id": "column_modernfarm0003",
+      "type": "column",
+      "name": "Cedar Porch Post",
+      "parentId": "level_modernfarm0001",
+      "visible": true,
+      "metadata": {},
+      "children": [],
+      "position": [
+        -0.4,
+        0,
+        -6.9
+      ],
+      "rotation": 0,
+      "style": "plain",
+      "crossSection": "square",
+      "height": 2.85,
+      "radius": 0.12,
+      "width": 0.2,
+      "depth": 0.2,
+      "edgeSoftness": 0.025,
+      "baseHeight": 0.18,
+      "capitalHeight": 0.18,
+      "shaftProfile": "straight",
+      "shaftTaper": 0,
+      "shaftBulge": 0,
+      "shaftStartScale": 0.72,
+      "shaftEndScale": 0.72,
+      "shaftSegmentCount": 24,
+      "shaftTwistStep": 0,
+      "shaftCornerRadius": 0.035,
+      "shaftDetail": "none",
+      "baseStyle": "round-rings",
+      "baseWidthScale": 1.24,
+      "baseDepthScale": 1.24,
+      "baseTierCount": 3,
+      "baseStepSpread": 0.42,
+      "basePlinthHeightRatio": 0.44,
+      "baseRoundBandScale": 0.92,
+      "baseNeckScale": 0.72,
+      "baseRoundBandCount": 3,
+      "baseRibCount": 0,
+      "baseCarvingLevel": 0,
+      "basePanelInset": 0.02,
+      "capitalStyle": "simple",
+      "capitalWidthScale": 1.46,
+      "capitalDepthScale": 1.46,
+      "capitalTierCount": 3,
+      "capitalStepSpread": 0.42,
+      "capitalBandCount": 2,
+      "voluteSize": 0.08,
+      "voluteCount": 4,
+      "leafCount": 18,
+      "leafRows": 2,
+      "bracketDepth": 0.35,
+      "bracketTierCount": 3,
+      "pendantCount": 0,
+      "capitalCarvingLevel": 0,
+      "ringCount": 0,
+      "ringPlacement": "ends",
+      "ringThickness": 0.055,
+      "ringSpread": 0.16,
+      "fluteCount": 0,
+      "fluteDepth": 0.02,
+      "fluteWidth": 0.02,
+      "spiralTwist": 0,
+      "spiralRibCount": 0,
+      "panelCount": 0,
+      "panelInsetDepth": 0.02,
+      "panelShape": "rectangle",
+      "latheRingCount": 0,
+      "latheRingSpacing": "ends",
+      "carvingLevel": 0,
+      "carvingPlacement": "capital",
+      "lowerBandEnabled": false,
+      "lowerBandHeight": 0.24,
+      "lowerBandCarvingLevel": 0,
+      "dentilCount": 0,
+      "beadCount": 0,
+      "supportStyle": "vertical",
+      "braceWidth": 0.16,
+      "braceDepth": 0.16,
+      "braceBottomSpread": 1.2,
+      "braceTopSpread": 0.12,
+      "bracePlateEnabled": true,
+      "material": {
+        "properties": {
+          "color": "#9c6638",
+          "roughness": 0.78,
+          "metalness": 0.04,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      }
+    },
+    "column_modernfarm0004": {
+      "object": "node",
+      "id": "column_modernfarm0004",
+      "type": "column",
+      "name": "Cedar Porch Post",
+      "parentId": "level_modernfarm0001",
+      "visible": true,
+      "metadata": {},
+      "children": [],
+      "position": [
+        3.2,
+        0,
+        -6.9
+      ],
+      "rotation": 0,
+      "style": "plain",
+      "crossSection": "square",
+      "height": 2.85,
+      "radius": 0.12,
+      "width": 0.2,
+      "depth": 0.2,
+      "edgeSoftness": 0.025,
+      "baseHeight": 0.18,
+      "capitalHeight": 0.18,
+      "shaftProfile": "straight",
+      "shaftTaper": 0,
+      "shaftBulge": 0,
+      "shaftStartScale": 0.72,
+      "shaftEndScale": 0.72,
+      "shaftSegmentCount": 24,
+      "shaftTwistStep": 0,
+      "shaftCornerRadius": 0.035,
+      "shaftDetail": "none",
+      "baseStyle": "round-rings",
+      "baseWidthScale": 1.24,
+      "baseDepthScale": 1.24,
+      "baseTierCount": 3,
+      "baseStepSpread": 0.42,
+      "basePlinthHeightRatio": 0.44,
+      "baseRoundBandScale": 0.92,
+      "baseNeckScale": 0.72,
+      "baseRoundBandCount": 3,
+      "baseRibCount": 0,
+      "baseCarvingLevel": 0,
+      "basePanelInset": 0.02,
+      "capitalStyle": "simple",
+      "capitalWidthScale": 1.46,
+      "capitalDepthScale": 1.46,
+      "capitalTierCount": 3,
+      "capitalStepSpread": 0.42,
+      "capitalBandCount": 2,
+      "voluteSize": 0.08,
+      "voluteCount": 4,
+      "leafCount": 18,
+      "leafRows": 2,
+      "bracketDepth": 0.35,
+      "bracketTierCount": 3,
+      "pendantCount": 0,
+      "capitalCarvingLevel": 0,
+      "ringCount": 0,
+      "ringPlacement": "ends",
+      "ringThickness": 0.055,
+      "ringSpread": 0.16,
+      "fluteCount": 0,
+      "fluteDepth": 0.02,
+      "fluteWidth": 0.02,
+      "spiralTwist": 0,
+      "spiralRibCount": 0,
+      "panelCount": 0,
+      "panelInsetDepth": 0.02,
+      "panelShape": "rectangle",
+      "latheRingCount": 0,
+      "latheRingSpacing": "ends",
+      "carvingLevel": 0,
+      "carvingPlacement": "capital",
+      "lowerBandEnabled": false,
+      "lowerBandHeight": 0.24,
+      "lowerBandCarvingLevel": 0,
+      "dentilCount": 0,
+      "beadCount": 0,
+      "supportStyle": "vertical",
+      "braceWidth": 0.16,
+      "braceDepth": 0.16,
+      "braceBottomSpread": 1.2,
+      "braceTopSpread": 0.12,
+      "bracePlateEnabled": true,
+      "material": {
+        "properties": {
+          "color": "#9c6638",
+          "roughness": 0.78,
+          "metalness": 0.04,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      }
+    },
+    "stair_modernfarm0001": {
+      "object": "node",
+      "id": "stair_modernfarm0001",
+      "type": "stair",
+      "name": "Main Staircase",
+      "parentId": "level_modernfarm0001",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#9c6638",
+          "roughness": 0.72,
+          "metalness": 0.05,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "position": [
+        2.2,
+        0,
+        -2.5
+      ],
+      "rotation": 0,
+      "stairType": "straight",
+      "fromLevelId": null,
+      "toLevelId": null,
+      "slabOpeningMode": "none",
+      "openingOffset": 0,
+      "width": 1.1,
+      "totalRise": 2.9,
+      "stepCount": 15,
+      "thickness": 0.25,
+      "fillToFloor": true,
+      "innerRadius": 0.9,
+      "sweepAngle": 1.5707963267948966,
+      "topLandingMode": "none",
+      "topLandingDepth": 0.9,
+      "showCenterColumn": true,
+      "showStepSupports": true,
+      "railingMode": "both",
+      "railingHeight": 0.92,
+      "children": [
+        "sseg_modernfarm0001"
+      ]
+    },
+    "sseg_modernfarm0001": {
+      "object": "node",
+      "id": "sseg_modernfarm0001",
+      "type": "stair-segment",
+      "name": "Flight 1",
+      "parentId": "stair_modernfarm0001",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#9c6638",
+          "roughness": 0.72,
+          "metalness": 0.05,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": 0,
+      "segmentType": "stair",
+      "width": 1.1,
+      "length": 3.6,
+      "height": 2.9,
+      "stepCount": 15,
+      "attachmentSide": "front",
+      "fillToFloor": true,
+      "thickness": 0.25
+    },
+    "slab_modernfarm0005": {
+      "object": "node",
+      "id": "slab_modernfarm0005",
+      "type": "slab",
+      "name": "Second Floorplate",
+      "parentId": "level_modernfarm0002",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#d4b896",
+          "roughness": 0.8,
+          "metalness": 0.02,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "polygon": [
+        [
+          -8.5,
+          -4.5
+        ],
+        [
+          3.5,
+          -4.5
+        ],
+        [
+          3.5,
+          5.5
+        ],
+        [
+          -8.5,
+          5.5
+        ]
+      ],
+      "holes": [],
+      "holeMetadata": [],
+      "elevation": 0.05,
+      "thickness": 0.18,
+      "recessed": false,
+      "autoFromWalls": false
+    },
+    "wall_modernfarm0007": {
+      "object": "node",
+      "id": "wall_modernfarm0007",
+      "type": "wall",
+      "name": "South Wall",
+      "parentId": "level_modernfarm0002",
+      "visible": true,
+      "metadata": {},
+      "children": [
+        "window_modernfarm0008",
+        "window_modernfarm0009"
+      ],
+      "interiorMaterial": {
+        "properties": {
+          "color": "#ffffff",
+          "roughness": 0.9,
+          "metalness": 0,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "exteriorMaterial": {
+        "properties": {
+          "color": "#f6f7f8",
+          "roughness": 0.84,
+          "metalness": 0.03,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "thickness": 0.2,
+      "height": 2.75,
+      "start": [
+        -8.5,
+        5.5
+      ],
+      "end": [
+        3.5,
+        5.5
+      ],
+      "frontSide": "exterior",
+      "backSide": "interior"
+    },
+    "wall_modernfarm0008": {
+      "object": "node",
+      "id": "wall_modernfarm0008",
+      "type": "wall",
+      "name": "East Wall",
+      "parentId": "level_modernfarm0002",
+      "visible": true,
+      "metadata": {},
+      "children": [],
+      "interiorMaterial": {
+        "properties": {
+          "color": "#ffffff",
+          "roughness": 0.9,
+          "metalness": 0,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "exteriorMaterial": {
+        "properties": {
+          "color": "#f6f7f8",
+          "roughness": 0.84,
+          "metalness": 0.03,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "thickness": 0.2,
+      "height": 2.75,
+      "start": [
+        3.5,
+        5.5
+      ],
+      "end": [
+        3.5,
+        -4.5
+      ],
+      "frontSide": "exterior",
+      "backSide": "interior"
+    },
+    "wall_modernfarm0009": {
+      "object": "node",
+      "id": "wall_modernfarm0009",
+      "type": "wall",
+      "name": "North Wall",
+      "parentId": "level_modernfarm0002",
+      "visible": true,
+      "metadata": {},
+      "children": [
+        "window_modernfarm0005",
+        "window_modernfarm0006",
+        "window_modernfarm0007"
+      ],
+      "interiorMaterial": {
+        "properties": {
+          "color": "#ffffff",
+          "roughness": 0.9,
+          "metalness": 0,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "exteriorMaterial": {
+        "properties": {
+          "color": "#f6f7f8",
+          "roughness": 0.84,
+          "metalness": 0.03,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "thickness": 0.2,
+      "height": 2.75,
+      "start": [
+        3.5,
+        -4.5
+      ],
+      "end": [
+        -8.5,
+        -4.5
+      ],
+      "frontSide": "exterior",
+      "backSide": "interior"
+    },
+    "wall_modernfarm0010": {
+      "object": "node",
+      "id": "wall_modernfarm0010",
+      "type": "wall",
+      "name": "West Wall",
+      "parentId": "level_modernfarm0002",
+      "visible": true,
+      "metadata": {},
+      "children": [
+        "window_modernfarm0010"
+      ],
+      "interiorMaterial": {
+        "properties": {
+          "color": "#ffffff",
+          "roughness": 0.9,
+          "metalness": 0,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "exteriorMaterial": {
+        "properties": {
+          "color": "#f6f7f8",
+          "roughness": 0.84,
+          "metalness": 0.03,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "thickness": 0.2,
+      "height": 2.75,
+      "start": [
+        -8.5,
+        -4.5
+      ],
+      "end": [
+        -8.5,
+        5.5
+      ],
+      "frontSide": "exterior",
+      "backSide": "interior"
+    },
+    "wall_modernfarm0011": {
+      "object": "node",
+      "id": "wall_modernfarm0011",
+      "type": "wall",
+      "name": "Wall",
+      "parentId": "level_modernfarm0002",
+      "visible": true,
+      "metadata": {},
+      "children": [],
+      "interiorMaterial": {
+        "properties": {
+          "color": "#ffffff",
+          "roughness": 0.9,
+          "metalness": 0,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "exteriorMaterial": {
+        "properties": {
+          "color": "#ffffff",
+          "roughness": 0.84,
+          "metalness": 0.03,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "thickness": 0.12,
+      "height": 2.75,
+      "start": [
+        -2.5,
+        -4.5
+      ],
+      "end": [
+        -2.5,
+        5.5
+      ],
+      "frontSide": "interior",
+      "backSide": "interior"
+    },
+    "wall_modernfarm0012": {
+      "object": "node",
+      "id": "wall_modernfarm0012",
+      "type": "wall",
+      "name": "Wall",
+      "parentId": "level_modernfarm0002",
+      "visible": true,
+      "metadata": {},
+      "children": [],
+      "interiorMaterial": {
+        "properties": {
+          "color": "#ffffff",
+          "roughness": 0.9,
+          "metalness": 0,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "exteriorMaterial": {
+        "properties": {
+          "color": "#ffffff",
+          "roughness": 0.84,
+          "metalness": 0.03,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "thickness": 0.12,
+      "height": 2.75,
+      "start": [
+        -8.5,
+        0.5
+      ],
+      "end": [
+        -2.5,
+        0.5
+      ],
+      "frontSide": "interior",
+      "backSide": "interior"
+    },
+    "window_modernfarm0005": {
+      "object": "node",
+      "id": "window_modernfarm0005",
+      "type": "window",
+      "name": "Window",
+      "parentId": "wall_modernfarm0009",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#1f242c",
+          "roughness": 0.5,
+          "metalness": 0.12,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "position": [
+        3,
+        1.6,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "floorThresholdVersion": 1,
+      "wallId": "wall_modernfarm0009",
+      "width": 2,
+      "height": 1.5,
+      "constructionType": "framed",
+      "dimensionReference": "nominal",
+      "openingKind": "window",
+      "windowType": "fixed",
+      "operationState": 0,
+      "awningDirection": "up",
+      "casementStyle": "single",
+      "hingesSide": "left",
+      "openingShape": "rectangle",
+      "openingRadiusMode": "all",
+      "openingCornerRadii": [
+        0.15,
+        0.15,
+        0.15,
+        0.15
+      ],
+      "cornerRadius": 0.15,
+      "archHeight": 0.35,
+      "openingRevealRadius": 0.025,
+      "frameThickness": 0.05,
+      "columnRatios": [
+        0.5,
+        0.5
+      ],
+      "rowRatios": [
+        0.5,
+        0.5
+      ],
+      "columnDividerThickness": 0.03,
+      "rowDividerThickness": 0.03,
+      "sill": true,
+      "sillDepth": 0.08,
+      "sillThickness": 0.03,
+      "shutters": "none"
+    },
+    "window_modernfarm0006": {
+      "object": "node",
+      "id": "window_modernfarm0006",
+      "type": "window",
+      "name": "Window",
+      "parentId": "wall_modernfarm0009",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#1f242c",
+          "roughness": 0.5,
+          "metalness": 0.12,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "position": [
+        6,
+        1.6,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "floorThresholdVersion": 1,
+      "wallId": "wall_modernfarm0009",
+      "width": 1.6,
+      "height": 1.5,
+      "constructionType": "framed",
+      "dimensionReference": "nominal",
+      "openingKind": "window",
+      "windowType": "fixed",
+      "operationState": 0,
+      "awningDirection": "up",
+      "casementStyle": "single",
+      "hingesSide": "left",
+      "openingShape": "rectangle",
+      "openingRadiusMode": "all",
+      "openingCornerRadii": [
+        0.15,
+        0.15,
+        0.15,
+        0.15
+      ],
+      "cornerRadius": 0.15,
+      "archHeight": 0.35,
+      "openingRevealRadius": 0.025,
+      "frameThickness": 0.05,
+      "columnRatios": [
+        1
+      ],
+      "rowRatios": [
+        0.5,
+        0.5
+      ],
+      "columnDividerThickness": 0.03,
+      "rowDividerThickness": 0.03,
+      "sill": true,
+      "sillDepth": 0.08,
+      "sillThickness": 0.03,
+      "shutters": "none"
+    },
+    "window_modernfarm0007": {
+      "object": "node",
+      "id": "window_modernfarm0007",
+      "type": "window",
+      "name": "Window",
+      "parentId": "wall_modernfarm0009",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#1f242c",
+          "roughness": 0.5,
+          "metalness": 0.12,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "position": [
+        9,
+        1.6,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "floorThresholdVersion": 1,
+      "wallId": "wall_modernfarm0009",
+      "width": 2,
+      "height": 1.5,
+      "constructionType": "framed",
+      "dimensionReference": "nominal",
+      "openingKind": "window",
+      "windowType": "fixed",
+      "operationState": 0,
+      "awningDirection": "up",
+      "casementStyle": "single",
+      "hingesSide": "left",
+      "openingShape": "rectangle",
+      "openingRadiusMode": "all",
+      "openingCornerRadii": [
+        0.15,
+        0.15,
+        0.15,
+        0.15
+      ],
+      "cornerRadius": 0.15,
+      "archHeight": 0.35,
+      "openingRevealRadius": 0.025,
+      "frameThickness": 0.05,
+      "columnRatios": [
+        0.5,
+        0.5
+      ],
+      "rowRatios": [
+        0.5,
+        0.5
+      ],
+      "columnDividerThickness": 0.03,
+      "rowDividerThickness": 0.03,
+      "sill": true,
+      "sillDepth": 0.08,
+      "sillThickness": 0.03,
+      "shutters": "none"
+    },
+    "window_modernfarm0008": {
+      "object": "node",
+      "id": "window_modernfarm0008",
+      "type": "window",
+      "name": "Window",
+      "parentId": "wall_modernfarm0007",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#1f242c",
+          "roughness": 0.5,
+          "metalness": 0.12,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "position": [
+        3,
+        1.6,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "floorThresholdVersion": 1,
+      "wallId": "wall_modernfarm0007",
+      "width": 2,
+      "height": 1.5,
+      "constructionType": "framed",
+      "dimensionReference": "nominal",
+      "openingKind": "window",
+      "windowType": "fixed",
+      "operationState": 0,
+      "awningDirection": "up",
+      "casementStyle": "single",
+      "hingesSide": "left",
+      "openingShape": "rectangle",
+      "openingRadiusMode": "all",
+      "openingCornerRadii": [
+        0.15,
+        0.15,
+        0.15,
+        0.15
+      ],
+      "cornerRadius": 0.15,
+      "archHeight": 0.35,
+      "openingRevealRadius": 0.025,
+      "frameThickness": 0.05,
+      "columnRatios": [
+        0.5,
+        0.5
+      ],
+      "rowRatios": [
+        0.5,
+        0.5
+      ],
+      "columnDividerThickness": 0.03,
+      "rowDividerThickness": 0.03,
+      "sill": true,
+      "sillDepth": 0.08,
+      "sillThickness": 0.03,
+      "shutters": "none"
+    },
+    "window_modernfarm0009": {
+      "object": "node",
+      "id": "window_modernfarm0009",
+      "type": "window",
+      "name": "Window",
+      "parentId": "wall_modernfarm0007",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#1f242c",
+          "roughness": 0.5,
+          "metalness": 0.12,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "position": [
+        9,
+        1.6,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "floorThresholdVersion": 1,
+      "wallId": "wall_modernfarm0007",
+      "width": 2.2,
+      "height": 1.5,
+      "constructionType": "framed",
+      "dimensionReference": "nominal",
+      "openingKind": "window",
+      "windowType": "fixed",
+      "operationState": 0,
+      "awningDirection": "up",
+      "casementStyle": "single",
+      "hingesSide": "left",
+      "openingShape": "rectangle",
+      "openingRadiusMode": "all",
+      "openingCornerRadii": [
+        0.15,
+        0.15,
+        0.15,
+        0.15
+      ],
+      "cornerRadius": 0.15,
+      "archHeight": 0.35,
+      "openingRevealRadius": 0.025,
+      "frameThickness": 0.05,
+      "columnRatios": [
+        0.5,
+        0.5
+      ],
+      "rowRatios": [
+        0.5,
+        0.5
+      ],
+      "columnDividerThickness": 0.03,
+      "rowDividerThickness": 0.03,
+      "sill": true,
+      "sillDepth": 0.08,
+      "sillThickness": 0.03,
+      "shutters": "none"
+    },
+    "window_modernfarm0010": {
+      "object": "node",
+      "id": "window_modernfarm0010",
+      "type": "window",
+      "name": "Window",
+      "parentId": "wall_modernfarm0010",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#1f242c",
+          "roughness": 0.5,
+          "metalness": 0.12,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "position": [
+        5,
+        1.6,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "floorThresholdVersion": 1,
+      "wallId": "wall_modernfarm0010",
+      "width": 1.8,
+      "height": 1.5,
+      "constructionType": "framed",
+      "dimensionReference": "nominal",
+      "openingKind": "window",
+      "windowType": "fixed",
+      "operationState": 0,
+      "awningDirection": "up",
+      "casementStyle": "single",
+      "hingesSide": "left",
+      "openingShape": "rectangle",
+      "openingRadiusMode": "all",
+      "openingCornerRadii": [
+        0.15,
+        0.15,
+        0.15,
+        0.15
+      ],
+      "cornerRadius": 0.15,
+      "archHeight": 0.35,
+      "openingRevealRadius": 0.025,
+      "frameThickness": 0.05,
+      "columnRatios": [
+        1
+      ],
+      "rowRatios": [
+        0.5,
+        0.5
+      ],
+      "columnDividerThickness": 0.03,
+      "rowDividerThickness": 0.03,
+      "sill": true,
+      "sillDepth": 0.08,
+      "sillThickness": 0.03,
+      "shutters": "none"
+    },
+    "zone_modernfarm0001": {
+      "object": "node",
+      "id": "zone_modernfarm0001",
+      "type": "zone",
+      "name": "Great Room & Kitchen",
+      "parentId": "level_modernfarm0001",
+      "visible": true,
+      "metadata": {},
+      "polygon": [
+        [
+          -8.5,
+          -4.5
+        ],
+        [
+          3.5,
+          -4.5
+        ],
+        [
+          3.5,
+          5.5
+        ],
+        [
+          -8.5,
+          5.5
+        ]
+      ],
+      "holes": [],
+      "autoFromWalls": false,
+      "boundaryWallIds": [],
+      "boundarySeparatorIds": [],
+      "spaceRole": "generic",
+      "roomNumber": "",
+      "enclosureStatus": "auto",
+      "floorFinish": "",
+      "wallFinish": "",
+      "ceilingFinish": "",
+      "ceilingHeight": 2.9,
+      "occupancy": "",
+      "clearDimensionPolicy": "none",
+      "color": "#38bdf8"
+    },
+    "zone_modernfarm0002": {
+      "object": "node",
+      "id": "zone_modernfarm0002",
+      "type": "zone",
+      "name": "2-Car Garage & Mudroom",
+      "parentId": "level_modernfarm0001",
+      "visible": true,
+      "metadata": {},
+      "polygon": [
+        [
+          3.5,
+          -4.5
+        ],
+        [
+          10,
+          -4.5
+        ],
+        [
+          10,
+          5.5
+        ],
+        [
+          3.5,
+          5.5
+        ]
+      ],
+      "holes": [],
+      "autoFromWalls": false,
+      "boundaryWallIds": [],
+      "boundarySeparatorIds": [],
+      "spaceRole": "generic",
+      "roomNumber": "",
+      "enclosureStatus": "auto",
+      "floorFinish": "",
+      "wallFinish": "",
+      "ceilingFinish": "",
+      "ceilingHeight": 2.9,
+      "occupancy": "",
+      "clearDimensionPolicy": "none",
+      "color": "#64748b"
+    },
+    "zone_modernfarm0003": {
+      "object": "node",
+      "id": "zone_modernfarm0003",
+      "type": "zone",
+      "name": "Primary Suite",
+      "parentId": "level_modernfarm0002",
+      "visible": true,
+      "metadata": {},
+      "polygon": [
+        [
+          -2.5,
+          -4.5
+        ],
+        [
+          3.5,
+          -4.5
+        ],
+        [
+          3.5,
+          5.5
+        ],
+        [
+          -2.5,
+          5.5
+        ]
+      ],
+      "holes": [],
+      "autoFromWalls": false,
+      "boundaryWallIds": [],
+      "boundarySeparatorIds": [],
+      "spaceRole": "generic",
+      "roomNumber": "",
+      "enclosureStatus": "auto",
+      "floorFinish": "",
+      "wallFinish": "",
+      "ceilingFinish": "",
+      "ceilingHeight": 2.75,
+      "occupancy": "",
+      "clearDimensionPolicy": "none",
+      "color": "#818cf8"
+    },
+    "zone_modernfarm0004": {
+      "object": "node",
+      "id": "zone_modernfarm0004",
+      "type": "zone",
+      "name": "Bedroom 2",
+      "parentId": "level_modernfarm0002",
+      "visible": true,
+      "metadata": {},
+      "polygon": [
+        [
+          -8.5,
+          -4.5
+        ],
+        [
+          -2.5,
+          -4.5
+        ],
+        [
+          -2.5,
+          0.5
+        ],
+        [
+          -8.5,
+          0.5
+        ]
+      ],
+      "holes": [],
+      "autoFromWalls": false,
+      "boundaryWallIds": [],
+      "boundarySeparatorIds": [],
+      "spaceRole": "generic",
+      "roomNumber": "",
+      "enclosureStatus": "auto",
+      "floorFinish": "",
+      "wallFinish": "",
+      "ceilingFinish": "",
+      "ceilingHeight": 2.75,
+      "occupancy": "",
+      "clearDimensionPolicy": "none",
+      "color": "#a78bfa"
+    },
+    "zone_modernfarm0005": {
+      "object": "node",
+      "id": "zone_modernfarm0005",
+      "type": "zone",
+      "name": "Bedroom 3 & Loft",
+      "parentId": "level_modernfarm0002",
+      "visible": true,
+      "metadata": {},
+      "polygon": [
+        [
+          -8.5,
+          0.5
+        ],
+        [
+          -2.5,
+          0.5
+        ],
+        [
+          -2.5,
+          5.5
+        ],
+        [
+          -8.5,
+          5.5
+        ]
+      ],
+      "holes": [],
+      "autoFromWalls": false,
+      "boundaryWallIds": [],
+      "boundarySeparatorIds": [],
+      "spaceRole": "generic",
+      "roomNumber": "",
+      "enclosureStatus": "auto",
+      "floorFinish": "",
+      "wallFinish": "",
+      "ceilingFinish": "",
+      "ceilingHeight": 2.75,
+      "occupancy": "",
+      "clearDimensionPolicy": "none",
+      "color": "#c084fc"
+    },
+    "roof_modernfarm0001": {
+      "object": "node",
+      "id": "roof_modernfarm0001",
+      "type": "roof",
+      "name": "Roof Assembly",
+      "parentId": "level_modernfarm0002",
+      "visible": true,
+      "metadata": {},
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": 0,
+      "support": {
+        "kind": "level"
+      },
+      "children": [
+        "rseg_modernfarm0001",
+        "rseg_modernfarm0002"
+      ]
+    },
+    "rseg_modernfarm0001": {
+      "object": "node",
+      "id": "rseg_modernfarm0001",
+      "type": "roof-segment",
+      "name": "Front Porch Metal Roof",
+      "parentId": "roof_modernfarm0001",
+      "visible": true,
+      "metadata": {},
+      "topMaterial": {
+        "properties": {
+          "color": "#1f242c",
+          "roughness": 0.72,
+          "metalness": 0.4,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "edgeMaterial": {
+        "properties": {
+          "color": "#1f242c",
+          "roughness": 0.65,
+          "metalness": 0.15,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "wallMaterial": {
+        "properties": {
+          "color": "#f6f7f8",
+          "roughness": 0.85,
+          "metalness": 0.02,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "position": [
+        -2.5,
+        0,
+        -5.85
+      ],
+      "rotation": 0,
+      "roofType": "shed",
+      "width": 12.6,
+      "depth": 3.1,
+      "trim": {
+        "left": 0,
+        "right": 0,
+        "front": 0,
+        "back": 0,
+        "frontLeft": 0,
+        "frontRight": 0,
+        "backLeft": 0,
+        "backRight": 0,
+        "frontLeftX": 0,
+        "frontLeftZ": 0,
+        "frontRightX": 0,
+        "frontRightZ": 0,
+        "backLeftX": 0,
+        "backLeftZ": 0,
+        "backRightX": 0,
+        "backRightZ": 0
+      },
+      "wallHeight": 0.1,
+      "pitch": 14,
+      "wallThickness": 0.1,
+      "deckThickness": 0.12,
+      "overhang": 0.4,
+      "shingleThickness": 0.06,
+      "managedByParent": false,
+      "wallShell": "auto",
+      "shedInsetEndPanels": false,
+      "gambrelLowerWidthRatio": 0.5,
+      "gambrelLowerHeightRatio": 0.6,
+      "mansardSteepWidthRatio": 0.15,
+      "mansardSteepHeightRatio": 0.7,
+      "dutchHipWidthRatio": 0.25,
+      "dutchHipHeightRatio": 0.5,
+      "dutchWaistLengthRatio": 0.98,
+      "dutchGabletRake": 0.48,
+      "dutchTopRakeThickness": 0.21,
+      "children": []
+    },
+    "rseg_modernfarm0002": {
+      "object": "node",
+      "id": "rseg_modernfarm0002",
+      "type": "roof-segment",
+      "name": "Garage Gable Roof",
+      "parentId": "roof_modernfarm0001",
+      "visible": true,
+      "metadata": {},
+      "topMaterial": {
+        "properties": {
+          "color": "#1f242c",
+          "roughness": 0.72,
+          "metalness": 0.4,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "edgeMaterial": {
+        "properties": {
+          "color": "#1f242c",
+          "roughness": 0.65,
+          "metalness": 0.15,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "wallMaterial": {
+        "properties": {
+          "color": "#f6f7f8",
+          "roughness": 0.85,
+          "metalness": 0.02,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "position": [
+        6.75,
+        0,
+        0.5
+      ],
+      "rotation": 0,
+      "roofType": "gable",
+      "width": 7,
+      "depth": 10.6,
+      "trim": {
+        "left": 0,
+        "right": 0,
+        "front": 0,
+        "back": 0,
+        "frontLeft": 0,
+        "frontRight": 0,
+        "backLeft": 0,
+        "backRight": 0,
+        "frontLeftX": 0,
+        "frontLeftZ": 0,
+        "frontRightX": 0,
+        "frontRightZ": 0,
+        "backLeftX": 0,
+        "backLeftZ": 0,
+        "backRightX": 0,
+        "backRightZ": 0
+      },
+      "wallHeight": 0.25,
+      "pitch": 32,
+      "wallThickness": 0.1,
+      "deckThickness": 0.12,
+      "overhang": 0.45,
+      "shingleThickness": 0.06,
+      "managedByParent": false,
+      "wallShell": "auto",
+      "shedInsetEndPanels": false,
+      "gambrelLowerWidthRatio": 0.5,
+      "gambrelLowerHeightRatio": 0.6,
+      "mansardSteepWidthRatio": 0.15,
+      "mansardSteepHeightRatio": 0.7,
+      "dutchHipWidthRatio": 0.25,
+      "dutchHipHeightRatio": 0.5,
+      "dutchWaistLengthRatio": 0.98,
+      "dutchGabletRake": 0.48,
+      "dutchTopRakeThickness": 0.21,
+      "children": []
+    },
+    "roof_modernfarm0002": {
+      "object": "node",
+      "id": "roof_modernfarm0002",
+      "type": "roof",
+      "name": "Roof Assembly",
+      "parentId": "level_modernfarm0003",
+      "visible": true,
+      "metadata": {},
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": 0,
+      "support": {
+        "kind": "level"
+      },
+      "children": [
+        "rseg_modernfarm0003"
+      ]
+    },
+    "rseg_modernfarm0003": {
+      "object": "node",
+      "id": "rseg_modernfarm0003",
+      "type": "roof-segment",
+      "name": "Main Farmhouse Gable Roof",
+      "parentId": "roof_modernfarm0002",
+      "visible": true,
+      "metadata": {},
+      "topMaterial": {
+        "properties": {
+          "color": "#1f242c",
+          "roughness": 0.72,
+          "metalness": 0.4,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "edgeMaterial": {
+        "properties": {
+          "color": "#1f242c",
+          "roughness": 0.65,
+          "metalness": 0.15,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "wallMaterial": {
+        "properties": {
+          "color": "#f6f7f8",
+          "roughness": 0.85,
+          "metalness": 0.02,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "position": [
+        -2.5,
+        0,
+        0.5
+      ],
+      "rotation": 0,
+      "roofType": "gable",
+      "width": 12.6,
+      "depth": 10.6,
+      "trim": {
+        "left": 0,
+        "right": 0,
+        "front": 0,
+        "back": 0,
+        "frontLeft": 0,
+        "frontRight": 0,
+        "backLeft": 0,
+        "backRight": 0,
+        "frontLeftX": 0,
+        "frontLeftZ": 0,
+        "frontRightX": 0,
+        "frontRightZ": 0,
+        "backLeftX": 0,
+        "backLeftZ": 0,
+        "backRightX": 0,
+        "backRightZ": 0
+      },
+      "wallHeight": 0.25,
+      "pitch": 34,
+      "wallThickness": 0.1,
+      "deckThickness": 0.12,
+      "overhang": 0.5,
+      "shingleThickness": 0.06,
+      "managedByParent": false,
+      "wallShell": "auto",
+      "shedInsetEndPanels": false,
+      "gambrelLowerWidthRatio": 0.5,
+      "gambrelLowerHeightRatio": 0.6,
+      "mansardSteepWidthRatio": 0.15,
+      "mansardSteepHeightRatio": 0.7,
+      "dutchHipWidthRatio": 0.25,
+      "dutchHipHeightRatio": 0.5,
+      "dutchWaistLengthRatio": 0.98,
+      "dutchGabletRake": 0.48,
+      "dutchTopRakeThickness": 0.21,
+      "children": []
+    }
+  }
+}
