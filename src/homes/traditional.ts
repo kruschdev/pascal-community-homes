@@ -232,7 +232,10 @@ export function buildModernFarmhouse2Story(): CommunityHomeBundle {
 
   // Interior Partitions L1
   const pGar = b.addWall(l1, [3.5, -4.5], [3.5, 5.5], { height: 2.9, thickness: 0.16, exteriorColor: '#ffffff', interiorColor: '#ffffff', frontSide: 'interior', name: 'Garage Fire Wall' })
-  b.addWall(l1, [-2.5, -4.5], [-2.5, 0.5], { height: 2.9, thickness: 0.12, exteriorColor: '#ffffff', interiorColor: '#ffffff', frontSide: 'interior' })
+  b.addWall(l1, [-2.5, -4.5], [-2.5, 0.5], { height: 2.9, thickness: 0.12, exteriorColor: '#ffffff', interiorColor: '#ffffff', frontSide: 'interior', name: 'Study Partition' })
+  // Dedicated Mechanical & Mudroom enclosure inside rear corner of garage wing (x = 3.5..6.8, z = 2.2..5.5)
+  const pMechFront = b.addWall(l1, [3.5, 2.2], [6.8, 2.2], { height: 2.9, thickness: 0.14, exteriorColor: '#ffffff', interiorColor: '#ffffff', frontSide: 'interior', name: 'Mechanical Room North Wall' })
+  b.addWall(l1, [6.8, 2.2], [6.8, 5.5], { height: 2.9, thickness: 0.14, exteriorColor: '#ffffff', interiorColor: '#ffffff', frontSide: 'interior', name: 'Mechanical Room East Wall' })
 
   // L1 Openings
   b.addDoor(wFront, 3.25, { width: 4.88, height: 2.4, doorType: 'garage-sectional', doorCategory: 'garage', color: '#f8fafc', name: 'Carriage 2-Car Garage Door' })
@@ -242,7 +245,8 @@ export function buildModernFarmhouse2Story(): CommunityHomeBundle {
   b.addDoor(wRear, 6.2, { width: 3.4, height: 2.35, doorType: 'french', doorCategory: 'patio', color: standingSeam, name: 'Great Room Rear Doors' })
   b.addWindow(wRear, 2.2, { width: 2.0, height: 1.5, sillHeight: 0.85, columnRatios: [0.5, 0.5], color: standingSeam })
   b.addWindow(wWest, 5.0, { width: 2.2, height: 1.6, sillHeight: 0.8, columnRatios: [0.5, 0.5], color: standingSeam })
-  b.addDoor(pGar, 6.5, { width: 0.9, height: 2.13, doorType: 'hinged', doorCategory: 'interior', name: 'Mudroom Door' })
+  b.addDoor(pGar, 8.2, { width: 0.9, height: 2.13, doorType: 'hinged', doorCategory: 'interior', name: 'Mudroom Interior Door' })
+  b.addDoor(pMechFront, 1.65, { width: 0.9, height: 2.13, doorType: 'hinged', doorCategory: 'interior', name: 'Mechanical Room Garage Door' })
   void wEast
 
   // Porch Timber Columns + Main Staircase
@@ -264,8 +268,11 @@ export function buildModernFarmhouse2Story(): CommunityHomeBundle {
   b.addWindow(w2, 5.0, { width: 1.8, height: 1.5, sillHeight: 0.85, color: standingSeam })
 
   // Zones
-  b.addZone(l1, 'Great Room & Kitchen', rectPoly(-8.5, -4.5, 3.5, 5.5), '#38bdf8', 2.9)
-  b.addZone(l1, '2-Car Garage & Mudroom', rectPoly(3.5, -4.5, 10.0, 5.5), '#64748b', 2.9)
+  b.addZone(l1, 'Great Room', rectPoly(-2.5, -4.5, 3.5, 5.5), '#38bdf8', 2.9)
+  b.addZone(l1, 'Kitchen & Dining', rectPoly(-8.5, 0.5, -2.5, 5.5), '#f59e0b', 2.9)
+  b.addZone(l1, 'Home Office / Study', rectPoly(-8.5, -4.5, -2.5, 0.5), '#34d399', 2.9)
+  b.addZone(l1, 'Mechanical & Mudroom', rectPoly(3.5, 2.2, 6.8, 5.5), '#94a3b8', 2.9)
+  b.addZone(l1, '2-Car Garage', [[3.5, -4.5], [10.0, -4.5], [10.0, 5.5], [6.8, 5.5], [6.8, 2.2], [3.5, 2.2]], '#64748b', 2.9)
   b.addZone(l2, 'Primary Suite', rectPoly(-2.5, -4.5, 3.5, 5.5), '#818cf8', 2.75)
   b.addZone(l2, 'Bedroom 2', rectPoly(-8.5, -4.5, -2.5, 0.5), '#a78bfa', 2.75)
   b.addZone(l2, 'Bedroom 3 & Loft', rectPoly(-8.5, 0.5, -2.5, 5.5), '#c084fc', 2.75)

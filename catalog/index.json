@@ -288,9 +288,9 @@
         "AND-400-TW3050",
         "TSL-WC-GEN3-48A"
       ],
-      "nodeCount": 52,
-      "wallCount": 12,
-      "roomCount": 5,
+      "nodeCount": 58,
+      "wallCount": 14,
+      "roomCount": 8,
       "scenePath": "homes/modern-farmhouse-2story/scene.pascal.json",
       "thumbnailPath": "thumbnails/modern-farmhouse-2story.png",
       "verified": true

@@ -105,13 +105,18 @@
         "wall_modernfarm0004",
         "wall_modernfarm0005",
         "wall_modernfarm0006",
+        "wall_modernfarm0007",
+        "wall_modernfarm0008",
         "column_modernfarm0001",
         "column_modernfarm0002",
         "column_modernfarm0003",
         "column_modernfarm0004",
         "stair_modernfarm0001",
         "zone_modernfarm0001",
-        "zone_modernfarm0002"
+        "zone_modernfarm0002",
+        "zone_modernfarm0003",
+        "zone_modernfarm0004",
+        "zone_modernfarm0005"
       ],
       "level": 0,
       "baseElevation": 0,
@@ -127,15 +132,15 @@
       "metadata": {},
       "children": [
         "slab_modernfarm0005",
-        "wall_modernfarm0007",
-        "wall_modernfarm0008",
         "wall_modernfarm0009",
         "wall_modernfarm0010",
         "wall_modernfarm0011",
         "wall_modernfarm0012",
-        "zone_modernfarm0003",
-        "zone_modernfarm0004",
-        "zone_modernfarm0005",
+        "wall_modernfarm0013",
+        "wall_modernfarm0014",
+        "zone_modernfarm0006",
+        "zone_modernfarm0007",
+        "zone_modernfarm0008",
         "roof_modernfarm0001"
       ],
       "level": 1,
@@ -555,7 +560,7 @@
       "object": "node",
       "id": "wall_modernfarm0006",
       "type": "wall",
-      "name": "Wall",
+      "name": "Study Partition",
       "parentId": "level_modernfarm0001",
       "visible": true,
       "metadata": {},
@@ -589,6 +594,92 @@
       "end": [
         -2.5,
         0.5
+      ],
+      "frontSide": "interior",
+      "backSide": "interior"
+    },
+    "wall_modernfarm0007": {
+      "object": "node",
+      "id": "wall_modernfarm0007",
+      "type": "wall",
+      "name": "Mechanical Room North Wall",
+      "parentId": "level_modernfarm0001",
+      "visible": true,
+      "metadata": {},
+      "children": [
+        "door_modernfarm0005"
+      ],
+      "interiorMaterial": {
+        "properties": {
+          "color": "#ffffff",
+          "roughness": 0.9,
+          "metalness": 0,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "exteriorMaterial": {
+        "properties": {
+          "color": "#ffffff",
+          "roughness": 0.84,
+          "metalness": 0.03,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "thickness": 0.14,
+      "height": 2.9,
+      "start": [
+        3.5,
+        2.2
+      ],
+      "end": [
+        6.8,
+        2.2
+      ],
+      "frontSide": "interior",
+      "backSide": "interior"
+    },
+    "wall_modernfarm0008": {
+      "object": "node",
+      "id": "wall_modernfarm0008",
+      "type": "wall",
+      "name": "Mechanical Room East Wall",
+      "parentId": "level_modernfarm0001",
+      "visible": true,
+      "metadata": {},
+      "children": [],
+      "interiorMaterial": {
+        "properties": {
+          "color": "#ffffff",
+          "roughness": 0.9,
+          "metalness": 0,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "exteriorMaterial": {
+        "properties": {
+          "color": "#ffffff",
+          "roughness": 0.84,
+          "metalness": 0.03,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "thickness": 0.14,
+      "height": 2.9,
+      "start": [
+        6.8,
+        2.2
+      ],
+      "end": [
+        6.8,
+        5.5
       ],
       "frontSide": "interior",
       "backSide": "interior"
@@ -1124,12 +1215,12 @@
       "object": "node",
       "id": "door_modernfarm0004",
       "type": "door",
-      "name": "Mudroom Door",
+      "name": "Mudroom Interior Door",
       "parentId": "wall_modernfarm0005",
       "visible": true,
       "metadata": {},
       "position": [
-        6.5,
+        8.2,
         1.065,
         0
       ],
@@ -1141,6 +1232,79 @@
       "side": "front",
       "floorThresholdVersion": 1,
       "wallId": "wall_modernfarm0005",
+      "width": 0.9,
+      "height": 2.13,
+      "constructionType": "framed",
+      "dimensionReference": "nominal",
+      "doorCategory": "interior",
+      "doorType": "hinged",
+      "leafCount": 1,
+      "operationState": 0,
+      "slideDirection": "left",
+      "trackStyle": "none",
+      "garagePanelCount": 4,
+      "openingKind": "door",
+      "openingShape": "rectangle",
+      "openingRadiusMode": "all",
+      "openingTopRadii": [
+        0.15,
+        0.15
+      ],
+      "cornerRadius": 0.15,
+      "archHeight": 0.45,
+      "openingRevealRadius": 0.025,
+      "frameThickness": 0.05,
+      "threshold": true,
+      "thresholdHeight": 0.02,
+      "hingesSide": "left",
+      "swingDirection": "inward",
+      "swingAngle": 0,
+      "segments": [
+        {
+          "type": "panel",
+          "heightRatio": 1,
+          "columnRatios": [
+            1
+          ],
+          "dividerThickness": 0.02,
+          "panelDepth": 0.01,
+          "panelInset": 0.03
+        }
+      ],
+      "handle": true,
+      "handleHeight": 1.05,
+      "handleSide": "right",
+      "contentPadding": [
+        0.11,
+        0.11
+      ],
+      "doorCloser": false,
+      "panicBar": false,
+      "panicBarStyle": "crossbar",
+      "panicBarRods": false,
+      "panicBarHeight": 1
+    },
+    "door_modernfarm0005": {
+      "object": "node",
+      "id": "door_modernfarm0005",
+      "type": "door",
+      "name": "Mechanical Room Garage Door",
+      "parentId": "wall_modernfarm0007",
+      "visible": true,
+      "metadata": {},
+      "position": [
+        1.65,
+        1.065,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "side": "front",
+      "floorThresholdVersion": 1,
+      "wallId": "wall_modernfarm0007",
       "width": 0.9,
       "height": 2.13,
       "constructionType": "framed",
@@ -1703,9 +1867,9 @@
       "recessed": false,
       "autoFromWalls": false
     },
-    "wall_modernfarm0007": {
+    "wall_modernfarm0009": {
       "object": "node",
-      "id": "wall_modernfarm0007",
+      "id": "wall_modernfarm0009",
       "type": "wall",
       "name": "South Wall",
       "parentId": "level_modernfarm0002",
@@ -1748,9 +1912,9 @@
       "frontSide": "exterior",
       "backSide": "interior"
     },
-    "wall_modernfarm0008": {
+    "wall_modernfarm0010": {
       "object": "node",
-      "id": "wall_modernfarm0008",
+      "id": "wall_modernfarm0010",
       "type": "wall",
       "name": "East Wall",
       "parentId": "level_modernfarm0002",
@@ -1790,9 +1954,9 @@
       "frontSide": "exterior",
       "backSide": "interior"
     },
-    "wall_modernfarm0009": {
+    "wall_modernfarm0011": {
       "object": "node",
-      "id": "wall_modernfarm0009",
+      "id": "wall_modernfarm0011",
       "type": "wall",
       "name": "North Wall",
       "parentId": "level_modernfarm0002",
@@ -1836,9 +2000,9 @@
       "frontSide": "exterior",
       "backSide": "interior"
     },
-    "wall_modernfarm0010": {
+    "wall_modernfarm0012": {
       "object": "node",
-      "id": "wall_modernfarm0010",
+      "id": "wall_modernfarm0012",
       "type": "wall",
       "name": "West Wall",
       "parentId": "level_modernfarm0002",
@@ -1880,9 +2044,9 @@
       "frontSide": "exterior",
       "backSide": "interior"
     },
-    "wall_modernfarm0011": {
+    "wall_modernfarm0013": {
       "object": "node",
-      "id": "wall_modernfarm0011",
+      "id": "wall_modernfarm0013",
       "type": "wall",
       "name": "Wall",
       "parentId": "level_modernfarm0002",
@@ -1922,9 +2086,9 @@
       "frontSide": "interior",
       "backSide": "interior"
     },
-    "wall_modernfarm0012": {
+    "wall_modernfarm0014": {
       "object": "node",
-      "id": "wall_modernfarm0012",
+      "id": "wall_modernfarm0014",
       "type": "wall",
       "name": "Wall",
       "parentId": "level_modernfarm0002",
@@ -1969,7 +2133,7 @@
       "id": "window_modernfarm0005",
       "type": "window",
       "name": "Window",
-      "parentId": "wall_modernfarm0009",
+      "parentId": "wall_modernfarm0011",
       "visible": true,
       "metadata": {},
       "material": {
@@ -1993,7 +2157,7 @@
         0
       ],
       "floorThresholdVersion": 1,
-      "wallId": "wall_modernfarm0009",
+      "wallId": "wall_modernfarm0011",
       "width": 2,
       "height": 1.5,
       "constructionType": "framed",
@@ -2036,7 +2200,7 @@
       "id": "window_modernfarm0006",
       "type": "window",
       "name": "Window",
-      "parentId": "wall_modernfarm0009",
+      "parentId": "wall_modernfarm0011",
       "visible": true,
       "metadata": {},
       "material": {
@@ -2060,7 +2224,7 @@
         0
       ],
       "floorThresholdVersion": 1,
-      "wallId": "wall_modernfarm0009",
+      "wallId": "wall_modernfarm0011",
       "width": 1.6,
       "height": 1.5,
       "constructionType": "framed",
@@ -2102,7 +2266,7 @@
       "id": "window_modernfarm0007",
       "type": "window",
       "name": "Window",
-      "parentId": "wall_modernfarm0009",
+      "parentId": "wall_modernfarm0011",
       "visible": true,
       "metadata": {},
       "material": {
@@ -2126,7 +2290,7 @@
         0
       ],
       "floorThresholdVersion": 1,
-      "wallId": "wall_modernfarm0009",
+      "wallId": "wall_modernfarm0011",
       "width": 2,
       "height": 1.5,
       "constructionType": "framed",
@@ -2169,7 +2333,7 @@
       "id": "window_modernfarm0008",
       "type": "window",
       "name": "Window",
-      "parentId": "wall_modernfarm0007",
+      "parentId": "wall_modernfarm0009",
       "visible": true,
       "metadata": {},
       "material": {
@@ -2193,7 +2357,7 @@
         0
       ],
       "floorThresholdVersion": 1,
-      "wallId": "wall_modernfarm0007",
+      "wallId": "wall_modernfarm0009",
       "width": 2,
       "height": 1.5,
       "constructionType": "framed",
@@ -2236,7 +2400,7 @@
       "id": "window_modernfarm0009",
       "type": "window",
       "name": "Window",
-      "parentId": "wall_modernfarm0007",
+      "parentId": "wall_modernfarm0009",
       "visible": true,
       "metadata": {},
       "material": {
@@ -2260,7 +2424,7 @@
         0
       ],
       "floorThresholdVersion": 1,
-      "wallId": "wall_modernfarm0007",
+      "wallId": "wall_modernfarm0009",
       "width": 2.2,
       "height": 1.5,
       "constructionType": "framed",
@@ -2303,7 +2467,7 @@
       "id": "window_modernfarm0010",
       "type": "window",
       "name": "Window",
-      "parentId": "wall_modernfarm0010",
+      "parentId": "wall_modernfarm0012",
       "visible": true,
       "metadata": {},
       "material": {
@@ -2327,7 +2491,7 @@
         0
       ],
       "floorThresholdVersion": 1,
-      "wallId": "wall_modernfarm0010",
+      "wallId": "wall_modernfarm0012",
       "width": 1.8,
       "height": 1.5,
       "constructionType": "framed",
@@ -2368,13 +2532,13 @@
       "object": "node",
       "id": "zone_modernfarm0001",
       "type": "zone",
-      "name": "Great Room & Kitchen",
+      "name": "Great Room",
       "parentId": "level_modernfarm0001",
       "visible": true,
       "metadata": {},
       "polygon": [
         [
-          -8.5,
+          -2.5,
           -4.5
         ],
         [
@@ -2386,7 +2550,7 @@
           5.5
         ],
         [
-          -8.5,
+          -2.5,
           5.5
         ]
       ],
@@ -2409,21 +2573,103 @@
       "object": "node",
       "id": "zone_modernfarm0002",
       "type": "zone",
-      "name": "2-Car Garage & Mudroom",
+      "name": "Kitchen & Dining",
+      "parentId": "level_modernfarm0001",
+      "visible": true,
+      "metadata": {},
+      "polygon": [
+        [
+          -8.5,
+          0.5
+        ],
+        [
+          -2.5,
+          0.5
+        ],
+        [
+          -2.5,
+          5.5
+        ],
+        [
+          -8.5,
+          5.5
+        ]
+      ],
+      "holes": [],
+      "autoFromWalls": false,
+      "boundaryWallIds": [],
+      "boundarySeparatorIds": [],
+      "spaceRole": "generic",
+      "roomNumber": "",
+      "enclosureStatus": "auto",
+      "floorFinish": "",
+      "wallFinish": "",
+      "ceilingFinish": "",
+      "ceilingHeight": 2.9,
+      "occupancy": "",
+      "clearDimensionPolicy": "none",
+      "color": "#f59e0b"
+    },
+    "zone_modernfarm0003": {
+      "object": "node",
+      "id": "zone_modernfarm0003",
+      "type": "zone",
+      "name": "Home Office / Study",
+      "parentId": "level_modernfarm0001",
+      "visible": true,
+      "metadata": {},
+      "polygon": [
+        [
+          -8.5,
+          -4.5
+        ],
+        [
+          -2.5,
+          -4.5
+        ],
+        [
+          -2.5,
+          0.5
+        ],
+        [
+          -8.5,
+          0.5
+        ]
+      ],
+      "holes": [],
+      "autoFromWalls": false,
+      "boundaryWallIds": [],
+      "boundarySeparatorIds": [],
+      "spaceRole": "generic",
+      "roomNumber": "",
+      "enclosureStatus": "auto",
+      "floorFinish": "",
+      "wallFinish": "",
+      "ceilingFinish": "",
+      "ceilingHeight": 2.9,
+      "occupancy": "",
+      "clearDimensionPolicy": "none",
+      "color": "#34d399"
+    },
+    "zone_modernfarm0004": {
+      "object": "node",
+      "id": "zone_modernfarm0004",
+      "type": "zone",
+      "name": "Mechanical & Mudroom",
       "parentId": "level_modernfarm0001",
       "visible": true,
       "metadata": {},
       "polygon": [
         [
           3.5,
-          -4.5
+          2.2
         ],
         [
-          10,
-          -4.5
+          6.8,
+          2.2
         ],
         [
-          10,
+          6.8,
           5.5
         ],
         [
@@ -2444,11 +2690,60 @@
       "ceilingHeight": 2.9,
       "occupancy": "",
       "clearDimensionPolicy": "none",
+      "color": "#94a3b8"
+    },
+    "zone_modernfarm0005": {
+      "object": "node",
+      "id": "zone_modernfarm0005",
+      "type": "zone",
+      "name": "2-Car Garage",
+      "parentId": "level_modernfarm0001",
+      "visible": true,
+      "metadata": {},
+      "polygon": [
+        [
+          3.5,
+          -4.5
+        ],
+        [
+          10,
+          -4.5
+        ],
+        [
+          10,
+          5.5
+        ],
+        [
+          6.8,
+          5.5
+        ],
+        [
+          6.8,
+          2.2
+        ],
+        [
+          3.5,
+          2.2
+        ]
+      ],
+      "holes": [],
+      "autoFromWalls": false,
+      "boundaryWallIds": [],
+      "boundarySeparatorIds": [],
+      "spaceRole": "generic",
+      "roomNumber": "",
+      "enclosureStatus": "auto",
+      "floorFinish": "",
+      "wallFinish": "",
+      "ceilingFinish": "",
+      "ceilingHeight": 2.9,
+      "occupancy": "",
+      "clearDimensionPolicy": "none",
       "color": "#64748b"
     },
-    "zone_modernfarm0003": {
+    "zone_modernfarm0006": {
       "object": "node",
-      "id": "zone_modernfarm0003",
+      "id": "zone_modernfarm0006",
       "type": "zone",
       "name": "Primary Suite",
       "parentId": "level_modernfarm0002",
@@ -2487,9 +2782,9 @@
       "clearDimensionPolicy": "none",
       "color": "#818cf8"
     },
-    "zone_modernfarm0004": {
+    "zone_modernfarm0007": {
       "object": "node",
-      "id": "zone_modernfarm0004",
+      "id": "zone_modernfarm0007",
       "type": "zone",
       "name": "Bedroom 2",
       "parentId": "level_modernfarm0002",
@@ -2528,9 +2823,9 @@
       "clearDimensionPolicy": "none",
       "color": "#a78bfa"
     },
-    "zone_modernfarm0005": {
+    "zone_modernfarm0008": {
       "object": "node",
-      "id": "zone_modernfarm0005",
+      "id": "zone_modernfarm0008",
       "type": "zone",
       "name": "Bedroom 3 & Loft",
       "parentId": "level_modernfarm0002",
