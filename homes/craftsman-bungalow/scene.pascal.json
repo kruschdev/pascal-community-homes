@@ -321,7 +321,7 @@
       "visible": true,
       "metadata": {},
       "children": [
-        "door_craftsmanb0002",
+        "door_craftsmanb0007",
         "window_craftsmanb0003"
       ],
       "interiorMaterial": {
@@ -411,7 +411,7 @@
       "visible": true,
       "metadata": {},
       "children": [
-        "door_craftsmanb0001",
+        "door_craftsmanb0006",
         "window_craftsmanb0001",
         "window_craftsmanb0002"
       ],
@@ -501,7 +501,11 @@
       "parentId": "level_craftsmanb0001",
       "visible": true,
       "metadata": {},
-      "children": [],
+      "children": [
+        "door_craftsmanb0002",
+        "door_craftsmanb0003",
+        "door_craftsmanb0004"
+      ],
       "interiorMaterial": {
         "properties": {
           "color": "#fafaf7",
@@ -539,11 +543,13 @@
       "object": "node",
       "id": "wall_craftsmanb0006",
       "type": "wall",
-      "name": "Wall",
+      "name": "Living-Kitchen Partition",
       "parentId": "level_craftsmanb0001",
       "visible": true,
       "metadata": {},
-      "children": [],
+      "children": [
+        "door_craftsmanb0001"
+      ],
       "interiorMaterial": {
         "properties": {
           "color": "#fafaf7",
@@ -581,11 +587,13 @@
       "object": "node",
       "id": "wall_craftsmanb0007",
       "type": "wall",
-      "name": "Wall",
+      "name": "Primary Bedroom Partition",
       "parentId": "level_craftsmanb0001",
       "visible": true,
       "metadata": {},
-      "children": [],
+      "children": [
+        "door_craftsmanb0005"
+      ],
       "interiorMaterial": {
         "properties": {
           "color": "#fafaf7",
@@ -623,7 +631,7 @@
       "object": "node",
       "id": "wall_craftsmanb0008",
       "type": "wall",
-      "name": "Wall",
+      "name": "Front Study Partition",
       "parentId": "level_craftsmanb0001",
       "visible": true,
       "metadata": {},
@@ -665,6 +673,421 @@
       "object": "node",
       "id": "door_craftsmanb0001",
       "type": "door",
+      "name": "Living-to-Kitchen Passage Doors",
+      "parentId": "wall_craftsmanb0006",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#854d0e",
+          "roughness": 0.65,
+          "metalness": 0.08,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "position": [
+        3.4,
+        1.065,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "side": "front",
+      "floorThresholdVersion": 1,
+      "wallId": "wall_craftsmanb0006",
+      "width": 1.5,
+      "height": 2.13,
+      "constructionType": "framed",
+      "dimensionReference": "nominal",
+      "doorCategory": "interior",
+      "doorType": "double",
+      "leafCount": 2,
+      "operationState": 0,
+      "slideDirection": "left",
+      "trackStyle": "none",
+      "garagePanelCount": 4,
+      "openingKind": "door",
+      "openingShape": "rectangle",
+      "openingRadiusMode": "all",
+      "openingTopRadii": [
+        0.15,
+        0.15
+      ],
+      "cornerRadius": 0.15,
+      "archHeight": 0.45,
+      "openingRevealRadius": 0.025,
+      "frameThickness": 0.05,
+      "threshold": true,
+      "thresholdHeight": 0.02,
+      "hingesSide": "left",
+      "swingDirection": "inward",
+      "swingAngle": 0,
+      "segments": [
+        {
+          "type": "panel",
+          "heightRatio": 1,
+          "columnRatios": [
+            1
+          ],
+          "dividerThickness": 0.02,
+          "panelDepth": 0.01,
+          "panelInset": 0.03
+        }
+      ],
+      "handle": true,
+      "handleHeight": 1.05,
+      "handleSide": "right",
+      "contentPadding": [
+        0.11,
+        0.11
+      ],
+      "doorCloser": false,
+      "panicBar": false,
+      "panicBarStyle": "crossbar",
+      "panicBarRods": false,
+      "panicBarHeight": 1
+    },
+    "door_craftsmanb0002": {
+      "object": "node",
+      "id": "door_craftsmanb0002",
+      "type": "door",
+      "name": "Front Study Door",
+      "parentId": "wall_craftsmanb0005",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#854d0e",
+          "roughness": 0.65,
+          "metalness": 0.08,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "position": [
+        1.9,
+        1.065,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "side": "front",
+      "floorThresholdVersion": 1,
+      "wallId": "wall_craftsmanb0005",
+      "width": 0.92,
+      "height": 2.13,
+      "constructionType": "framed",
+      "dimensionReference": "nominal",
+      "doorCategory": "interior",
+      "doorType": "hinged",
+      "leafCount": 1,
+      "operationState": 0,
+      "slideDirection": "left",
+      "trackStyle": "none",
+      "garagePanelCount": 4,
+      "openingKind": "door",
+      "openingShape": "rectangle",
+      "openingRadiusMode": "all",
+      "openingTopRadii": [
+        0.15,
+        0.15
+      ],
+      "cornerRadius": 0.15,
+      "archHeight": 0.45,
+      "openingRevealRadius": 0.025,
+      "frameThickness": 0.05,
+      "threshold": true,
+      "thresholdHeight": 0.02,
+      "hingesSide": "left",
+      "swingDirection": "inward",
+      "swingAngle": 0,
+      "segments": [
+        {
+          "type": "panel",
+          "heightRatio": 1,
+          "columnRatios": [
+            1
+          ],
+          "dividerThickness": 0.02,
+          "panelDepth": 0.01,
+          "panelInset": 0.03
+        }
+      ],
+      "handle": true,
+      "handleHeight": 1.05,
+      "handleSide": "right",
+      "contentPadding": [
+        0.11,
+        0.11
+      ],
+      "doorCloser": false,
+      "panicBar": false,
+      "panicBarStyle": "crossbar",
+      "panicBarRods": false,
+      "panicBarHeight": 1
+    },
+    "door_craftsmanb0003": {
+      "object": "node",
+      "id": "door_craftsmanb0003",
+      "type": "door",
+      "name": "Bedroom 2 & Bath Door",
+      "parentId": "wall_craftsmanb0005",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#854d0e",
+          "roughness": 0.65,
+          "metalness": 0.08,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "position": [
+        4.8,
+        1.065,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "side": "front",
+      "floorThresholdVersion": 1,
+      "wallId": "wall_craftsmanb0005",
+      "width": 0.86,
+      "height": 2.13,
+      "constructionType": "framed",
+      "dimensionReference": "nominal",
+      "doorCategory": "interior",
+      "doorType": "hinged",
+      "leafCount": 1,
+      "operationState": 0,
+      "slideDirection": "left",
+      "trackStyle": "none",
+      "garagePanelCount": 4,
+      "openingKind": "door",
+      "openingShape": "rectangle",
+      "openingRadiusMode": "all",
+      "openingTopRadii": [
+        0.15,
+        0.15
+      ],
+      "cornerRadius": 0.15,
+      "archHeight": 0.45,
+      "openingRevealRadius": 0.025,
+      "frameThickness": 0.05,
+      "threshold": true,
+      "thresholdHeight": 0.02,
+      "hingesSide": "left",
+      "swingDirection": "inward",
+      "swingAngle": 0,
+      "segments": [
+        {
+          "type": "panel",
+          "heightRatio": 1,
+          "columnRatios": [
+            1
+          ],
+          "dividerThickness": 0.02,
+          "panelDepth": 0.01,
+          "panelInset": 0.03
+        }
+      ],
+      "handle": true,
+      "handleHeight": 1.05,
+      "handleSide": "right",
+      "contentPadding": [
+        0.11,
+        0.11
+      ],
+      "doorCloser": false,
+      "panicBar": false,
+      "panicBarStyle": "crossbar",
+      "panicBarRods": false,
+      "panicBarHeight": 1
+    },
+    "door_craftsmanb0004": {
+      "object": "node",
+      "id": "door_craftsmanb0004",
+      "type": "door",
+      "name": "Primary Bedroom Door",
+      "parentId": "wall_craftsmanb0005",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#854d0e",
+          "roughness": 0.65,
+          "metalness": 0.08,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "position": [
+        8.8,
+        1.065,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "side": "front",
+      "floorThresholdVersion": 1,
+      "wallId": "wall_craftsmanb0005",
+      "width": 0.92,
+      "height": 2.13,
+      "constructionType": "framed",
+      "dimensionReference": "nominal",
+      "doorCategory": "interior",
+      "doorType": "hinged",
+      "leafCount": 1,
+      "operationState": 0,
+      "slideDirection": "left",
+      "trackStyle": "none",
+      "garagePanelCount": 4,
+      "openingKind": "door",
+      "openingShape": "rectangle",
+      "openingRadiusMode": "all",
+      "openingTopRadii": [
+        0.15,
+        0.15
+      ],
+      "cornerRadius": 0.15,
+      "archHeight": 0.45,
+      "openingRevealRadius": 0.025,
+      "frameThickness": 0.05,
+      "threshold": true,
+      "thresholdHeight": 0.02,
+      "hingesSide": "left",
+      "swingDirection": "inward",
+      "swingAngle": 0,
+      "segments": [
+        {
+          "type": "panel",
+          "heightRatio": 1,
+          "columnRatios": [
+            1
+          ],
+          "dividerThickness": 0.02,
+          "panelDepth": 0.01,
+          "panelInset": 0.03
+        }
+      ],
+      "handle": true,
+      "handleHeight": 1.05,
+      "handleSide": "right",
+      "contentPadding": [
+        0.11,
+        0.11
+      ],
+      "doorCloser": false,
+      "panicBar": false,
+      "panicBarStyle": "crossbar",
+      "panicBarRods": false,
+      "panicBarHeight": 1
+    },
+    "door_craftsmanb0005": {
+      "object": "node",
+      "id": "door_craftsmanb0005",
+      "type": "door",
+      "name": "Primary Bath Pocket Door",
+      "parentId": "wall_craftsmanb0007",
+      "visible": true,
+      "metadata": {},
+      "material": {
+        "properties": {
+          "color": "#854d0e",
+          "roughness": 0.65,
+          "metalness": 0.08,
+          "opacity": 1,
+          "transparent": false,
+          "side": "front"
+        }
+      },
+      "position": [
+        3.5,
+        1.065,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "side": "front",
+      "floorThresholdVersion": 1,
+      "wallId": "wall_craftsmanb0007",
+      "width": 0.82,
+      "height": 2.13,
+      "constructionType": "framed",
+      "dimensionReference": "nominal",
+      "doorCategory": "interior",
+      "doorType": "pocket",
+      "leafCount": 1,
+      "operationState": 0,
+      "slideDirection": "left",
+      "trackStyle": "none",
+      "garagePanelCount": 4,
+      "openingKind": "door",
+      "openingShape": "rectangle",
+      "openingRadiusMode": "all",
+      "openingTopRadii": [
+        0.15,
+        0.15
+      ],
+      "cornerRadius": 0.15,
+      "archHeight": 0.45,
+      "openingRevealRadius": 0.025,
+      "frameThickness": 0.05,
+      "threshold": true,
+      "thresholdHeight": 0.02,
+      "hingesSide": "left",
+      "swingDirection": "inward",
+      "swingAngle": 0,
+      "segments": [
+        {
+          "type": "panel",
+          "heightRatio": 1,
+          "columnRatios": [
+            1
+          ],
+          "dividerThickness": 0.02,
+          "panelDepth": 0.01,
+          "panelInset": 0.03
+        }
+      ],
+      "handle": true,
+      "handleHeight": 1.05,
+      "handleSide": "right",
+      "contentPadding": [
+        0.11,
+        0.11
+      ],
+      "doorCloser": false,
+      "panicBar": false,
+      "panicBarStyle": "crossbar",
+      "panicBarRods": false,
+      "panicBarHeight": 1
+    },
+    "door_craftsmanb0006": {
+      "object": "node",
+      "id": "door_craftsmanb0006",
+      "type": "door",
       "name": "Craftsman Wood Entry Door",
       "parentId": "wall_craftsmanb0003",
       "visible": true,
@@ -680,7 +1103,7 @@
         }
       },
       "position": [
-        6.5,
+        7.9,
         1.065,
         0
       ],
@@ -890,9 +1313,9 @@
       "sillThickness": 0.03,
       "shutters": "none"
     },
-    "door_craftsmanb0002": {
+    "door_craftsmanb0007": {
       "object": "node",
-      "id": "door_craftsmanb0002",
+      "id": "door_craftsmanb0007",
       "type": "door",
       "name": "Rear Garden French Door",
       "parentId": "wall_craftsmanb0001",

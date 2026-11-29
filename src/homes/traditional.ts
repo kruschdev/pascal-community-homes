@@ -134,13 +134,20 @@ export function buildCraftsmanBungalow(): CommunityHomeBundle {
   })
 
   // Interior Partitions
-  b.addWall(main, [-0.5, -5.0], [-0.5, 6.5], { height: 2.8, thickness: 0.12, exteriorColor: '#fafaf7', interiorColor: '#fafaf7', frontSide: 'interior', name: 'Center Spine Wall' })
-  b.addWall(main, [-6.5, 0.8], [-0.5, 0.8], { height: 2.8, thickness: 0.12, exteriorColor: '#fafaf7', interiorColor: '#fafaf7', frontSide: 'interior' })
-  b.addWall(main, [-0.5, 1.5], [6.5, 1.5], { height: 2.8, thickness: 0.12, exteriorColor: '#fafaf7', interiorColor: '#fafaf7', frontSide: 'interior' })
-  b.addWall(main, [-0.5, -1.2], [6.5, -1.2], { height: 2.8, thickness: 0.12, exteriorColor: '#fafaf7', interiorColor: '#fafaf7', frontSide: 'interior' })
+  const pSpine = b.addWall(main, [-0.5, -5.0], [-0.5, 6.5], { height: 2.8, thickness: 0.12, exteriorColor: '#fafaf7', interiorColor: '#fafaf7', frontSide: 'interior', name: 'Center Spine Wall' })
+  const pKitchen = b.addWall(main, [-6.5, 0.8], [-0.5, 0.8], { height: 2.8, thickness: 0.12, exteriorColor: '#fafaf7', interiorColor: '#fafaf7', frontSide: 'interior', name: 'Living-Kitchen Partition' })
+  const pPrimary = b.addWall(main, [-0.5, 1.5], [6.5, 1.5], { height: 2.8, thickness: 0.12, exteriorColor: '#fafaf7', interiorColor: '#fafaf7', frontSide: 'interior', name: 'Primary Bedroom Partition' })
+  b.addWall(main, [-0.5, -1.2], [6.5, -1.2], { height: 2.8, thickness: 0.12, exteriorColor: '#fafaf7', interiorColor: '#fafaf7', frontSide: 'interior', name: 'Front Study Partition' })
 
-  // Classic Craftsman Front Facade Openings
-  b.addDoor(north, 6.5, { width: 1.05, height: 2.13, doorType: 'hinged', doorCategory: 'exterior', color: '#78350f', glassRatio: 0.3, name: 'Craftsman Wood Entry Door' })
+  // Interior Doors (connect all 5 interior rooms with framed rough openings)
+  b.addDoor(pKitchen, 3.4, { width: 1.5, height: 2.13, doorType: 'double', doorCategory: 'interior', color: '#854d0e', name: 'Living-to-Kitchen Passage Doors' })
+  b.addDoor(pSpine, 1.9, { width: 0.92, height: 2.13, doorType: 'hinged', doorCategory: 'interior', color: '#854d0e', name: 'Front Study Door' })
+  b.addDoor(pSpine, 4.8, { width: 0.86, height: 2.13, doorType: 'hinged', doorCategory: 'interior', color: '#854d0e', name: 'Bedroom 2 & Bath Door' })
+  b.addDoor(pSpine, 8.8, { width: 0.92, height: 2.13, doorType: 'hinged', doorCategory: 'interior', color: '#854d0e', name: 'Primary Bedroom Door' })
+  b.addDoor(pPrimary, 3.5, { width: 0.82, height: 2.13, doorType: 'pocket', doorCategory: 'interior', color: '#854d0e', name: 'Primary Bath Pocket Door' })
+
+  // Classic Craftsman Front Facade Openings (entry opens cleanly into Living & Dining Room west of Center Spine)
+  b.addDoor(north, 7.9, { width: 1.05, height: 2.13, doorType: 'hinged', doorCategory: 'exterior', color: '#78350f', glassRatio: 0.3, name: 'Craftsman Wood Entry Door' })
   b.addWindow(north, 2.8, { width: 2.2, height: 1.5, sillHeight: 0.85, columnRatios: [0.33, 0.34, 0.33], rowRatios: [0.35, 0.65], color: trimWhite, name: 'Front Parlor Triple Window' })
   b.addWindow(north, 10.2, { width: 2.2, height: 1.5, sillHeight: 0.85, columnRatios: [0.33, 0.34, 0.33], rowRatios: [0.35, 0.65], color: trimWhite, name: 'Front Study Triple Window' })
   b.addDoor(south, 3.2, { width: 1.8, height: 2.13, doorType: 'french', doorCategory: 'patio', color: trimWhite, name: 'Rear Garden French Door' })

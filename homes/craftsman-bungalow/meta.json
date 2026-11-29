@@ -38,7 +38,7 @@
   "recommendedSkus": [
     "AND-400-TW3050"
   ],
-  "nodeCount": 43,
+  "nodeCount": 48,
   "wallCount": 8,
   "roomCount": 6,
   "scenePath": "homes/craftsman-bungalow/scene.pascal.json",
